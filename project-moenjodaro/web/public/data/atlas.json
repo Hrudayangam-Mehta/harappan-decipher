@@ -1,0 +1,6284 @@
+[
+{
+"sign": "G740",
+"freq": 1288,
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"confidence": 70,
+"status": "READ",
+"shape": "two-handled jar (rim ears)"
+},
+{
+"sign": "G002",
+"freq": 713,
+"gloss": "2₁",
+"assumption": "A3",
+"confidence": 85,
+"status": "READ",
+"shape": "2 short strokes"
+},
+{
+"sign": "G220",
+"freq": 380,
+"gloss": "FISH₁",
+"assumption": "A7",
+"confidence": 65,
+"status": "READ",
+"shape": "plain fish"
+},
+{
+"sign": "G032",
+"freq": 345,
+"gloss": "2₂",
+"assumption": "A3",
+"confidence": 80,
+"status": "READ",
+"shape": "2 long strokes"
+},
+{
+"sign": "G400",
+"freq": 258,
+"gloss": "RECORDED",
+"assumption": "A6",
+"confidence": 60,
+"status": "READ",
+"shape": "E-comb vertical spine 5 teeth"
+},
+{
+"sign": "G240",
+"freq": 249,
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"confidence": 60,
+"status": "READ",
+"shape": "crossed fish (X overlay)"
+},
+{
+"sign": "G033",
+"freq": 247,
+"gloss": "3₂",
+"assumption": "A3",
+"confidence": 80,
+"status": "READ",
+"shape": "3 long strokes"
+},
+{
+"sign": "G390",
+"freq": 229,
+"gloss": "CLOSED?",
+"assumption": "A6",
+"confidence": 45,
+"status": "READ",
+"shape": "Y three-branch"
+},
+{
+"sign": "G520",
+"freq": 210,
+"gloss": "ISSUED?",
+"assumption": "A6",
+"confidence": 50,
+"status": "READ",
+"shape": "arrow pointing up"
+},
+{
+"sign": "G820",
+"freq": 208,
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"confidence": 55,
+"status": "READ",
+"shape": "lens w/ 6 spokes"
+},
+{
+"sign": "G031",
+"freq": 205,
+"gloss": "1₂",
+"assumption": "A3",
+"confidence": 80,
+"status": "READ",
+"shape": "1 long stroke"
+},
+{
+"sign": "G001",
+"freq": 204,
+"gloss": "1₁",
+"assumption": "A3",
+"confidence": 85,
+"status": "READ",
+"shape": "1 short stroke between guide dots"
+},
+{
+"sign": "G741",
+"freq": 195,
+"gloss": "RECEIVED(marked)",
+"assumption": "A6",
+"confidence": 55,
+"status": "READ",
+"shape": "jar w/ interior marks"
+},
+{
+"sign": "G861",
+"freq": 193,
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"confidence": 55,
+"status": "READ",
+"shape": "diamond w/ top notch"
+},
+{
+"sign": "G060",
+"freq": 190,
+"gloss": "(link)",
+"assumption": "A10",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "single curved stroke w/ hook"
+},
+{
+"sign": "G235",
+"freq": 182,
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"confidence": 60,
+"status": "READ",
+"shape": "fish under caret/roof"
+},
+{
+"sign": "G590",
+"freq": 181,
+"gloss": "STANDARD",
+"assumption": "A10",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "square on pole (lollipop)"
+},
+{
+"sign": "G705",
+"freq": 162,
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"confidence": 45,
+"status": "READ",
+"shape": "U w/ hanging dot"
+},
+{
+"sign": "G817",
+"freq": 161,
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"confidence": 55,
+"status": "READ",
+"shape": "oval w/ top notch"
+},
+{
+"sign": "G233",
+"freq": 154,
+"gloss": "FISH₄(marked)",
+"assumption": "A7",
+"confidence": 55,
+"status": "READ",
+"shape": "fish with interior slash"
+},
+{
+"sign": "G090",
+"freq": 148,
+"gloss": "PERSON/SERVANT",
+"assumption": "A9",
+"confidence": 50,
+"status": "READ",
+"shape": "standing man"
+},
+{
+"sign": "G798",
+"freq": 141,
+"gloss": "PAIRED-TEN?",
+"assumption": "A4",
+"confidence": 45,
+"status": "READ",
+"shape": "two crescents back-to-back"
+},
+{
+"sign": "G415",
+"freq": 132,
+"gloss": "RAKE-GOOD?",
+"assumption": "A7",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "upright rake 5-tooth"
+},
+{
+"sign": "G003",
+"freq": 127,
+"gloss": "3₁",
+"assumption": "A3",
+"confidence": 85,
+"status": "READ",
+"shape": "3 short strokes"
+},
+{
+"sign": "G920",
+"freq": 124,
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"confidence": 45,
+"status": "READ",
+"shape": "lens on curve"
+},
+{
+"sign": "G760",
+"freq": 116,
+"gloss": "RECEIVED-BY-AUTHORITY?",
+"assumption": "A6",
+"confidence": 45,
+"status": "READ",
+"shape": "jar with pronged handles (trident jar)"
+},
+{
+"sign": "G176",
+"freq": 114,
+"gloss": "(bond)",
+"assumption": "A10",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "double loop with tail"
+},
+{
+"sign": "G140",
+"freq": 109,
+"gloss": "WHISK-BEARER",
+"assumption": "A9",
+"confidence": 45,
+"status": "READ",
+"shape": "man holding whisks both hands"
+},
+{
+"sign": "G700",
+"freq": 108,
+"gloss": "MEASURED-OUT?",
+"assumption": "A6",
+"confidence": 45,
+"status": "READ",
+"shape": "U w/ interior stroke"
+},
+{
+"sign": "G803",
+"freq": 100,
+"gloss": "LEAF₁",
+"assumption": "A7",
+"confidence": 45,
+"status": "READ",
+"shape": "lens w/ Y vein"
+},
+{
+"sign": "G100",
+"freq": 98,
+"gloss": "PERSON₂",
+"assumption": "A9",
+"confidence": 45,
+"status": "READ",
+"shape": "man with crook arms (dancer?)"
+},
+{
+"sign": "G368",
+"freq": 98,
+"gloss": "BANNER",
+"assumption": "A8",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "hatched pennant"
+},
+{
+"sign": "G840",
+"freq": 97,
+"gloss": "DOUBLE-LENS-GOOD?",
+"assumption": "A7",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "two overlapping lenses"
+},
+{
+"sign": "G550",
+"freq": 95,
+"gloss": "OFFICE-HOURGLASS",
+"assumption": "A8",
+"confidence": 45,
+"status": "READ",
+"shape": "large open bowtie"
+},
+{
+"sign": "G255",
+"freq": 91,
+"gloss": "BIRD",
+"assumption": "A7",
+"confidence": 50,
+"status": "READ",
+"shape": "hatched bird"
+},
+{
+"sign": "G806",
+"freq": 91,
+"gloss": "LEAF₂",
+"assumption": "A7",
+"confidence": 45,
+"status": "READ",
+"shape": "lens w/ branch vein"
+},
+{
+"sign": "G900",
+"freq": 89,
+"gloss": "TEN?",
+"assumption": "A4",
+"confidence": 55,
+"status": "READ",
+"shape": "open crescent )"
+},
+{
+"sign": "G231",
+"freq": 73,
+"gloss": "FISH₅(dotted)",
+"assumption": "A7",
+"confidence": 55,
+"status": "READ",
+"shape": "fish with interior vertical stroke"
+},
+{
+"sign": "G690",
+"freq": 73,
+"gloss": "MARK-X",
+"assumption": "A8",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "plain X"
+},
+{
+"sign": "G706",
+"freq": 73,
+"gloss": "JAR-OF-X₂",
+"assumption": "A7",
+"confidence": 45,
+"status": "READ",
+"shape": "U w/ interior loop-stroke"
+},
+{
+"sign": "G692",
+"freq": 71,
+"gloss": "OFFICE-X",
+"assumption": "A8",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "heavy outline X"
+},
+{
+"sign": "G405",
+"freq": 69,
+"gloss": "CLOSED?(rake)",
+"assumption": "A6",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "rake head slanted"
+},
+{
+"sign": "G151",
+"freq": 67,
+"gloss": "DIGNITARY₁",
+"assumption": "A9",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "robed figure w/ leg loops"
+},
+{
+"sign": "G004",
+"freq": 65,
+"gloss": "4₁",
+"assumption": "A3",
+"confidence": 85,
+"status": "READ",
+"shape": "4 short strokes"
+},
+{
+"sign": "G142",
+"freq": 64,
+"gloss": "PERSON+2",
+"assumption": "A9",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "man + 2 long strokes"
+},
+{
+"sign": "G407",
+"freq": 64,
+"gloss": "CLOSED?(rake)",
+"assumption": "A6",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "Y-stem rake"
+},
+{
+"sign": "G575",
+"freq": 61,
+"gloss": "GATE-MARK",
+"assumption": "A8",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "arrow under open gable"
+},
+{
+"sign": "G617",
+"freq": 61,
+"gloss": "ALLOTMENT?",
+"assumption": "A6",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "3x3 grid variant"
+},
+{
+"sign": "G460",
+"freq": 58,
+"gloss": "PEAKS",
+"assumption": "A10",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "triple peaks"
+},
+{
+"sign": "G125",
+"freq": 57,
+"gloss": "ARCHER?",
+"assumption": "A9",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "triangle-head archer figure"
+},
+{
+"sign": "G061",
+"freq": 56,
+"gloss": "MODIF?[G061]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "forked-leg stroke (walking legs?)"
+},
+{
+"sign": "G055",
+"freq": 54,
+"gloss": "12-GRID",
+"assumption": "A3",
+"confidence": 60,
+"status": "READ",
+"shape": "3x4 grid of short strokes (12)"
+},
+{
+"sign": "G904",
+"freq": 54,
+"gloss": "TWENTY?",
+"assumption": "A4",
+"confidence": 50,
+"status": "READ",
+"shape": "double crescent ))"
+},
+{
+"sign": "G435",
+"freq": 52,
+"gloss": "(hook)",
+"assumption": "A10",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "lightning hook"
+},
+{
+"sign": "G892",
+"freq": 52,
+"gloss": "TEN?",
+"assumption": "A4",
+"confidence": 45,
+"status": "READ",
+"shape": "half-moon w/ hatch + fork"
+},
+{
+"sign": "G017",
+"freq": 51,
+"gloss": "7ₛ",
+"assumption": "A3",
+"confidence": 55,
+"status": "READ",
+"shape": "stacked (4 over 3 or 2x2)"
+},
+{
+"sign": "G388",
+"freq": 51,
+"gloss": "PIPAL",
+"assumption": "A7",
+"confidence": 45,
+"status": "READ",
+"shape": "veined pipal leaf w/ stem"
+},
+{
+"sign": "G034",
+"freq": 50,
+"gloss": "2₂",
+"assumption": "A3",
+"confidence": 80,
+"status": "READ",
+"shape": "2 long strokes (narrow variant)"
+},
+{
+"sign": "G717",
+"freq": 50,
+"gloss": "(horn)",
+"assumption": "A10",
+"confidence": 20,
+"status": "PARTIAL",
+"shape": "banded horn"
+},
+{
+"sign": "G595",
+"freq": 47,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "lined box on pole"
+},
+{
+"sign": "G832",
+"freq": 47,
+"gloss": "GOOD?[G832]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "lens w/ 1 interior stroke"
+},
+{
+"sign": "G503",
+"freq": 46,
+"gloss": "OFFICE-CONE",
+"assumption": "A8",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "striped cone"
+},
+{
+"sign": "G527",
+"freq": 46,
+"gloss": "FILED?",
+"assumption": "A6",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "post + triple-E"
+},
+{
+"sign": "G350",
+"freq": 45,
+"gloss": "(insect)",
+"assumption": "A10",
+"confidence": 20,
+"status": "PARTIAL",
+"shape": "trident-tail insect"
+},
+{
+"sign": "G742",
+"freq": 44,
+"gloss": "RECEIVED(marked)",
+"assumption": "A6",
+"confidence": 50,
+"status": "READ",
+"shape": "jar w/ interior teeth"
+},
+{
+"sign": "G615",
+"freq": 43,
+"gloss": "ALLOTMENT?",
+"assumption": "A6",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "3x3 grid"
+},
+{
+"sign": "G790",
+"freq": 43,
+"gloss": "OFFICE-RING",
+"assumption": "A8",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "plain ellipse"
+},
+{
+"sign": "G416",
+"freq": 42,
+"gloss": "RAKE-GOOD?(dbl)",
+"assumption": "A7",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "double rake crossbar"
+},
+{
+"sign": "G226",
+"freq": 39,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "fish flanked by stroke pairs"
+},
+{
+"sign": "G585",
+"freq": 39,
+"gloss": "MODIF?[G585]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G070",
+"freq": 38,
+"gloss": "POLE-4",
+"assumption": "A10",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "4-branch pole (X on stem)"
+},
+{
+"sign": "G440",
+"freq": 38,
+"gloss": "(hook)",
+"assumption": "A10",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "7-shape hook"
+},
+{
+"sign": "G455",
+"freq": 38,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "triangle bowtie right"
+},
+{
+"sign": "G154",
+"freq": 36,
+"gloss": "DIGNITARY₂",
+"assumption": "A9",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "robed figure variant"
+},
+{
+"sign": "G156",
+"freq": 36,
+"gloss": "DIGNITARY₃",
+"assumption": "A9",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "robed figure w/ headbar"
+},
+{
+"sign": "G632",
+"freq": 34,
+"gloss": "HEADER?[G632]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "box w/ 4 teeth"
+},
+{
+"sign": "G850",
+"freq": 34,
+"gloss": "OFFICE-DIAMOND₂",
+"assumption": "A8",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "plain diamond"
+},
+{
+"sign": "G013",
+"freq": 33,
+"gloss": "3ₛ",
+"assumption": "A3",
+"confidence": 55,
+"status": "READ",
+"shape": "short strokes two rows (2 over 1)"
+},
+{
+"sign": "G480",
+"freq": 31,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "plain gable"
+},
+{
+"sign": "G016",
+"freq": 30,
+"gloss": "6ₛ",
+"assumption": "A3",
+"confidence": 55,
+"status": "READ",
+"shape": "stacked (3 over 3)"
+},
+{
+"sign": "G035",
+"freq": 30,
+"gloss": "6₂",
+"assumption": "A3",
+"confidence": 80,
+"status": "READ",
+"shape": "6 long strokes"
+},
+{
+"sign": "G745",
+"freq": 30,
+"gloss": "HEADER?[G745]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "jar + E-flag"
+},
+{
+"sign": "G165",
+"freq": 29,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "open loop w/ hook"
+},
+{
+"sign": "G005",
+"freq": 28,
+"gloss": "5₁",
+"assumption": "A3",
+"confidence": 85,
+"status": "READ",
+"shape": "5 short strokes"
+},
+{
+"sign": "G630",
+"freq": 28,
+"gloss": "HEADER?[G630]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "box w/ interior teeth"
+},
+{
+"sign": "G495",
+"freq": 27,
+"gloss": "(tusk)",
+"assumption": "A10",
+"confidence": 20,
+"status": "PARTIAL",
+"shape": "hatched tusk/horn"
+},
+{
+"sign": "G923",
+"freq": 27,
+"gloss": "(arc)",
+"assumption": "A10",
+"confidence": 20,
+"status": "PARTIAL",
+"shape": "curved band"
+},
+{
+"sign": "G413",
+"freq": 25,
+"gloss": "TWIG",
+"assumption": "A10",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "budding twig"
+},
+{
+"sign": "G335",
+"freq": 24,
+"gloss": "MODIF?[G335]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "M/W crown open"
+},
+{
+"sign": "G482",
+"freq": 24,
+"gloss": "(gable)",
+"assumption": "A10",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "double-line gable"
+},
+{
+"sign": "G158",
+"freq": 22,
+"gloss": "MODIF?[G158]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "winged robed figure"
+},
+{
+"sign": "G175",
+"freq": 22,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bent hook"
+},
+{
+"sign": "G095",
+"freq": 21,
+"gloss": "HEADER?[G095]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "man with three-branch head"
+},
+{
+"sign": "G384",
+"freq": 21,
+"gloss": "PIPAL(bud)",
+"assumption": "A7",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "budded leaf outline"
+},
+{
+"sign": "G530",
+"freq": 21,
+"gloss": "(bowtie-x)",
+"assumption": "A10",
+"confidence": 20,
+"status": "PARTIAL",
+"shape": "crossed bowtie"
+},
+{
+"sign": "G645",
+"freq": 21,
+"gloss": "GOOD?[G645]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "X w/ corner dots"
+},
+{
+"sign": "G091",
+"freq": 20,
+"gloss": "HEADER?[G091]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "two joined figures"
+},
+{
+"sign": "G621",
+"freq": 20,
+"gloss": "CLOSER?[G621]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "box with partitions"
+},
+{
+"sign": "G236",
+"freq": 19,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "fish under caret + flanks"
+},
+{
+"sign": "G365",
+"freq": 19,
+"gloss": "BANNER",
+"assumption": "A8",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "pennant flag"
+},
+{
+"sign": "G374",
+"freq": 19,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G824",
+"freq": 19,
+"gloss": "HEADER?[G824]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G845",
+"freq": 19,
+"gloss": "DOUBLE-LENS-GOOD?",
+"assumption": "A7",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "crossed double lens"
+},
+{
+"sign": "G104",
+"freq": 18,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "man + chevron legs"
+},
+{
+"sign": "G320",
+"freq": 18,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "x-legged table"
+},
+{
+"sign": "G382",
+"freq": 18,
+"gloss": "MODIF?[G382]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G555",
+"freq": 18,
+"gloss": "MODIF?[G555]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "bowtie + X"
+},
+{
+"sign": "G679",
+"freq": 18,
+"gloss": "CLOSER?[G679]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "X under bar frame"
+},
+{
+"sign": "G354",
+"freq": 17,
+"gloss": "GOOD?[G354]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "trident on bar"
+},
+{
+"sign": "G752",
+"freq": 17,
+"gloss": "MODIF?[G752]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "jar w/ wheel inside"
+},
+{
+"sign": "G906",
+"freq": 17,
+"gloss": "TEN-FACING?",
+"assumption": "A4",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "facing crescents )("
+},
+{
+"sign": "G921",
+"freq": 17,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "small lens on curve"
+},
+{
+"sign": "G297",
+"freq": 16,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "3-prong bent claw"
+},
+{
+"sign": "G510",
+"freq": 16,
+"gloss": "HEADER?[G510]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "pole w/ square"
+},
+{
+"sign": "G831",
+"freq": 16,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "lens w/ 3 slashes"
+},
+{
+"sign": "G838",
+"freq": 16,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "lens w/ stem down"
+},
+{
+"sign": "G565",
+"freq": 15,
+"gloss": "CLOSER?[G565]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "winged bowtie + claws"
+},
+{
+"sign": "G636",
+"freq": 15,
+"gloss": "MODIF?[G636]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "capsule w/ strokes"
+},
+{
+"sign": "G844",
+"freq": 15,
+"gloss": "MODIF?[G844]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "lens pair w/ interior strokes"
+},
+{
+"sign": "G877",
+"freq": 15,
+"gloss": "GOOD?[G877]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "diamond w/ inner cross"
+},
+{
+"sign": "G063",
+"freq": 14,
+"gloss": "MODIF?[G063]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "Y-fork variant"
+},
+{
+"sign": "G130",
+"freq": 14,
+"gloss": "GOOD?[G130]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "man + rake overhead"
+},
+{
+"sign": "G243",
+"freq": 14,
+"gloss": "FISH(scaled)",
+"assumption": "A7",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "upright scaled fish"
+},
+{
+"sign": "G406",
+"freq": 14,
+"gloss": "MODIF?[G406]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "rake variant"
+},
+{
+"sign": "G500",
+"freq": 14,
+"gloss": "MODIF?[G500]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "split triangle"
+},
+{
+"sign": "G625",
+"freq": 14,
+"gloss": "HEADER?[G625]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "plain rectangle"
+},
+{
+"sign": "G065",
+"freq": 13,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "hatched bent band + fork"
+},
+{
+"sign": "G066",
+"freq": 13,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G072",
+"freq": 13,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "stick figure with round head"
+},
+{
+"sign": "G171",
+"freq": 13,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "pole with two loops"
+},
+{
+"sign": "G190",
+"freq": 13,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "circle with radiating legs"
+},
+{
+"sign": "G353",
+"freq": 13,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "variant"
+},
+{
+"sign": "G515",
+"freq": 13,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G519",
+"freq": 13,
+"gloss": "MODIF?[G519]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G257",
+"freq": 12,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G315",
+"freq": 12,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "H shape"
+},
+{
+"sign": "G484",
+"freq": 12,
+"gloss": "GOOD?[G484]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "hatched gable strip"
+},
+{
+"sign": "G552",
+"freq": 12,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bowtie + wave"
+},
+{
+"sign": "G703",
+"freq": 12,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "U w/ 4 teeth"
+},
+{
+"sign": "G746",
+"freq": 12,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "jar + hatch slashes"
+},
+{
+"sign": "G794",
+"freq": 12,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "lens w/ X flanks"
+},
+{
+"sign": "G064",
+"freq": 11,
+"gloss": "CLOSER?[G064]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "Y upside fork"
+},
+{
+"sign": "G097",
+"freq": 11,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "man inside post frame"
+},
+{
+"sign": "G161",
+"freq": 11,
+"gloss": "CLOSER?[G161]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "robed figure in frame"
+},
+{
+"sign": "G360",
+"freq": 11,
+"gloss": "HEADER?[G360]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "squared arch (pi shape)"
+},
+{
+"sign": "G540",
+"freq": 11,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "plain bowtie"
+},
+{
+"sign": "G554",
+"freq": 11,
+"gloss": "MODIF?[G554]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "bowtie + chevron"
+},
+{
+"sign": "G821",
+"freq": 11,
+"gloss": "GOOD?[G821]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "lens w/ 6 spokes narrow"
+},
+{
+"sign": "G111",
+"freq": 10,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "man + U vessel"
+},
+{
+"sign": "G222",
+"freq": 10,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "fish in brackets"
+},
+{
+"sign": "G269",
+"freq": 10,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "hatched bird in brackets"
+},
+{
+"sign": "G391",
+"freq": 10,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "Y w/ caret"
+},
+{
+"sign": "G467",
+"freq": 10,
+"gloss": "HEADER?[G467]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "A + dotted slash"
+},
+{
+"sign": "G605",
+"freq": 10,
+"gloss": "HEADER?[G605]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "measuring rod w/ box"
+},
+{
+"sign": "G747",
+"freq": 10,
+"gloss": "HEADER?[G747]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "jar banded"
+},
+{
+"sign": "G853",
+"freq": 10,
+"gloss": "HEADER?[G853]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "hatched diamond w/ rays"
+},
+{
+"sign": "G093",
+"freq": 9,
+"gloss": "GOOD?[G093]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "man with marked torso"
+},
+{
+"sign": "G204",
+"freq": 9,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "double-circle insect"
+},
+{
+"sign": "G241",
+"freq": 9,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "crossed fish + flanks"
+},
+{
+"sign": "G317",
+"freq": 9,
+"gloss": "HEADER?[G317]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "ladder 3-rung"
+},
+{
+"sign": "G337",
+"freq": 9,
+"gloss": "MODIF?[G337]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "crown filled"
+},
+{
+"sign": "G504",
+"freq": 9,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "cone under T"
+},
+{
+"sign": "G511",
+"freq": 9,
+"gloss": "HEADER?[G511]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "boxed grid pole"
+},
+{
+"sign": "G626",
+"freq": 9,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "box quartered dotted"
+},
+{
+"sign": "G702",
+"freq": 9,
+"gloss": "GOOD?[G702]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "U w/ 3 interior teeth"
+},
+{
+"sign": "G808",
+"freq": 9,
+"gloss": "HEADER?[G808]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "oval in oval"
+},
+{
+"sign": "G880",
+"freq": 9,
+"gloss": "HEADER?[G880]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "diamond w/ wheel center"
+},
+{
+"sign": "G927",
+"freq": 9,
+"gloss": "MODIF?[G927]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "double wave S"
+},
+{
+"sign": "G067",
+"freq": 8,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G136",
+"freq": 8,
+"gloss": "CLOSER?[G136]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "man + comb overhead"
+},
+{
+"sign": "G252",
+"freq": 8,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G260",
+"freq": 8,
+"gloss": "HEADER?[G260]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "crested bird"
+},
+{
+"sign": "G423",
+"freq": 8,
+"gloss": "GOOD?[G423]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "fence 3-post"
+},
+{
+"sign": "G518",
+"freq": 8,
+"gloss": "HEADER?[G518]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G556",
+"freq": 8,
+"gloss": "HEADER?[G556]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "bowtie + spur"
+},
+{
+"sign": "G604",
+"freq": 8,
+"gloss": "HEADER?[G604]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G611",
+"freq": 8,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "T hammer"
+},
+{
+"sign": "G792",
+"freq": 8,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "oval w/ center hole"
+},
+{
+"sign": "G018",
+"freq": 7,
+"gloss": "8ₛ",
+"assumption": "A3",
+"confidence": 55,
+"status": "READ",
+"shape": "stacked (4 over 4)?"
+},
+{
+"sign": "G019",
+"freq": 7,
+"gloss": "9ₛ",
+"assumption": "A3",
+"confidence": 55,
+"status": "READ",
+"shape": "stacked many (5 over 4)?"
+},
+{
+"sign": "G029",
+"freq": 7,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "diagonal chevron strokes <<<"
+},
+{
+"sign": "G137",
+"freq": 7,
+"gloss": "HEADER?[G137]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "man + slashes"
+},
+{
+"sign": "G215",
+"freq": 7,
+"gloss": "GOOD?[G215]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "3 stacked circles"
+},
+{
+"sign": "G244",
+"freq": 7,
+"gloss": "CLOSER?[G244]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "double-winged creature"
+},
+{
+"sign": "G267",
+"freq": 7,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bird in brackets"
+},
+{
+"sign": "G292",
+"freq": 7,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G336",
+"freq": 7,
+"gloss": "MODIF?[G336]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "crown hatched"
+},
+{
+"sign": "G346",
+"freq": 7,
+"gloss": "HEADER?[G346]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G370",
+"freq": 7,
+"gloss": "HEADER?[G370]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "pole with dot bead"
+},
+{
+"sign": "G371",
+"freq": 7,
+"gloss": "HEADER?[G371]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "pole with eye bead"
+},
+{
+"sign": "G401",
+"freq": 7,
+"gloss": "CLOSER?[G401]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "comb 4-tooth variant"
+},
+{
+"sign": "G545",
+"freq": 7,
+"gloss": "HEADER?[G545]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "small double bowtie"
+},
+{
+"sign": "G572",
+"freq": 7,
+"gloss": "MODIF?[G572]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G697",
+"freq": 7,
+"gloss": "CLOSER?[G697]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "plain U"
+},
+{
+"sign": "G710",
+"freq": 7,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "U + interior fork"
+},
+{
+"sign": "G772",
+"freq": 7,
+"gloss": "MODIF?[G772]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "pronged jar + comb"
+},
+{
+"sign": "G773",
+"freq": 7,
+"gloss": "MODIF?[G773]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "pronged jar + comb variant"
+},
+{
+"sign": "G856",
+"freq": 7,
+"gloss": "HEADER?[G856]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G868",
+"freq": 7,
+"gloss": "CLOSER?[G868]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G905",
+"freq": 7,
+"gloss": "TEN+?",
+"assumption": "A4",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "crescent pair w/ hook"
+},
+{
+"sign": "G924",
+"freq": 7,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "ribbed arc"
+},
+{
+"sign": "G036",
+"freq": 6,
+"gloss": "3₂",
+"assumption": "A3",
+"confidence": 80,
+"status": "READ",
+"shape": "3 long strokes variant"
+},
+{
+"sign": "G049",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "dots row in ( )"
+},
+{
+"sign": "G098",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "man variant"
+},
+{
+"sign": "G150",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G160",
+"freq": 6,
+"gloss": "HEADER?[G160]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G232",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "fish + flanking strokes"
+},
+{
+"sign": "G250",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "angular figure"
+},
+{
+"sign": "G298",
+"freq": 6,
+"gloss": "CLOSER?[G298]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "claw variant"
+},
+{
+"sign": "G326",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G380",
+"freq": 6,
+"gloss": "HEADER?[G380]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G408",
+"freq": 6,
+"gloss": "CLOSER?[G408]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "Y-fork wide"
+},
+{
+"sign": "G411",
+"freq": 6,
+"gloss": "CLOSER?[G411]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G436",
+"freq": 6,
+"gloss": "(hook)",
+"assumption": "A10",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "Z-hook"
+},
+{
+"sign": "G442",
+"freq": 6,
+"gloss": "MODIF?[G442]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G456",
+"freq": 6,
+"gloss": "HEADER?[G456]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "boxed pinwheel"
+},
+{
+"sign": "G468",
+"freq": 6,
+"gloss": "GOOD?[G468]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "A + dots"
+},
+{
+"sign": "G472",
+"freq": 6,
+"gloss": "GOOD?[G472]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "A + rake"
+},
+{
+"sign": "G600",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G776",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "triple-bud pod tall"
+},
+{
+"sign": "G804",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G812",
+"freq": 6,
+"gloss": "GOOD?[G812]",
+"assumption": "A13",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "oval w/ interior square"
+},
+{
+"sign": "G825",
+"freq": 6,
+"gloss": "HEADER?[G825]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "netted cone"
+},
+{
+"sign": "G842",
+"freq": 6,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "lens pair dotted flanks"
+},
+{
+"sign": "G849",
+"freq": 6,
+"gloss": "HEADER?[G849]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "diamond w/ stem"
+},
+{
+"sign": "G879",
+"freq": 6,
+"gloss": "MODIF?[G879]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "diamond hatched"
+},
+{
+"sign": "G930",
+"freq": 6,
+"gloss": "CLOSER?[G930]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G007",
+"freq": 5,
+"gloss": "7₁",
+"assumption": "A3",
+"confidence": 85,
+"status": "READ",
+"shape": "7 short strokes (wide)"
+},
+{
+"sign": "G014",
+"freq": 5,
+"gloss": "HEADER?[G014]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "stacked short strokes variant"
+},
+{
+"sign": "G015",
+"freq": 5,
+"gloss": "5ₛ",
+"assumption": "A3",
+"confidence": 55,
+"status": "READ",
+"shape": "stacked short strokes (3 over 2)"
+},
+{
+"sign": "G101",
+"freq": 5,
+"gloss": "MODIF?[G101]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G127",
+"freq": 5,
+"gloss": "HEADER?[G127]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G134",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G155",
+"freq": 5,
+"gloss": "CLOSER?[G155]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G159",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G167",
+"freq": 5,
+"gloss": "HEADER?[G167]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G219",
+"freq": 5,
+"gloss": "FISH₆",
+"assumption": "A7",
+"confidence": 45,
+"status": "READ",
+"shape": "fish with fins up"
+},
+{
+"sign": "G234",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "fish + side strokes"
+},
+{
+"sign": "G263",
+"freq": 5,
+"gloss": "HEADER?[G263]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G272",
+"freq": 5,
+"gloss": "HEADER?[G272]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "crab/scorpion in motion"
+},
+{
+"sign": "G279",
+"freq": 5,
+"gloss": "HEADER?[G279]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G285",
+"freq": 5,
+"gloss": "HEADER?[G285]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G300",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G302",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G322",
+"freq": 5,
+"gloss": "HEADER?[G322]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G392",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "slim fork"
+},
+{
+"sign": "G420",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G426",
+"freq": 5,
+"gloss": "CLOSER?[G426]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "sprouts in fence"
+},
+{
+"sign": "G490",
+"freq": 5,
+"gloss": "HEADER?[G490]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "sickle"
+},
+{
+"sign": "G513",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G521",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "trident pole on stand"
+},
+{
+"sign": "G564",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bowtie + comb slashes"
+},
+{
+"sign": "G592",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "dotted box pole"
+},
+{
+"sign": "G637",
+"freq": 5,
+"gloss": "MODIF?[G637]",
+"assumption": "A13",
+"confidence": 25,
+"status": "PARTIAL",
+"shape": "capsule slashed"
+},
+{
+"sign": "G698",
+"freq": 5,
+"gloss": "HEADER?[G698]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "narrow U"
+},
+{
+"sign": "G711",
+"freq": 5,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "U + X band"
+},
+{
+"sign": "G744",
+"freq": 5,
+"gloss": "HEADER?[G744]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": "jar + slashes left"
+},
+{
+"sign": "G851",
+"freq": 5,
+"gloss": "HEADER?[G851]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G871",
+"freq": 5,
+"gloss": "CLOSER?[G871]",
+"assumption": "A13",
+"confidence": 30,
+"status": "PARTIAL",
+"shape": ""
+},
+{
+"sign": "G006",
+"freq": 4,
+"gloss": "6₁",
+"assumption": "A3",
+"confidence": 85,
+"status": "READ",
+"shape": "6 short strokes"
+},
+{
+"sign": "G048",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "3 short strokes in ( )"
+},
+{
+"sign": "G073",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "figure between brackets"
+},
+{
+"sign": "G132",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G153",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G168",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G192",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G201",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G242",
+"freq": 4,
+"gloss": "FISH(horned)",
+"assumption": "A7",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "horned fish"
+},
+{
+"sign": "G264",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G278",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G308",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G318",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "table with 5 legs"
+},
+{
+"sign": "G319",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G328",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G347",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "dog/goat on legs"
+},
+{
+"sign": "G367",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G443",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "open bent stroke"
+},
+{
+"sign": "G491",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "banded sickle"
+},
+{
+"sign": "G492",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G502",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G517",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G543",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bowtie filled"
+},
+{
+"sign": "G561",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G597",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "banded box pole"
+},
+{
+"sign": "G622",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G634",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G681",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "arrowhead sprouting"
+},
+{
+"sign": "G716",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G791",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "circle"
+},
+{
+"sign": "G807",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G828",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "berry w/ lashes"
+},
+{
+"sign": "G834",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G870",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G922",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G931",
+"freq": 4,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G012",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G045",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G046",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G056",
+"freq": 3,
+"gloss": "12-GRID",
+"assumption": "A3",
+"confidence": 50,
+"status": "READ",
+"shape": "3x4 grid variant"
+},
+{
+"sign": "G080",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "X saltire"
+},
+{
+"sign": "G081",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G094",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "man in frame"
+},
+{
+"sign": "G096",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G103",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G105",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "man variant"
+},
+{
+"sign": "G110",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G128",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G139",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G145",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G146",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G193",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G202",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G216",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "4 stacked circles"
+},
+{
+"sign": "G221",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G227",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G268",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G281",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "strokes + hatched pod"
+},
+{
+"sign": "G286",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G291",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G296",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G301",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G310",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G352",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "variant"
+},
+{
+"sign": "G361",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G362",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G381",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G421",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "fenced crop row"
+},
+{
+"sign": "G425",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G452",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G501",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "triangle w/ bar"
+},
+{
+"sign": "G531",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G541",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G544",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "double bowtie"
+},
+{
+"sign": "G547",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G551",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G596",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G603",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G639",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G688",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G704",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "U w/ dot-stroke"
+},
+{
+"sign": "G712",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "U + curl"
+},
+{
+"sign": "G748",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G762",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G785",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "3-leaf sprig"
+},
+{
+"sign": "G797",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G805",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G823",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G852",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G893",
+"freq": 3,
+"gloss": "TEN?",
+"assumption": "A4",
+"confidence": 40,
+"status": "PARTIAL",
+"shape": "half-moon w/ slash"
+},
+{
+"sign": "G898",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G903",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G910",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G928",
+"freq": 3,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G028",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "4 diagonal strokes"
+},
+{
+"sign": "G041",
+"freq": 2,
+"gloss": "3₂",
+"assumption": "A3",
+"confidence": 80,
+"status": "READ",
+"shape": "3 long strokes variant"
+},
+{
+"sign": "G042",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "strokes + bracket + curve"
+},
+{
+"sign": "G044",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "3 hatched diagonals"
+},
+{
+"sign": "G062",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "Y-fork"
+},
+{
+"sign": "G075",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G092",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "trident-headed pole"
+},
+{
+"sign": "G099",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "naturalistic person"
+},
+{
+"sign": "G113",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G115",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G117",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "man + oval"
+},
+{
+"sign": "G118",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "man + two wheels"
+},
+{
+"sign": "G121",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G133",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G135",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G148",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G200",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "figure-eight"
+},
+{
+"sign": "G205",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "scorpion"
+},
+{
+"sign": "G217",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G223",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G229",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G251",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G277",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G287",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G294",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G299",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "claw variant"
+},
+{
+"sign": "G303",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G307",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G311",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G316",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G321",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "table slashed"
+},
+{
+"sign": "G323",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G324",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G342",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G343",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G345",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "horned ram"
+},
+{
+"sign": "G348",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G351",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G373",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G417",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "crossed comb"
+},
+{
+"sign": "G418",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G422",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "crop w/ hooks"
+},
+{
+"sign": "G441",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G444",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G445",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G450",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "zigzag wave"
+},
+{
+"sign": "G454",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G470",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "A + comb"
+},
+{
+"sign": "G479",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G512",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G526",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "post + double-E"
+},
+{
+"sign": "G532",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G533",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bowtie + slash rays"
+},
+{
+"sign": "G560",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G570",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G586",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G602",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G610",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G627",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G628",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G638",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G680",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G683",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "X w/ oval ends"
+},
+{
+"sign": "G685",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G689",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G709",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G715",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G719",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G721",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G727",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G728",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G732",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G733",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G735",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G749",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "jar + insect legs + lens"
+},
+{
+"sign": "G750",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G766",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G767",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "pronged jar tilted pair"
+},
+{
+"sign": "G786",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "3-bud stem comb"
+},
+{
+"sign": "G795",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G810",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G813",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G814",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G816",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G837",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G839",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G843",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G854",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G860",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G865",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G869",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G872",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G890",
+"freq": 2,
+"gloss": "TEN?",
+"assumption": "A4",
+"confidence": 45,
+"status": "READ",
+"shape": "D half-moon"
+},
+{
+"sign": "G891",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G899",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G901",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G908",
+"freq": 2,
+"gloss": "FORTY?",
+"assumption": "A4",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "quadruple crescents"
+},
+{
+"sign": "G909",
+"freq": 2,
+"gloss": "THIRTY?",
+"assumption": "A4",
+"confidence": 35,
+"status": "PARTIAL",
+"shape": "3 stacked crescents vertical"
+},
+{
+"sign": "G940",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "two fish + curl in brackets"
+},
+{
+"sign": "G950",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G956",
+"freq": 2,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G025",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "diagonal stroke group"
+},
+{
+"sign": "G026",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "diagonal dots"
+},
+{
+"sign": "G027",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "5 scattered short strokes"
+},
+{
+"sign": "G039",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "3 long strokes variant"
+},
+{
+"sign": "G047",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G050",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "6 long strokes in ( )"
+},
+{
+"sign": "G058",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "1 long stroke variant"
+},
+{
+"sign": "G069",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "3-branch pole"
+},
+{
+"sign": "G071",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "cross-branch pole"
+},
+{
+"sign": "G082",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G083",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G084",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G085",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G102",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G107",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G112",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G119",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G122",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G123",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G126",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G129",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G131",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G138",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G143",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G144",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G157",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G166",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G170",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G172",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G173",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G179",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G191",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G194",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G195",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G203",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G206",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G207",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G208",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G224",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G225",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G228",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G230",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G253",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G256",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G261",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G262",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G265",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G266",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G270",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "walking bird in brackets"
+},
+{
+"sign": "G271",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G275",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G280",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G290",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G293",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G295",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G305",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G306",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G309",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "claw + hook"
+},
+{
+"sign": "G325",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G329",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G330",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G340",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G344",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G363",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G375",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G376",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G383",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G386",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G389",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "Y 3-twig"
+},
+{
+"sign": "G393",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G394",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G409",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "flag-twig"
+},
+{
+"sign": "G410",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "twig slashes"
+},
+{
+"sign": "G412",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G424",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G428",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G429",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G458",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G462",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G465",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "A shape"
+},
+{
+"sign": "G466",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G471",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "A + strokes"
+},
+{
+"sign": "G474",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G475",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G481",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G483",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G493",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G494",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G505",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "cone under bar-frame"
+},
+{
+"sign": "G514",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G525",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "post + E flag"
+},
+{
+"sign": "G528",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "L-square + bar"
+},
+{
+"sign": "G534",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G535",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bowtie + hook"
+},
+{
+"sign": "G542",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bowtie w/ stroke"
+},
+{
+"sign": "G546",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G562",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G563",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "narrow bowtie framed"
+},
+{
+"sign": "G571",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G573",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G577",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G578",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G579",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G593",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G599",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G601",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G606",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G620",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G623",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "box w/ U inside"
+},
+{
+"sign": "G629",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "box combed"
+},
+{
+"sign": "G631",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G633",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G635",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G640",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G642",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G646",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G647",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G678",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G682",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G684",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G686",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G687",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G693",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G708",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G713",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G714",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G720",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G723",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G725",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G729",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G734",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G743",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G761",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G763",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G764",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G765",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "pronged jar + interior strokes"
+},
+{
+"sign": "G768",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G770",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G775",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "triple-bud pod"
+},
+{
+"sign": "G778",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "horns + lens arrows"
+},
+{
+"sign": "G780",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "plain paired horns"
+},
+{
+"sign": "G782",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G784",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G793",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G796",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G801",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G809",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G811",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G818",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G822",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G830",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G833",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G836",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G841",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G855",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G858",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G859",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G862",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G863",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G864",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G866",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G874",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G875",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G878",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G894",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G895",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G896",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "ribbed half-moon"
+},
+{
+"sign": "G897",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "banded half-moon"
+},
+{
+"sign": "G902",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G907",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G912",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G914",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G918",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G925",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G932",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G933",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G942",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G944",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "fish + table + strokes"
+},
+{
+"sign": "G945",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G946",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G947",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G952",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "bird in egg"
+},
+{
+"sign": "G953",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G958",
+"freq": 1,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G037",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "5 long strokes"
+},
+{
+"sign": "G051",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "strokes under box lid"
+},
+{
+"sign": "G057",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "grid in brackets"
+},
+{
+"sign": "G059",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G106",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G116",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G141",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G147",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G152",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G169",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G177",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G178",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G180",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G209",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G237",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G276",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G304",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G327",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G338",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G341",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "hatched quadruped (goat)"
+},
+{
+"sign": "G372",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G385",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G387",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G402",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G404",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G427",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G430",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G451",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G457",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G461",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G469",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G473",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G506",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G516",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G576",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G591",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G694",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G699",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G707",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G718",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G731",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G736",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G751",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G753",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G777",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "paired horns w/ curl"
+},
+{
+"sign": "G781",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "horns variant"
+},
+{
+"sign": "G783",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "horns + 3 buds"
+},
+{
+"sign": "G799",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G815",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G826",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G827",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G829",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G835",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G873",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G876",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G911",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G919",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G926",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G943",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": ""
+},
+{
+"sign": "G951",
+"freq": 0,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
+"shape": "figure w/ headdress"
+}
+]

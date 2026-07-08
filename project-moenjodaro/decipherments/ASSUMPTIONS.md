@@ -15,6 +15,8 @@ Every gloss in this folder traces to one of these assumptions. Change an assumpt
 | A10 | Frequent unclassified signs glossed as connectives/standards with low confidence | community placement only | WEAK |
 | A11 | Lexicalized compounds decomposed per DC-1 table (e.g. G226 → 2₁ FISH₁ 2₁) | vision (M-1118) + decomposition sensitivity (+28% constructions) | SUPPORTED |
 | A12 | NO phonetic values are assumed anywhere. Readings are semasiographic. | internal evidence insufficient for phonetics | design principle |
+| A13 | Slot-induced glosses (round 2): unread signs glossed by the slot they dominantly occupy inside intent-classified texts | slot shares ≥40–50%, n≥5 | EXPERIMENTAL (weak) |
+| A14 | Round-3 leap ledger (each individually tagged LEAP-2..6 in `round3_long_texts.md`): G921=G920 allograph; G374 office-satellite; post-numeral slot licenses counted-good class; G063 operator-linker; G455 grade mark. **LEAP-1 (rare signs = party signatures) was TESTED AND REJECTED** (tail enrichment 1.24×, p=0.46) and is NOT used. | vision + KWIC + the held-out-verified [num][noun] construction | EXPERIMENTAL (leaps, labeled inline) |
 
 ## What would falsify what
 - A3 units-distinction dies if short/long strokes freely substitute in doublet pairs (they don't so far: G031↔G032 and G002↔G003 swaps stay *within* register).

@@ -1,0 +1,10 @@
+{
+ "n_multi_record_texts": 182,
+ "mean_tail_len": 2.06,
+ "rare_rate_head": 0.0451,
+ "rare_rate_tail": 0.056,
+ "enrichment_tail_vs_head": 1.24,
+ "fisher_p": 0.458,
+ "control_rare_rate_pre_terminal_ordinary": 0.0261,
+ "rare_defined_as": "corpus freq <= 3 (decomposed working set)"
+}
