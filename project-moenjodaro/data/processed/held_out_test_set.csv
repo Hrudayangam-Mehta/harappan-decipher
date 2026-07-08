@@ -1,0 +1,626 @@
+Artifact_ID,Corpus_Source,Find_Spot,Site_Region,Object_Type,Material,Image_URL,Image_License,Sign_Sequence_Original,Sign_Sequence_Normalized,Canonical_Sign_Sequence,Sign_System,Reading_Direction,Motif_Class,Stroke_Mark_Count,Date_BCE_Start,Date_BCE_End,Damage_Level,Inscription_Length,Duplicate_Of,Record_Confidence,_cisi_key,_prio,Is_Primary,_cisi_base
+IWDB:50,indus-website,Bhirrana,,SEAL:S,,,,390-3-3,G390 G003 G003,C390 C003 C003,G,L/R,buffalo,,,,0,3,,1.00,,1,True,
+IWDB:135,indus-website,Dholavira,,SEAL:R,Clay,,,590-407-790-32,G590 G407 G790 G032,C590 C407 C790 C032,G,R/L,,,,,0,4,,1.00,,1,True,
+IWDB:153,indus-website,Farmana,,SEAL:S,Steatite,,,390-371,G390 G371,C390 C371,G,R/L,other:Bull1:J,,,,0,2,,1.00,,1,True,
+IWDB:234,indus-website,Harappa,,TAB:I,Steatite,,,400-156-435-255,G400 G156 G435 G255,C400 C156 C435 C255,G,L/R,,,,,0,4,,1.00,,1,True,
+IWDB:316,indus-website,Harappa,,TAB:B,Faience,,,740-904-240,G740 G904 G240,C740 C904 C240,G,R/L,,,,,0,3,,1.00,,1,True,
+IWDB:321,indus-website,,,SEAL:S,,,,90-740-103-741-66,G090 G740 G103 G741 G066,C090 C740 C103 C741 C066,G,R/L,other:Bull1:J,,,,0,5,,0.80,,1,True,
+IWDB:613,indus-website,Harappa,,POT:T:g,Clay,,,520-235,G520 G235,C520 C235,G,R/L,,,,,0,2,,1.00,,1,True,
+IWDB:719,indus-website,Harappa,,POT:T:g,Clay,,,740-176,G740 G176,C740 C176,G,R/L,,,,,0,2,,1.00,,1,True,
+IWDB:730,indus-website,Harappa,,TAB:B,Faience,,,400-740-17-503,G400 G740 G017 G503,C400 C740 C017 C503,G,R/L,rhinoceros,,,,0,4,,1.00,,1,True,
+IWDB:951,indus-website,Dholavira,,SEAL:S,,,,390-4-2-817,G390 G004 G002 G817,C390 C004 C002 C817,G,R/L,other:Bull1:U,,,,0,4,,1.00,,1,True,
+IWDB:2155,indus-website,Mohenjo-daro,,POT:T:g,Clay,,,740-5,G740 G005,C740 C005,G,L/R,,,,,0,2,,1.00,,1,True,
+IWDB:2368,indus-website,Mohenjo-daro,,IMPL,Copper,,,821-1-480-850-595-391,G821 G001 G480 G850 G595 G391,C821 C001 C480 C850 C595 C391,G,R/L,,,,,0,6,,1.00,,1,True,
+IWDB:2520,indus-website,Mohenjo-daro,,TAB:C,Copper,,,740-752-615-503,G740 G752 G615 G503,C740 C752 C615 C503,G,R/L,,,,,0,4,,1.00,,1,True,
+IWDB:2942,indus-website,Dholavira,,SEAL:S,,,,621-740-514,G621 G740 G514,C621 C740 C514,G,R/L,other:Bull1:U,,,,0,3,,1.00,,1,True,
+IWDB:3335,indus-website,,,SEAL:S,,,,740-205-32-2-390-590-32,G740 G205 G032 G002 G390 G590 G032,C740 C205 C032 C002 C390 C590 C032,G,R/L,other:Bull1:J,,,,0,7,,0.80,,1,True,
+IWDB:3900,indus-website,Kanmer,,IMPL,Terracotta,,,413-933-31,G413 G933 G031,C413 C933 C031,G,R/L,other:Bull1,,,,0,3,,1.00,,1,True,
+IWDB:4161,indus-website,Dholavira,,SEAL:R,,,,64-4-2-1-740-176,G064 G004 G002 G001 G740 G176,C064 C004 C002 C001 C740 C176,G,R/L,,,,,0,6,,1.00,,1,True,
+IWDB:4166,indus-website,Dholavira,,TAB:I,,,,776-440-3-421,G776 G440 G003 G421,C776 C440 C003 C421,G,R/L,,,,,0,4,,1.00,,1,True,
+IWDB:4221,indus-website,Dholavira,,SEAL:S,Steatite,,,740-760-234-741-740-590,G740 G760 G234 G741 G740 G590,C740 C760 C234 C741 C740 C590,G,R/L,other:Bull1:U,,,,0,6,,1.00,,1,True,
+IWDB:4260,indus-website,Dholavira,,SEAL:R,,,,390-16-2-861,G390 G016 G002 G861,C390 C016 C002 C861,G,R/L,,,,,0,4,,1.00,,1,True,
+IWDB:4287,indus-website,Dholavira,,SEAL:S,Steatite,,,740-798-706-61-60-550,G740 G798 G706 G061 G060 G550,C740 C798 C706 C061 C060 C550,G,R/L,,,,,0,6,,1.00,,1,True,
+IWDB:5227,indus-website,Karzakan,,SEAL:C,,,,220-455-31-91,G220 G455 G031 G091,C220 C455 C031 C091,G,R/L,other:gaur,,,,0,4,,1.00,,1,True,
+IWDB:5236,indus-website,Lakhanjo-daro,,SEAL:S,Steatite,,,740-405-590-60-146,G740 G405 G590 G060 G146,C740 C405 C590 C060 C146,G,R/L,other:Bull1:W,,,,0,5,,1.00,,1,True,
+IWDB:5244,indus-website,Lakhanjo-daro,,TAG,Terracotta,,,740-706,G740 G706,C740 C706,G,R/L,other:Bull1,,,,0,2,,1.00,,1,True,
+LIPI:12.1,lipi,Allahdino,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/Ad-7_A.jpg,,+740-142-000/000-388-000+,G740 G142 G000 / G000 G388 G000,C740 C142 C000 / C000 C388 C000,G,R/L,none,,,,3,6,,0.32,AD-7,0,True,AD-7
+LIPI:22.1,lipi,Bala-kot,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/Blk-4_A.jpg,,+527-554-298-368-634+,G527 G554 G298 G368 G634,C527 C554 C298 C368 C634,G,R/L,unicorn,,,,1,5,,0.94,BLK-4,0,True,BLK-4
+LIPI:30.1,lipi,Banawali,Eastern Headwaters,SEAL:S,,data/raw/lipi/public/seal_images/B-5_imp_a.jpg,,+002-817+,G002 G817,C002 C817,G,R/L,bull,,,,0,2,,1.00,B-5,0,True,B-5
+LIPI:32.1,lipi,Banawali,Eastern Headwaters,SEAL:S,Steatite,data/raw/lipi/public/seal_images/B-8_imp_a.jpg,,+740-061+,G740 G061,C740 C061,G,R/L,goat,,,,0,2,,1.00,B-8,0,True,B-8
+LIPI:46.1,lipi,Banawali,Eastern Headwaters,POT:T:g,Clay,data/raw/lipi/public/seal_images/B-30_A.jpg,,+740-000[,G740 G000 ?,C740 C000 C,G,unknown,none,,,,4,2,,0.26,B-30,0,True,B-30
+LIPI:62.1,lipi,Chanhu-daro,Lower Indus,SEAL:S,Steatite,,,+000-100-240-220-032-002-861+,G000 G100 G240 G220 G032 G002 G861,C000 C100 C240 C220 C032 C002 C861,G,R/L,unicorn,,,,0,7,,0.50,C-65,0,True,C-65
+LIPI:69.1,lipi,Chanhu-daro,Lower Indus,SEAL:S,Steatite,,,+740-176-032-002-861+,G740 G176 G032 G002 G861,C740 C176 C032 C002 C861,G,R/L,unicorn,,,,0,5,,1.00,C-60,0,True,C-60
+LIPI:78.1,lipi,Chanhu-daro,Lower Indus,SEAL:S,Steatite,,,+000-000-000/000-861-002-906-003+,G000 G000 G000 / G000 G861 G002 G906 G003,C000 C000 C000 / C000 C861 C002 C906 C003,G,unknown,unicorn,,,,3,8,,0.32,C-71,0,True,C-71
+LIPI:80.1,lipi,Chanhu-daro,Lower Indus,SEAL:S,Steatite,,,+526-388+,G526 G388,C526 C388,G,R/L,unicorn,,,,0,2,,1.00,C-61,0,True,C-61
+LIPI:83.1,lipi,Chanhu-daro,Lower Indus,SEAL:S,Steatite,,,]176-220-415-060-920+,? G176 G220 G415 G060 G920,C C176 C220 C415 C060 C920,G,R/L,unicorn,,,,2,5,,0.63,C-62,0,True,C-62
+LIPI:87.1,lipi,Chanhu-daro,Lower Indus,SEAL:S,Steatite,,,+520-233-803-002-817+,G520 G233 G803 G002 G817,C520 C233 C803 C002 C817,G,R/L,unicorn,,,,1,5,,0.94,C-67,0,True,C-67
+LIPI:96.1,lipi,Chanhu-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/C-8_imp_a.jpg,,+740-803-233-741-250-579+,G740 G803 G233 G741 G250 G579,C740 C803 C233 C741 C250 C579,G,R/L,unicorn,,,,0,6,,1.00,C-8,0,True,C-8
+LIPI:126.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,Steatite,,,+740-760-000-742-013/742-552+,G740 G760 G000 G742 G013 / G742 G552,C740 C760 C000 C742 C013 / C742 C552,G,unknown,other:comp,,,,0,7,,0.50,,0,True,
+LIPI:128.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,Steatite,,,+156-019+,G156 G019,C156 C019,G,R/L,unicorn,,,,0,2,,1.00,,0,True,
+LIPI:135.1,lipi,Dholavira,Gujarat/Kutch,SEAL:R,Clay,,,+590-407-790-032+,G590 G407 G790 G032,C590 C407 C790 C032,G,R/L,none,,,,0,4,,1.00,,0,True,
+LIPI:139.1,lipi,Dholavira,Gujarat/Kutch,SEAL:R,Steatite,,,+740-100-407-590+,G740 G100 G407 G590,C740 C100 C407 C590,G,R/L,none,,,,0,4,,1.00,,0,True,
+LIPI:141.1,lipi,Dholavira,Gujarat/Kutch,TAG:L,Clay,,,+090-740-000[,G090 G740 G000 ?,C090 C740 C000 C,G,R/L,none,,,,4,3,,0.26,,0,True,
+LIPI:164.1,lipi,Harappa,Inter-Riverine,MISC,Brick,,,+520-001-090-000[,G520 G001 G090 G000 ?,C520 C001 C090 C000 C,G,R/L,none,,,,3,4,,0.32,H-1507,0,True,H-1507
+LIPI:169.1,lipi,Harappa,Inter-Riverine,POT:T:g,,,,+740-000[,G740 G000 ?,C740 C000 C,G,unknown,none,,,,4,2,,0.26,H-1360,0,True,H-1360
+LIPI:174.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,]590-220-003+,? G590 G220 G003,C C590 C220 C003,G,R/L,none,,,,4,3,,0.51,H-1394,0,True,H-1394
+LIPI:183.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+415-000-160+,G415 G000 G160,C415 C000 C160,G,unknown,none,,,,4,3,,0.26,,0,True,
+LIPI:186.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,]000-000-220+,? G000 G000 G220,C C000 C000 C220,G,unknown,none,,,,4,3,,0.26,H-1403,0,True,H-1403
+LIPI:200.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+031-034-060-692[,G031 G034 G060 G692 ?,C031 C034 C060 C692 C,G,R/L,none,,,,4,4,,0.51,H-1400,0,True,H-1400
+LIPI:205.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-661_imp_a.jpg,,+740-055-806+,G740 G055 G806,C740 C055 C806,G,R/L,none,,,,0,3,,1.00,H-661,0,True,H-661
+LIPI:210.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+527-550[,G527 G550 ?,C527 C550 C,G,L/R,none,,,,4,2,,0.51,H-1310,0,True,H-1310
+LIPI:222.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+824-032-578-415+,G824 G032 G578 G415,C824 C032 C578 C415,G,R/L,other:bult,,,,0,4,,1.00,H-1354,0,True,H-1354
+LIPI:230.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,]000-700[,? G000 G700 ?,C C000 C700 C,G,unknown,none,,,,4,2,,0.26,H-1340,0,True,H-1340
+LIPI:234.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+868-705-590+,G868 G705 G590,C868 C705 C590,G,L/R,none,,,,1,3,,0.94,,0,True,
+LIPI:249.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+400-892-831+,G400 G892 G831,C400 C892 C831,G,R/L,none,,,,0,3,,1.00,H-1133,0,True,H-1133
+LIPI:259.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,,,+400-740-575-017-920-320-798-002-861+,G400 G740 G575 G017 G920 G320 G798 G002 G861,C400 C740 C575 C017 C920 C320 C798 C002 C861,G,R/L,unicorn,,,,1,9,,0.94,H-1051,0,True,H-1051
+LIPI:260.2,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+400-740-176+,G400 G740 G176,C400 C740 C176,G,R/L,none,,,,0,3,,1.00,,0,True,
+LIPI:262.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,]000-001-031-790+,? G000 G001 G031 G790,C C000 C001 C031 C790,G,R/L,none,,,,4,4,,0.26,H-1196,0,True,H-1196
+LIPI:290.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+033-700+,G033 G700,C033 C700,G,R/L,none,,,,3,2,,0.82,H-1112,0,True,H-1112
+LIPI:307.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,]000-760-382+,? G000 G760 G382,C C000 C760 C382,G,R/L,none,,,,4,3,,0.26,H-1122,0,True,H-1122
+LIPI:321.1,lipi,,Other,SEAL:S,,,,+090-740-103-741-066+,G090 G740 G103 G741 G066,C090 C740 C103 C741 C066,G,R/L,unicorn,,,,0,5,,0.80,,0,True,
+LIPI:325.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+000-740+,G000 G740,C000 C740,G,R/L,none,,,,4,2,,0.26,,0,True,
+LIPI:329.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,]155-033+,? G155 G033,C C155 C033,G,R/L,none,,,,4,2,,0.51,,0,True,
+LIPI:362.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+003-000[,G003 G000 ?,C003 C000 C,G,unknown,none,,,,4,2,,0.26,,0,True,
+LIPI:370.1,lipi,Harappa,Inter-Riverine,TAB:B,Clay,,,+317-740-335-740-176-002-920-491+,G317 G740 G335 G740 G176 G002 G920 G491,C317 C740 C335 C740 C176 C002 C920 C491,G,R/L,none,,,,0,8,,1.00,H-2016,0,True,H-2016
+LIPI:408.1,lipi,Harappa,Inter-Riverine,BNGL,Clay,,,+540-000[,G540 G000 ?,C540 C000 C,G,unknown,none,,,,4,2,,0.26,H-2574,0,True,H-2574
+LIPI:412.1,lipi,Harappa,Inter-Riverine,TAB:B,Clay,,,+033-705-235[,G033 G705 G235 ?,C033 C705 C235 C,G,L/R,none,,,,4,3,,0.51,H-2014,0,True,H-2014
+LIPI:432.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,]711-335-575-413+,? G711 G335 G575 G413,C C711 C335 C575 C413,G,R/L,none,,,,2,4,,0.63,H-1820,0,True,H-1820
+LIPI:433.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+740-843+,G740 G843,C740 C843,G,L/R,none,,,,0,2,,1.00,H-1905,0,True,H-1905
+LIPI:439.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+400-158[,G400 G158 ?,C400 C158 C,G,R/L,none,,,,4,2,,0.51,H-1809,0,True,H-1809
+LIPI:486.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+700-000[,G700 G000 ?,C700 C000 C,G,unknown,none,,,,4,2,,0.26,H-2060,0,True,H-2060
+LIPI:496.1,lipi,Harappa,Inter-Riverine,TAB:B,,,,+740-000+,G740 G000,C740 C000,G,R/L,,,,,4,2,,0.26,H-1786,0,True,H-1786
+LIPI:514.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,]000-171-067+,? G000 G171 G067,C C000 C171 C067,G,R/L,other:bult,,,,4,3,,0.26,H-2048,0,True,H-2048
+LIPI:525.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,]000-745[,? G000 G745 ?,C C000 C745 C,G,unknown,none,,,,4,2,,0.26,H-2372,0,True,H-2372
+LIPI:543.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+000-480-003-064-002-003-861+,G000 G480 G003 G064 G002 G003 G861,C000 C480 C003 C064 C002 C003 C861,G,R/L,none,,,,4,7,,0.26,,0,True,
+LIPI:561.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,]525-550-033-705-000+,? G525 G550 G033 G705 G000,C C525 C550 C033 C705 C000,G,L/R,none,,,,2,5,,0.38,H-1815,0,True,H-1815
+LIPI:571.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+740-806[,G740 G806 ?,C740 C806 C,G,R/L,none,,,,4,2,,0.51,H-1852,0,True,H-1852
+LIPI:582.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+740-519-741[,G740 G519 G741 ?,C740 C519 C741 C,G,R/L,none,,,,2,3,,0.63,H-1821,0,True,H-1821
+LIPI:584.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+000-711-335-575-413+,G000 G711 G335 G575 G413,C000 C711 C335 C575 C413,G,R/L,none,,,,2,5,,0.38,H-1819,0,True,H-1819
+LIPI:606.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+090-740-400-000-000[,G090 G740 G400 G000 G000 ?,C090 C740 C400 C000 C000 C,G,R/L,none,,,,4,5,,0.26,H-2334,0,True,H-2334
+LIPI:608.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+740-000[,G740 G000 ?,C740 C000 C,G,unknown,none,,,,4,2,,0.26,H-2367,0,True,H-2367
+LIPI:613.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+520-235+,G520 G235,C520 C235,G,R/L,none,,,,4,2,,0.76,,0,True,
+LIPI:620.1,lipi,Harappa,Inter-Riverine,TAB:B,Clay,,,]000-140-000+,? G000 G140 G000,C C000 C140 C000,G,R/L,,,,,3,3,,0.32,H-2008,0,True,H-2008
+LIPI:650.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+700-000[,G700 G000 ?,C700 C000 C,G,unknown,none,,,,2,2,,0.38,H-1849,0,True,H-1849
+LIPI:654.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+400-740-388+,G400 G740 G388,C400 C740 C388,G,L/R,none,,,,1,3,,0.94,H-1863,0,True,H-1863
+LIPI:669.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+167[,G167 ?,C167 C,G,unknown,none,,,,4,1,,0.51,H-2053,0,True,H-2053
+LIPI:691.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+740-240-235[,G740 G240 G235 ?,C740 C240 C235 C,G,R/L,other:fish,,,,4,3,,0.51,H-2056,0,True,H-2056
+LIPI:697.1,lipi,Harappa,Inter-Riverine,TAB:B,Clay,,,+700-032-000-091+,G700 G032 G000 G091,C700 C032 C000 C091,G,unknown,other:gavi,,,,2,4,,0.38,H-2000,0,True,H-2000
+LIPI:715.1,lipi,Harappa,Inter-Riverine,POT:T:s,Clay,,,+016-220-382+,G016 G220 G382,C016 C220 C382,G,R/L,none,,,,4,3,,0.76,H-1734,0,True,H-1734
+LIPI:716.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,]520-460-495[,? G520 G460 G495 ?,C C520 C460 C495 C,G,R/L,none,,,,4,3,,0.51,H-2337,0,True,H-2337
+LIPI:720.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+000-700+,G000 G700,C000 C700,G,unknown,none,,,,4,2,,0.26,,0,True,
+LIPI:738.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+700-034-690-365[,G700 G034 G690 G365 ?,C700 C034 C690 C365 C,G,R/L,none,,,,4,4,,0.51,H-2074,0,True,H-2074
+LIPI:746.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+400-740-176-240+,G400 G740 G176 G240,C400 C740 C176 C240,G,R/L,other:fish,,,,0,4,,1.00,H-2200,0,True,H-2200
+LIPI:760.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+740-803-060-550+,G740 G803 G060 G550,C740 C803 C060 C550,G,R/L,other:fish,,,,0,4,,1.00,H-2040,0,True,H-2040
+LIPI:782.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,]000[,? G000 ?,C C000 C,G,unknown,other:fish,,,,5,1,,0.20,H-2203,0,True,H-2203
+LIPI:786.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+255-033+,G255 G033,C255 C033,G,R/L,none,,,,1,2,,0.94,H-2099,0,True,H-2099
+LIPI:790.1,lipi,Harappa,Inter-Riverine,TAB:B,Clay,,,+400-740-440+,G400 G740 G440,C400 C740 C440,G,R/L,other:gavi,,,,2,3,,0.88,H-1961,0,True,H-1961
+LIPI:799.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,]435-255+,? G435 G255,C C435 C255,G,R/L,none,,,,4,2,,0.51,H-2065,0,True,H-2065
+LIPI:805.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+154-806-470-002-861+,G154 G806 G470 G002 G861,C154 C806 C470 C002 C861,G,R/L,none,,,,1,5,,0.94,H-1788,0,True,H-1788
+LIPI:809.1,lipi,Harappa,Inter-Riverine,POT:T:s,Clay,,,]154-806-000[,? G154 G806 G000 ?,C C154 C806 C000 C,G,R/L,none,,,,4,3,,0.26,H-1731,0,True,H-1731
+LIPI:814.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+001-480-388-032+,G001 G480 G388 G032,C001 C480 C388 C032,G,unknown,none,,,,1,4,,0.94,H-2134,0,True,H-2134
+LIPI:819.1,lipi,Harappa,Inter-Riverine,ROD,Ivory,,,+033-000-000-000[,G033 G000 G000 G000 ?,C033 C000 C000 C000 C,G,unknown,other:mult,,,,2,4,,0.38,,0,True,
+LIPI:825.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,,,+892-590+,G892 G590,C892 C590,G,L/R,none,,,,3,2,,0.82,H-1691,0,True,H-1691
+LIPI:872.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+154[,G154 ?,C154 C,G,unknown,none,,,,4,1,,0.51,H-2067,0,True,H-2067
+LIPI:900.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+400-740-000[,G400 G740 G000 ?,C400 C740 C000 C,G,R/L,none,,,,4,3,,0.26,H-2243,0,True,H-2243
+LIPI:925.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,,,+000-415-176-000+,G000 G415 G176 G000,C000 C415 C176 C000,G,R/L,none,,,,2,4,,0.38,H-1838,0,True,H-1838
+LIPI:940.1,lipi,Harappa,Inter-Riverine,TAG:L,Clay,,,+033-413-893-405-090-405-326[,G033 G413 G893 G405 G090 G405 G326 ?,C033 C413 C893 C405 C090 C405 C326 C,G,R/L,none,,,,4,7,,0.51,H-1720,0,True,H-1720
+LIPI:950.1,lipi,Harappa,Inter-Riverine,TAG:P,Clay,,,+000-740+,G000 G740,C000 C740,G,unknown,other:othr,,,,1,2,,0.44,H-1538,0,True,H-1538
+LIPI:969.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+031-697+,G031 G697,C031 C697,G,unknown,none,,,,4,2,,0.76,,0,True,
+LIPI:1005.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,,,+595-641+,G595 G641,C595 C641,G,unknown,none,,,,0,2,,1.00,H-1708,0,True,H-1708
+LIPI:1008.1,lipi,Harappa,Inter-Riverine,POT:T:s,Clay,,,+440+,G440,C440,G,unknown,none,,,,4,1,,0.76,H-1761,0,True,H-1761
+LIPI:1012.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,,,+400-265[,G400 G265 ?,C400 C265 C,G,R/L,none,,,,4,2,,0.51,H-1712,0,True,H-1712
+LIPI:1030.1,lipi,Harappa,Inter-Riverine,POT:T:s,Clay,,,]034-002-817[,? G034 G002 G817 ?,C C034 C002 C817 C,G,R/L,none,,,,4,3,,0.51,H-1739,0,True,H-1739
+LIPI:1047.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+002-003+,G002 G003,C002 C003,G,unknown,none,,,,4,2,,0.76,,0,True,
+LIPI:1065.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-4_imp_a.jpg,,+220-063-051+,G220 G063 G051,C220 C063 C051,G,R/L,unicorn,,,,0,3,,1.00,H-4,0,True,H-4
+LIPI:1067.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-6_imp_a.jpg,,+317-890-001-032-776-625+,G317 G890 G001 G032 G776 G625,C317 C890 C001 C032 C776 C625,G,R/L,unicorn,,,,0,6,,1.00,H-6,0,True,H-6
+LIPI:1085.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-25_imp_a.jpg,,+740-900-003-806-033-705-235-055+,G740 G900 G003 G806 G033 G705 G235 G055,C740 C900 C003 C806 C033 C705 C235 C055,G,R/L,unicorn,,,,0,8,,1.00,H-25,0,True,H-25
+LIPI:1090.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-30_imp_a.jpg,,+740-760-033-706-000-000[,G740 G760 G033 G706 G000 G000 ?,C740 C760 C033 C706 C000 C000 C,G,R/L,unicorn,,,,3,6,,0.32,H-30,0,True,H-30
+LIPI:1113.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-54_imp_a.jpg,,+390-003-368-817+,G390 G003 G368 G817,C390 C003 C368 C817,G,R/L,unicorn,,,,0,4,,1.00,H-54,0,True,H-54
+LIPI:1116.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-57_imp_a.jpg,,+159-057+,G159 G057,C159 C057,G,R/L,unicorn,,,,0,2,,1.00,H-57,0,True,H-57
+LIPI:1126.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-67_imp_a.jpg,,+592-031+,G592 G031,C592 C031,G,R/L,unicorn,,,,0,2,,1.00,H-67,0,True,H-67
+LIPI:1129.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-70_imp_a.jpg,,+390-003-491+,G390 G003 G491,C390 C003 C491,G,R/L,unicorn,,,,0,3,,1.00,H-70,0,True,H-70
+LIPI:1134.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-76_imp_a.jpg,,+740-100-240-235-741-175-132+,G740 G100 G240 G235 G741 G175 G132,C740 C100 C240 C235 C741 C175 C132,G,R/L,other:gaur,,,,0,7,,1.00,H-76,0,True,H-76
+LIPI:1144.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-88_imp_a.jpg,,+740-032-840-820+,G740 G032 G840 G820,C740 C032 C840 C820,G,R/L,rhinoceros,,,,0,4,,1.00,H-88,0,True,H-88
+LIPI:1145.1,lipi,Harappa,Inter-Riverine,SEAL:S,,data/raw/lipi/public/seal_images/H-89_imp_a.jpg,,+232-240-741-060-920+,G232 G240 G741 G060 G920,C232 C240 C741 C060 C920,G,R/L,elephant,,,,0,5,,1.00,H-89,0,True,H-89
+LIPI:1164.1,lipi,Harappa,Inter-Riverine,MISC,,data/raw/lipi/public/seal_images/H-1014_A_1_100_.jpg,,+407-016-013-861+,G407 G016 G013 G861,C407 C016 C013 C861,G,R/L,none,,,,2,4,,0.88,H-1014,0,True,H-1014
+LIPI:1171.1,lipi,Harappa,Inter-Riverine,SEAL:R,,data/raw/lipi/public/seal_images/H-130_imp_a.jpg,,+409-032-845-033-705-231-806-002-595-812-125-717+,G409 G032 G845 G033 G705 G231 G806 G002 G595 G812 G125 G717,C409 C032 C845 C033 C705 C231 C806 C002 C595 C812 C125 C717,G,R/L,none,,,,0,12,,1.00,H-130,0,True,H-130
+LIPI:1172.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-131_imp_a.jpg,,+740-032-840-233-240-033-706-055-002-595-575-794-000+,G740 G032 G840 G233 G240 G033 G706 G055 G002 G595 G575 G794 G000,C740 C032 C840 C233 C240 C033 C706 C055 C002 C595 C575 C794 C000,G,R/L,none,,,,4,13,,0.26,H-131,0,True,H-131
+LIPI:1177.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-136_imp_a.jpg,,+405-585-033-705-235-000[,G405 G585 G033 G705 G235 G000 ?,C405 C585 C033 C705 C235 C000 C,G,R/L,none,,,,4,6,,0.26,H-136,0,True,H-136
+LIPI:1178.1,lipi,Harappa,Inter-Riverine,SEAL:R,,data/raw/lipi/public/seal_images/H-137_imp_a.jpg,,+740-443-388-033-705-233-002-817+,G740 G443 G388 G033 G705 G233 G002 G817,C740 C443 C388 C033 C705 C233 C002 C817,G,R/L,none,,,,0,8,,1.00,H-137,0,True,H-137
+LIPI:1199.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-158_imp_a.jpg,,+154-806-472-001-740-405-590+,G154 G806 G472 G001 G740 G405 G590,C154 C806 C472 C001 C740 C405 C590,G,R/L,none,,,,0,7,,1.00,H-158,0,True,H-158
+LIPI:1205.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-170_A.jpg,,+511-630-336-827+,G511 G630 G336 G827,C511 C630 C336 C827,G,unknown,unicorn,,,,0,4,,1.00,H-170,0,True,H-170
+LIPI:1220.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-187_B.jpg,,+400-740-463-495+,G400 G740 G463 G495,C400 C740 C463 C495,G,R/L,other:phyt,,,,0,4,,1.00,H-187,0,True,H-187
+LIPI:1237.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-206_A.jpg,,+740-642-240-204-705-621+,G740 G642 G240 G204 G705 G621,C740 C642 C240 C204 C705 C621,G,R/L,none,,,,0,6,,1.00,H-206,0,True,H-206
+LIPI:1251.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-220_A.jpg,,]000-176-000[,? G000 G176 G000 ?,C C000 C176 C000 C,G,R/L,none,,,,4,3,,0.26,H-220,0,True,H-220
+LIPI:1253.1,lipi,Harappa,Inter-Riverine,TAB:B,Clay,data/raw/lipi/public/seal_images/H-226_A.jpg,,+400-158-904-736+,G400 G158 G904 G736,C400 C158 C904 C736,G,R/L,other:mult,,,,1,4,,0.94,H-226,0,True,H-226
+LIPI:1267.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-242_A.jpg,,+400-740-392-000-000-000-000-255-000+,G400 G740 G392 G000 G000 G000 G000 G255 G000,C400 C740 C392 C000 C000 C000 C000 C255 C000,G,R/L,other:scene,,,,1,9,,0.44,H-242,0,True,H-242
+LIPI:1270.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-245_A.jpg,,+400-807-740-219+,G400 G807 G740 G219,C400 C807 C740 C219,G,R/L,none,,,,0,4,,1.00,H-245,0,True,H-245
+LIPI:1272.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-247_A.jpg,,+400-740-335-000+,G400 G740 G335 G000,C400 C740 C335 C000,G,R/L,none,,,,1,4,,0.44,H-247,0,True,H-247
+LIPI:1294.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-270_imp_a.jpg,,+740-482-055-220-415-798-803-742-617+,G740 G482 G055 G220 G415 G798 G803 G742 G617,C740 C482 C055 C220 C415 C798 C803 C742 C617,G,R/L,unicorn,,,,2,9,,0.88,H-270,0,True,H-270
+LIPI:1332.1,lipi,Harappa,Inter-Riverine,SEAL:R,,data/raw/lipi/public/seal_images/H-310_imp_a.jpg,,+740-231-003+,G740 G231 G003,C740 C231 C003,G,R/L,none,,,,1,3,,0.94,H-310,0,True,H-310
+LIPI:1346.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,data/raw/lipi/public/seal_images/H-324_A.jpg,,+400-156-384-031+,G400 G156 G384 G031,C400 C156 C384 C031,G,R/L,none,,,,1,4,,0.94,H-324,0,True,H-324
+LIPI:1349.1,lipi,Harappa,Inter-Riverine,TAB:I,,data/raw/lipi/public/seal_images/H-327_A.jpg,,+156-000-000+,G156 G000 G000,C156 C000 C000,G,R/L,none,,,,1,3,,0.44,H-327,0,True,H-327
+LIPI:1350.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,data/raw/lipi/public/seal_images/H-328_imp_a.jpg,,+690-004+,G690 G004,C690 C004,G,R/L,none,,,,1,2,,0.94,H-328,0,True,H-328
+LIPI:1357.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,data/raw/lipi/public/seal_images/H-336_imp_a.jpg,,+000-032+,G000 G032,C000 C032,G,R/L,none,,,,1,2,,0.44,H-336,0,True,H-336
+LIPI:1380.1,lipi,Harappa,Inter-Riverine,TAB:I,,data/raw/lipi/public/seal_images/H-361_A.jpg,,+740-000-000-000+,G740 G000 G000 G000,C740 C000 C000 C000,G,R/L,other:bult,,,,2,4,,0.38,H-361,0,True,H-361
+LIPI:1398.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-383_a.jpg,,+740-585-017-033-705-002-000+,G740 G585 G017 G033 G705 G002 G000,C740 C585 C017 C033 C705 C002 C000,G,R/L,unicorn,,,,1,7,,0.44,H-383,0,True,H-383
+LIPI:1405.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-392_a.jpg,,]745+,? G745,C C745,G,unknown,unicorn,,,,4,1,,0.51,H-392,0,True,H-392
+LIPI:1408.1,lipi,Kalibangan,Inter-Riverine,SEAL,Steatite,data/raw/lipi/public/seal_images/K-46_imp_a.jpg,,]000-220-000[,? G000 G220 G000 ?,C C000 C220 C000 C,G,unknown,,,,,4,3,,0.26,K-46,0,True,K-46
+LIPI:1425.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,,,]000-645+,? G000 G645,C C000 C645,G,unknown,unicorn,,,,4,2,,0.26,H-424,0,True,H-424
+LIPI:1427.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-427_imp_a.jpg,,]091+,? G091,C C091,G,unknown,,,,,4,1,,0.51,H-427,0,True,H-427
+LIPI:1429.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-432_imp_a.jpg,,+740-575-017-235[,G740 G575 G017 G235 ?,C740 C575 C017 C235 C,G,R/L,unicorn,,,,4,4,,0.51,H-432,0,True,H-432
+LIPI:1434.1,lipi,Harappa,Inter-Riverine,SEAL:S,,data/raw/lipi/public/seal_images/H-444_imp_a.jpg,,+241-220-032-002-861+,G241 G220 G032 G002 G861,C241 C220 C032 C002 C861,G,R/L,unicorn,,,,0,5,,1.00,H-444,0,True,H-444
+LIPI:1435.1,lipi,Harappa,Inter-Riverine,SEAL:S,,data/raw/lipi/public/seal_images/H-445_imp_a.jpg,,]235-803-002-000+,? G235 G803 G002 G000,C C235 C803 C002 C000,G,R/L,unicorn,,,,4,4,,0.26,H-445,0,True,H-445
+LIPI:1446.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-456_imp_a.jpg,,+520-033-706-002-817-808+,G520 G033 G706 G002 G817 G808,C520 C033 C706 C002 C817 C808,G,R/L,unicorn,,,,0,6,,1.00,H-456,0,True,H-456
+LIPI:1451.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-462_imp_a.jpg,,]003-741-630+,? G003 G741 G630,C C003 C741 C630,G,R/L,unicorn,,,,4,3,,0.51,H-462,0,True,H-462
+LIPI:1460.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-473_imp_a.jpg,,+861-576-545+,G861 G576 G545,C861 C576 C545,G,R/L,unicorn,,,,1,3,,0.94,H-473,0,True,H-473
+LIPI:1464.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-746_A.jpg,,]000+,? G000,C C000,G,unknown,none,,,,5,1,,0.20,H-746,0,True,H-746
+LIPI:1480.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-502_imp_a.jpg,,+090-740-220-032+,G090 G740 G220 G032,C090 C740 C220 C032,G,R/L,unicorn,,,,0,4,,1.00,H-502,0,True,H-502
+LIPI:1490.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-513_imp_a.jpg,,+111-833-528+,G111 G833 G528,C111 C833 C528,G,R/L,unicorn,,,,0,3,,1.00,H-513,0,True,H-513
+LIPI:1500.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-525_imp_a.jpg,,+520-220[,G520 G220 ?,C520 C220 C,G,R/L,unicorn,,,,2,2,,0.63,H-525,0,True,H-525
+LIPI:1501.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-530_imp_a.jpg,,+520-400-350-031+,G520 G400 G350 G031,C520 C400 C350 C031,G,R/L,unicorn,,,,2,4,,0.88,H-530,0,True,H-530
+LIPI:1502.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-531_imp_a.jpg,,]482-520-033-705[,? G482 G520 G033 G705 ?,C C482 C520 C033 C705 C,G,R/L,,,,,4,4,,0.51,H-531,0,True,H-531
+LIPI:1511.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-551_imp_a.jpg,,]156[,? G156 ?,C C156 C,G,unknown,unicorn,,,,4,1,,0.51,H-551,0,True,H-551
+LIPI:1514.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-559_imp_a.jpg,,]156-000[,? G156 G000 ?,C C156 C000 C,G,R/L,none,,,,4,2,,0.26,H-559,0,True,H-559
+LIPI:1515.1,lipi,Harappa,Inter-Riverine,SEAL:S,,data/raw/lipi/public/seal_images/H-561_imp_a.jpg,,+226-002-000[,G226 G002 G000 ?,C226 C002 C000 C,G,R/L,,,,,4,3,,0.26,H-561,0,True,H-561
+LIPI:1518.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-565_imp_a.jpg,,+090-740-035-171-061+,G090 G740 G035 G171 G061,C090 C740 C035 C171 C061,G,R/L,,,,,4,5,,0.76,H-565,0,True,H-565
+LIPI:1527.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-577_imp_a.jpg,,+740-784-004-000[,G740 G784 G004 G000 ?,C740 C784 C004 C000 C,G,R/L,other:gaur,,,,4,4,,0.26,H-577,0,True,H-577
+LIPI:1537.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-593_A.jpg,,+740-760-235-240-002-220-000[,G740 G760 G235 G240 G002 G220 G000 ?,C740 C760 C235 C240 C002 C220 C000 C,G,R/L,,,,,4,7,,0.26,H-593,0,True,H-593
+LIPI:1541.1,lipi,Harappa,Inter-Riverine,SEAL:S,,data/raw/lipi/public/seal_images/H-598_imp_a.jpg,,+822+,G822,C822,G,unknown,unicorn,,,,0,1,,1.00,H-598,0,True,H-598
+LIPI:1557.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-642_imp_a.jpg,,+001-304-354-125-812-033+,G001 G304 G354 G125 G812 G033,C001 C304 C354 C125 C812 C033,G,R/L,none,,,,0,6,,1.00,H-642,0,True,H-642
+LIPI:1562.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-647_imp_a.jpg,,]368-632-706-140+,? G368 G632 G706 G140,C C368 C632 C706 C140,G,R/L,none,,,,4,4,,0.51,H-647,0,True,H-647
+LIPI:1564.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-649_imp_a.jpg,,+520-033-705-233-240-806-002-820+,G520 G033 G705 G233 G240 G806 G002 G820,C520 C033 C705 C233 C240 C806 C002 C820,G,R/L,none,,,,1,8,,0.94,H-649,0,True,H-649
+LIPI:1565.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-650_imp_a.jpg,,+527-550[,G527 G550 ?,C527 C550 C,G,R/L,none,,,,4,2,,0.51,H-650,0,True,H-650
+LIPI:1579.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-664_imp_a.jpg,,]790-032+,? G790 G032,C C790 C032,G,R/L,none,,,,4,2,,0.51,H-664,0,True,H-664
+LIPI:1591.1,lipi,Harappa,Inter-Riverine,SEAL:R,Steatite,data/raw/lipi/public/seal_images/H-684_imp_a.jpg,,+740-100[,G740 G100 ?,C740 C100 C,G,R/L,none,,,,4,2,,0.51,H-684,0,True,H-684
+LIPI:1595.1,lipi,Harappa,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/H-689_imp_a.jpg,,]746-407-575[,? G746 G407 G575 ?,C C746 C407 C575 C,G,R/L,,,,,4,3,,0.51,H-689,0,True,H-689
+LIPI:1609.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-704_A.jpg,,+000-700+,G000 G700,C000 C700,G,unknown,none,,,,4,2,,0.26,H-704,0,True,H-704
+LIPI:1619.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-715_A.jpg,,+526-550-060-820+,G526 G550 G060 G820,C526 C550 C060 C820,G,R/L,other:t-a-t,,,,2,4,,0.88,H-715,0,True,H-715
+LIPI:1630.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-728_A.jpg,,+740-798-460-015+,G740 G798 G460 G015,C740 C798 C460 C015,G,R/L,other:phyt,,,,1,4,,0.94,H-728,0,True,H-728
+LIPI:1632.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-730_A.jpg,,+740-798-460-000+,G740 G798 G460 G000,C740 C798 C460 C000,G,R/L,other:phyt,,,,1,4,,0.44,H-730,0,True,H-730
+LIPI:1638.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-744_A.jpg,,+000-760-482[,G000 G760 G482 ?,C000 C760 C482 C,G,R/L,none,,,,4,3,,0.26,H-744,0,True,H-744
+LIPI:1639.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-745_A.jpg,,]482-240+,? G482 G240,C C482 C240,G,R/L,none,,,,4,2,,0.51,H-745,0,True,H-745
+LIPI:1664.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-772_A.jpg,,+000-700-033-711[,G000 G700 G033 G711 ?,C000 C700 C033 C711 C,G,unknown,,,,,4,4,,0.26,H-772,0,True,H-772
+LIPI:1679.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-788_B.jpg,,+740-255-000+,G740 G255 G000,C740 C255 C000,G,R/L,none,,,,1,3,,0.44,H-788,0,True,H-788
+LIPI:1681.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-790_A.jpg,,+400-740-384-033+,G400 G740 G384 G033,C400 C740 C384 C033,G,R/L,none,,,,0,4,,1.00,H-790,0,True,H-790
+LIPI:1685.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-794_A.jpg,,+400-232-235+,G400 G232 G235,C400 C232 C235,G,R/L,none,,,,0,3,,1.00,H-794,0,True,H-794
+LIPI:1687.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-796_A.jpg,,+370-455+,G370 G455,C370 C455,G,R/L,none,,,,0,2,,1.00,H-796,0,True,H-796
+LIPI:1689.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-798_A.jpg,,+158-999-792+,G158 G999 G792,C158 C999 C792,G,L/R,none,,,,0,3,,1.00,H-798,0,True,H-798
+LIPI:1690.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-799_A.jpg,,+032-820-100-415+,G032 G820 G100 G415,C032 C820 C100 C415,G,R/L,none,,,,0,4,,1.00,H-799,0,True,H-799
+LIPI:1726.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-840_A.jpg,,+426-000+,G426 G000,C426 C000,G,R/L,none,,,,1,2,,0.44,H-840,0,True,H-840
+LIPI:1760.1,lipi,Harappa,Inter-Riverine,TAB:B,Faience,data/raw/lipi/public/seal_images/H-877_A.jpg,,+000-000+,G000 G000,C000 C000,G,R/L,none,,,,1,2,,0.44,H-877,0,True,H-877
+LIPI:1786.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,data/raw/lipi/public/seal_images/H-904_A.jpg,,+740-032-840-002+,G740 G032 G840 G002,C740 C032 C840 C002,G,R/L,none,,,,0,4,,1.00,H-904,0,True,H-904
+LIPI:1797.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,data/raw/lipi/public/seal_images/H-917_A.jpg,,+690-687+,G690 G687,C690 C687,G,R/L,none,,,,0,2,,1.00,H-917,0,True,H-917
+LIPI:1835.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,data/raw/lipi/public/seal_images/H-955_A.jpg,,+700-000+,G700 G000,C700 C000,G,R/L,none,,,,4,2,,0.26,H-955,0,True,H-955
+LIPI:1841.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,data/raw/lipi/public/seal_images/H-964_A.jpg,,]000-034+,? G000 G034,C C000 C034,G,R/L,none,,,,4,2,,0.26,H-964,0,True,H-964
+LIPI:1848.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,data/raw/lipi/public/seal_images/H-971_A.jpg,,]035-171+,? G035 G171,C C035 C171,G,R/L,none,,,,4,2,,0.51,H-971,0,True,H-971
+LIPI:1868.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,data/raw/lipi/public/seal_images/H-994_A_100_.jpg,,]740-760-480-319+,? G740 G760 G480 G319,C C740 C760 C480 C319,G,R/L,none,,,,4,4,,0.51,H-994,0,True,H-994
+LIPI:1869.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,data/raw/lipi/public/seal_images/H-997_A_100_interior_.jpg,,+420-999-000[,G420 G999 G000 ?,C420 C999 C000 C,G,unknown,none,,,,4,3,,0.26,H-997,0,True,H-997
+LIPI:1883.1,lipi,Kalibangan,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/K-8_imp_a.jpg,,+000-000-220-003+,G000 G000 G220 G003,C000 C000 C220 C003,G,R/L,unicorn,,,,4,4,,0.26,K-8,0,True,K-8
+LIPI:1884.1,lipi,Kalibangan,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/K-9_imp_a.jpg,,+515-740-220-003-900+,G515 G740 G220 G003 G900,C515 C740 C220 C003 C900,G,R/L,unicorn,,,,0,5,,1.00,K-9,0,True,K-9
+LIPI:1895.1,lipi,Kalibangan,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/K-20_a.jpg,,+151-216+,G151 G216,C151 C216,G,R/L,unicorn,,,,4,2,,0.76,K-20,0,True,K-20
+LIPI:1899.1,lipi,Kalibangan,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/K-25_imp_a.jpg,,+520-231-002-220-065-132-082+,G520 G231 G002 G220 G065 G132 G082,C520 C231 C002 C220 C065 C132 C082,G,R/L,unicorn,,,,4,7,,0.76,K-25,0,True,K-25
+LIPI:1900.1,lipi,Kalibangan,Inter-Riverine,SEAL:S,,data/raw/lipi/public/seal_images/K-26_A.jpg,,+387+,G387,C387,G,unknown,unicorn,,,,2,1,,0.88,K-26,0,True,K-26
+LIPI:1902.1,lipi,Kalibangan,Inter-Riverine,SEAL:S,Steatite,data/raw/lipi/public/seal_images/K-28_imp_a.jpg,,+440-411-740-335-002-285-491+,G440 G411 G740 G335 G002 G285 G491,C440 C411 C740 C335 C002 C285 C491,G,R/L,other:gaur,,,,0,7,,1.00,K-28,0,True,K-28
+LIPI:1941.1,lipi,Kalibangan,Inter-Riverine,TAG:L,,data/raw/lipi/public/seal_images/K-86_A_1-4.jpg,,+000-000-000-000-550+,G000 G000 G000 G000 G550,C000 C000 C000 C000 C550,G,R/L,bull,,,,4,5,,0.26,K-86,0,True,K-86
+LIPI:1943.1,lipi,Kalibangan,Inter-Riverine,TAG:L,,data/raw/lipi/public/seal_images/K-88_B.jpg,,+740-000-460-002-861+,G740 G000 G460 G002 G861,C740 C000 C460 C002 C861,G,R/L,unicorn,,,,1,5,,0.44,K-88,0,True,K-88
+LIPI:1969.1,lipi,Khirsara,Gujarat/Kutch,SEAL:R,,data/raw/lipi/public/seal_images/Krs-2_imp_a.jpg,,+740-575-017+,G740 G575 G017,C740 C575 C017,G,R/L,none,,,,0,3,,1.00,KRS-2,0,True,KRS-2
+LIPI:1972.1,lipi,Kot-Diji,Lower Indus,POT:T:g,Clay,,,+031-220-000-741-850-001-111-003+,G031 G220 G000 G741 G850 G001 G111 G003,C031 C220 C000 C741 C850 C001 C111 C003,G,R/L,none,,,,4,8,,0.26,KD-7,0,True,KD-7
+LIPI:1982.1,lipi,Lothal,Gujarat/Kutch,TAG,,,,+000-740-000[,G000 G740 G000 ?,C000 C740 C000 C,G,R/L,,,,,4,3,,0.26,,0,True,
+LIPI:1982.2,lipi,Lothal,Gujarat/Kutch,TAG,,,,+000-000-000[,G000 G000 G000 ?,C000 C000 C000 C,G,R/L,,,,,5,3,,0.20,,0,True,
+LIPI:1987.1,lipi,Lothal,Gujarat/Kutch,SEAL:S,Steatite,data/raw/lipi/public/seal_images/L-5_imp_a.jpg,,+740-760-552/000-002-455-692-416+,G740 G760 G552 / G000 G002 G455 G692 G416,C740 C760 C552 / C000 C002 C455 C692 C416,G,R/L,unicorn,,,,4,8,,0.26,L-5,0,True,L-5
+LIPI:1995.1,lipi,Lothal,Gujarat/Kutch,SEAL:S,,data/raw/lipi/public/seal_images/L-17_imp_a.jpg,,]803-000-861+,? G803 G000 G861,C C803 C000 C861,G,R/L,unicorn,,,,4,3,,0.26,L-17,0,True,L-17
+LIPI:2009.1,lipi,Lothal,Gujarat/Kutch,SEAL:S,Steatite,data/raw/lipi/public/seal_images/L-36_imp_a.jpg,,+422-003-001-060-065-405-720+,G422 G003 G001 G060 G065 G405 G720,C422 C003 C001 C060 C065 C405 C720,G,R/L,unicorn,,,,0,7,,1.00,L-36,0,True,L-36
+LIPI:2018.1,lipi,Lothal,Gujarat/Kutch,SEAL:S,Steatite,data/raw/lipi/public/seal_images/L-47_imp_a.jpg,,+409-190-002-798-055+,G409 G190 G002 G798 G055,C409 C190 C002 C798 C055,G,R/L,unicorn,,,,2,5,,0.88,L-47,0,True,L-47
+LIPI:2019.1,lipi,Lothal,Gujarat/Kutch,SEAL:S,Steatite,data/raw/lipi/public/seal_images/L-48_imp_a.jpg,,+865-685/226-032-741-390+,G865 G685 / G226 G032 G741 G390,C865 C685 / C226 C032 C741 C390,G,R/L,goat,,,,0,6,,1.00,L-48,0,True,L-48
+LIPI:2042.1,lipi,Lothal,Gujarat/Kutch,SEAL:R,Steatite,data/raw/lipi/public/seal_images/L-88_imp_a.jpg,,+405-005-001-063-615-262+,G405 G005 G001 G063 G615 G262,C405 C005 C001 C063 C615 C262,G,R/L,none,,,,0,6,,1.00,L-88,0,True,L-88
+LIPI:2046.1,lipi,Lothal,Gujarat/Kutch,SEAL:R,Steatite,data/raw/lipi/public/seal_images/L-92_a.jpg,,+520-070-255-832-002-817+,G520 G070 G255 G832 G002 G817,C520 C070 C255 C832 C002 C817,G,R/L,none,,,,1,6,,0.94,L-92,0,True,L-92
+LIPI:2048.1,lipi,Lothal,Gujarat/Kutch,SEAL:R,Steatite,data/raw/lipi/public/seal_images/L-94_imp_a.jpg,,+111-000[,G111 G000 ?,C111 C000 C,G,R/L,none,,,,4,2,,0.26,L-94,0,True,L-94
+LIPI:2056.1,lipi,Lothal,Gujarat/Kutch,SEAL:R,Clay,data/raw/lipi/public/seal_images/L-104_imp_a.jpg,,+544-000-000-000+,G544 G000 G000 G000,C544 C000 C000 C000,G,unknown,none,,,,4,4,,0.26,L-104,0,True,L-104
+LIPI:2062.1,lipi,Lothal,Gujarat/Kutch,SEAL:R,Steatite,data/raw/lipi/public/seal_images/L-113_imp_a.jpg,,]000-550+,? G000 G550,C C000 C550,G,unknown,none,,,,4,2,,0.26,L-113,0,True,L-113
+LIPI:2076.1,lipi,Lothal,Gujarat/Kutch,TAG,Clay,data/raw/lipi/public/seal_images/L-133_A.jpg,,]002-861+,? G002 G861,C C002 C861,G,R/L,unicorn,,,,4,2,,0.51,L-133,0,True,L-133
+LIPI:2119.1,lipi,Lothal,Gujarat/Kutch,TAG,,data/raw/lipi/public/seal_images/L-199_A_1-2.jpg,,]000-220-240-002-000[,? G000 G220 G240 G002 G000 ?,C C000 C220 C240 C002 C000 C,G,unknown,,,,,4,5,,0.26,L-199,0,True,L-199
+LIPI:2128.1,lipi,Lothal,Gujarat/Kutch,TAG,Clay,data/raw/lipi/public/seal_images/L-210_A_1-2.jpg,,+104-000-000-406[,G104 G000 G000 G406 ?,C104 C000 C000 C406 C,G,R/L,unicorn,,,,4,4,,0.26,L-210,0,True,L-210
+LIPI:2130.1,lipi,Lothal,Gujarat/Kutch,TAG,Clay,data/raw/lipi/public/seal_images/L-212_A.jpg,,+000-798-000-000-269-520+,G000 G798 G000 G000 G269 G520,C000 C798 C000 C000 C269 C520,G,unknown,,,,,4,6,,0.26,L-212,0,True,L-212
+LIPI:2132.1,lipi,Lothal,Gujarat/Kutch,TAG,,data/raw/lipi/public/seal_images/L-216_E.jpg,,]000-255-235-000[,? G000 G255 G235 G000 ?,C C000 C255 C235 C000 C,G,R/L,,,,,4,4,,0.26,L-216,0,True,L-216
+LIPI:2134.1,lipi,Lothal,Gujarat/Kutch,TAG:P,Clay,data/raw/lipi/public/seal_images/L-218_A.jpg,,+317-590-111+,G317 G590 G111,C317 C590 C111,G,R/L,unicorn,,,,1,3,,0.94,L-218,0,True,L-218
+LIPI:2138.1,lipi,Lothal,Gujarat/Kutch,POT:T:g,,data/raw/lipi/public/seal_images/L-222_A_bis.jpg,,+877-032-480+,G877 G032 G480,C877 C032 C480,G,unknown,,,,,4,3,,0.76,L-222,0,True,L-222
+LIPI:2152.1,lipi,Lothal,Gujarat/Kutch,POT:T:g,,data/raw/lipi/public/seal_images/L-274_A.jpg,,+790-001-480+,G790 G001 G480,C790 C001 C480,G,unknown,,,,,4,3,,0.76,L-274,0,True,L-274
+LIPI:2154.1,lipi,Mohenjo-daro,Lower Indus,SEAL,Steatite,,,]000-033-000[,? G000 G033 G000 ?,C C000 C033 C000 C,G,R/L,,,,,4,3,,0.26,,0,True,
+LIPI:2159.1,lipi,Mohenjo-daro,Lower Indus,POT:T:g,Clay,,,+035-171+,G035 G171,C035 C171,G,R/L,none,,,,4,2,,0.76,M-2067,0,True,M-2067
+LIPI:2179.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+151-176-002-861+,G151 G176 G002 G861,C151 C176 C002 C861,G,R/L,other:gaur,,,,1,4,,0.94,M-1880,0,True,M-1880
+LIPI:2187.1,lipi,Mohenjo-daro,Lower Indus,BNGL,Stoneware,,,+845-630+,G845 G630,C845 C630,G,unknown,none,,,,4,2,,0.76,M-2079,0,True,M-2079
+LIPI:2197.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+090-740-101-908-545+,G090 G740 G101 G908 G545,C090 C740 C101 C908 C545,G,R/L,unicorn,,,,0,5,,1.00,M-1685,0,True,M-1685
+LIPI:2203.1,lipi,Mohenjo-daro,Lower Indus,POT:T:g,Steatite,,,+158-900-415+,G158 G900 G415,C158 C900 C415,G,R/L,none,,,,4,3,,0.76,M-2006,0,True,M-2006
+LIPI:2206.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+153-803-595+,G153 G803 G595,C153 C803 C595,G,R/L,unicorn,,,,0,3,,1.00,M-1689,0,True,M-1689
+LIPI:2211.1,lipi,Mohenjo-daro,Lower Indus,SEAL,Steatite,,,+140-705[,G140 G705 ?,C140 C705 C,G,R/L,,,,,4,2,,0.51,,0,True,
+LIPI:2214.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-682_imp_a.jpg,,+000-000-000-000-000-000/740-803-060-692-740-690-435-255-060-692+,G000 G000 G000 G000 G000 G000 / G740 G803 G060 G692 G740 G690 G435 G255 G060 G692,C000 C000 C000 C000 C000 C000 / C740 C803 C060 C692 C740 C690 C435 C255 C060 C692,G,R/L,none,,,,4,16,,0.26,M-682,0,True,M-682
+LIPI:2217.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,,,]000-033-706-806[,? G000 G033 G706 G806 ?,C C000 C033 C706 C806 C,G,R/L,none,,,,4,4,,0.26,,0,True,
+LIPI:2218.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+155-806-467-001-692+,G155 G806 G467 G001 G692,C155 C806 C467 C001 C692,G,R/L,unicorn,,,,0,5,,1.00,M-1683,0,True,M-1683
+LIPI:2242.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+740-191+,G740 G191,C740 C191,G,R/L,unicorn,,,,2,2,,0.88,M-1702,0,True,M-1702
+LIPI:2278.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,,,+064-031-400-521-002-820+,G064 G031 G400 G521 G002 G820,C064 C031 C400 C521 C002 C820,G,R/L,none,,,,0,6,,1.00,M-1974,0,True,M-1974
+LIPI:2280.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+427-003-001-165-309+,G427 G003 G001 G165 G309,C427 C003 C001 C165 C309,G,R/L,unicorn,,,,2,5,,0.88,M-1724,0,True,M-1724
+LIPI:2281.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+740-407-000[,G740 G407 G000 ?,C740 C407 C000 C,G,R/L,unicorn,,,,4,3,,0.26,M-1722,0,True,M-1722
+LIPI:2289.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,]310-350+,? G310 G350,C C310 C350,G,unknown,unicorn,,,,4,2,,0.51,M-1863,0,True,M-1863
+LIPI:2329.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+031-032-171-745+,G031 G032 G171 G745,C031 C032 C171 C745,G,R/L,unicorn,,,,0,4,,1.00,M-1822,0,True,M-1822
+LIPI:2330.1,lipi,Mohenjo-daro,Lower Indus,ROD,Ivory,,,+000-004+,G000 G004,C000 C004,G,R/L,none,,,,1,2,,0.44,M-2095,0,True,M-2095
+LIPI:2335.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+791-575-413/740-222-176-060-920+,G791 G575 G413 / G740 G222 G176 G060 G920,C791 C575 C413 / C740 C222 C176 C060 C920,G,R/L,unicorn,,,,2,8,,0.88,M-1671,0,True,M-1671
+LIPI:2342.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+520-070-219-002-861-032-520-919-140+,G520 G070 G219 G002 G861 G032 G520 G919 G140,C520 C070 C219 C002 C861 C032 C520 C919 C140,G,R/L,unicorn,,,,2,9,,0.88,M-1661,0,True,M-1661
+LIPI:2344.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+151-390-590-741-060-920+,G151 G390 G590 G741 G060 G920,C151 C390 C590 C741 C060 C920,G,R/L,zebu,,,,0,6,,1.00,M-1902,0,True,M-1902
+LIPI:2347.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+740-388-235+,G740 G388 G235,C740 C388 C235,G,R/L,unicorn,,,,0,3,,1.00,M-1817,0,True,M-1817
+LIPI:2355.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+390-920-323+,G390 G920 G323,C390 C920 C323,G,R/L,unicorn,,,,0,3,,1.00,M-1838,0,True,M-1838
+LIPI:2356.1,lipi,Mohenjo-daro,Lower Indus,ROD,Ivory,,,+400-740-176-140+,G400 G740 G176 G140,C400 C740 C176 C140,G,R/L,none,,,,0,4,,1.00,M-2098,0,True,M-2098
+LIPI:2378.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+820-297-861+,G820 G297 G861,C820 C297 C861,G,R/L,unicorn,,,,0,3,,1.00,M-1701,0,True,M-1701
+LIPI:2413.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+740-032-840-740-455-861+,G740 G032 G840 G740 G455 G861,C740 C032 C840 C740 C455 C861,G,R/L,unicorn,,,,0,6,,1.00,M-1796,0,True,M-1796
+LIPI:2423.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+241-832-740-176+,G241 G832 G740 G176,C241 C832 C740 C176,G,R/L,unicorn,,,,1,4,,0.94,M-1732,0,True,M-1732
+LIPI:2428.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+226-240-235-060-692+,G226 G240 G235 G060 G692,C226 C240 C235 C060 C692,G,R/L,unicorn,,,,1,5,,0.94,M-1738,0,True,M-1738
+LIPI:2436.1,lipi,Mohenjo-daro,Lower Indus,TAB:B,Faience,,,+740-760-335-803+,G740 G760 G335 G803,C740 C760 C335 C803,G,R/L,none,,,,1,4,,0.94,M-2024,0,True,M-2024
+LIPI:2478.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+520-033-705-233-235-060-820+,G520 G033 G705 G233 G235 G060 G820,C520 C033 C705 C233 C235 C060 C820,G,R/L,rhinoceros,,,,1,7,,0.94,M-1906,0,True,M-1906
+LIPI:2492.1,lipi,Chanhu-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/C-31_A.jpg,,+000-000-000+,G000 G000 G000,C000 C000 C000,G,unknown,none,,,,1,3,,0.44,C-31,0,True,C-31
+LIPI:2493.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-709_imp_a.jpg,,+740-100-001-440-742-060-920+,G740 G100 G001 G440 G742 G060 G920,C740 C100 C001 C440 C742 C060 C920,G,R/L,unicorn,,,,0,7,,1.00,M-709,0,True,M-709
+LIPI:2499.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+740-017-503+,G740 G017 G503,C740 C017 C503,G,R/L,unicorn,,,,0,3,,1.00,M-1813,0,True,M-1813
+LIPI:2518.1,lipi,Mohenjo-daro,Lower Indus,TAB:B,Clay,,,+000-000-220+,G000 G000 G220,C000 C000 C220,G,unknown,,,,,4,3,,0.26,M-2019,0,True,M-2019
+LIPI:2527.1,lipi,Mohenjo-daro,Lower Indus,ROD,Ivory,,,+151-097-700-034+,G151 G097 G700 G034,C151 C097 C700 C034,G,R/L,none,,,,0,4,,1.00,M-2104,0,True,M-2104
+LIPI:2535.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-6_imp_a.jpg,,+820-880-065-244+,G820 G880 G065 G244,C820 C880 C065 C244,G,R/L,unicorn,,,,0,4,,1.00,M-6,0,True,M-6
+LIPI:2540.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-12_imp_a.jpg,,+740-390-590-233-002-368-202-892-371+,G740 G390 G590 G233 G002 G368 G202 G892 G371,C740 C390 C590 C233 C002 C368 C202 C892 C371,G,R/L,unicorn,,,,0,9,,1.00,M-12,0,True,M-12
+LIPI:2541.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-13_imp_a.jpg,,+368-304-125+,G368 G304 G125,C368 C304 C125,G,R/L,unicorn,,,,0,3,,1.00,M-13,0,True,M-13
+LIPI:2544.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-16_a_-.jpg,,+820-130-035-171+,G820 G130 G035 G171,C820 C130 C035 C171,G,R/L,unicorn,,,,0,4,,1.00,M-16,0,True,M-16
+LIPI:2550.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-22_imp_a.jpg,,+740-904-176-220-032-798-000[,G740 G904 G176 G220 G032 G798 G000 ?,C740 C904 C176 C220 C032 C798 C000 C,G,R/L,unicorn,,,,4,7,,0.26,M-22,0,True,M-22
+LIPI:2558.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-30_imp_a.jpg,,+740-752-017-503-240-235-806+,G740 G752 G017 G503 G240 G235 G806,C740 C752 C017 C503 C240 C235 C806,G,R/L,unicorn,,,,0,7,,1.00,M-30,0,True,M-30
+LIPI:2562.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-34_imp_a.jpg,,+740-336-176-002-405-372-374+,G740 G336 G176 G002 G405 G372 G374,C740 C336 C176 C002 C405 C372 C374,G,R/L,unicorn,,,,0,7,,1.00,M-34,0,True,M-34
+LIPI:2572.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-44_imp_a.jpg,,+740-760-033-705-803-002-920-317+,G740 G760 G033 G705 G803 G002 G920 G317,C740 C760 C033 C705 C803 C002 C920 C317,G,R/L,unicorn,,,,0,8,,1.00,M-44,0,True,M-44
+LIPI:2578.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-50_imp_a.jpg,,+740-585-017-033-705-240-798-002-820+,G740 G585 G017 G033 G705 G240 G798 G002 G820,C740 C585 C017 C033 C705 C240 C798 C002 C820,G,R/L,unicorn,,,,0,9,,1.00,M-50,0,True,M-50
+LIPI:2588.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-60_imp_a.jpg,,+151-000+,G151 G000,C151 C000,G,R/L,unicorn,,,,4,2,,0.26,M-60,0,True,M-60
+LIPI:2595.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-67_imp_a.jpg,,+457/740-165-900-060-111-575+,G457 / G740 G165 G900 G060 G111 G575,C457 / C740 C165 C900 C060 C111 C575,G,R/L,unicorn,,,,0,7,,1.00,M-67,0,True,M-67
+LIPI:2598.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-70_imp_a.jpg,,+226-032-002-390-692+,G226 G032 G002 G390 G692,C226 C032 C002 C390 C692,G,R/L,unicorn,,,,1,5,,0.94,M-70,0,True,M-70
+LIPI:2608.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-81_imp_a.jpg,,+527-555-240-002-617-070+,G527 G555 G240 G002 G617 G070,C527 C555 C240 C002 C617 C070,G,R/L,unicorn,,,,0,6,,1.00,M-81,0,True,M-81
+LIPI:2629.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-102_imp_a.jpg,,+154-003-900-545+,G154 G003 G900 G545,C154 C003 C900 C545,G,R/L,unicorn,,,,0,4,,1.00,M-102,0,True,M-102
+LIPI:2632.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-105_imp_a.jpg,,+000-000-803-231-742-060-920+,G000 G000 G803 G231 G742 G060 G920,C000 C000 C803 C231 C742 C060 C920,G,R/L,unicorn,,,,4,7,,0.26,M-105,0,True,M-105
+LIPI:2645.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-118_imp_a.jpg,,+740-772-033-705-233-803-002-861+,G740 G772 G033 G705 G233 G803 G002 G861,C740 C772 C033 C705 C233 C803 C002 C861,G,R/L,unicorn,,,,0,8,,1.00,M-118,0,True,M-118
+LIPI:2658.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-131_imp_a.jpg,,+740-390-590-741-390-790+,G740 G390 G590 G741 G390 G790,C740 C390 C590 C741 C390 C790,G,R/L,unicorn,,,,0,6,,1.00,M-131,0,True,M-131
+LIPI:2674.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-147_imp_a.jpg,,+226-803-002-220-455-520+,G226 G803 G002 G220 G455 G520,C226 C803 C002 C220 C455 C520,G,R/L,unicorn,,,,0,6,,1.00,M-147,0,True,M-147
+LIPI:2714.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-189_imp_a.jpg,,+436-740-176+,G436 G740 G176,C436 C740 C176,G,R/L,unicorn,,,,0,3,,1.00,M-189,0,True,M-189
+LIPI:2719.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-194_imp_a.jpg,,+090-740-900-005+,G090 G740 G900 G005,C090 C740 C900 C005,G,R/L,unicorn,,,,0,4,,1.00,M-194,0,True,M-194
+LIPI:2728.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-203_imp_a.jpg,,+740-390-590-741-081-220+,G740 G390 G590 G741 G081 G220,C740 C390 C590 C741 C081 C220,G,R/L,unicorn,,,,0,6,,1.00,M-203,0,True,M-203
+LIPI:2730.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-205_imp_a.jpg,,+832-904-001-820+,G832 G904 G001 G820,C832 C904 C001 C820,G,R/L,unicorn,,,,0,4,,1.00,M-205,0,True,M-205
+LIPI:2737.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-213_imp_a.jpg,,+740-384-002-390-346+,G740 G384 G002 G390 G346,C740 C384 C002 C390 C346,G,R/L,unicorn,,,,0,5,,1.00,M-213,0,True,M-213
+LIPI:2756.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-232_imp_a.jpg,,+236-002-390-707+,G236 G002 G390 G707,C236 C002 C390 C707,G,R/L,bull,,,,2,4,,0.88,M-232,0,True,M-232
+LIPI:2762.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-239_imp_a.jpg,,+740-760-921-235-002-112+,G740 G760 G921 G235 G002 G112,C740 C760 C921 C235 C002 C112,G,R/L,other:gaur,,,,0,6,,1.00,M-239,0,True,M-239
+LIPI:2763.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-240_imp_a.jpg,,+520-240-220-032-002-861-603+,G520 G240 G220 G032 G002 G861 G603,C520 C240 C220 C032 C002 C861 C603,G,R/L,other:gaur,,,,2,7,,0.88,M-240,0,True,M-240
+LIPI:2779.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-256_imp_a.jpg,,+930/804-220-060-550+,G930 / G804 G220 G060 G550,C930 / C804 C220 C060 C550,G,R/L,zebu,,,,4,5,,0.76,M-256,0,True,M-256
+LIPI:2782.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-259_imp_a.jpg,,+520-231-002-817+,G520 G231 G002 G817,C520 C231 C002 C817,G,R/L,zebu,,,,0,4,,1.00,M-259,0,True,M-259
+LIPI:2784.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-261_imp_a.jpg,,+740-061-001-694+,G740 G061 G001 G694,C740 C061 C001 C694,G,R/L,zebu,,,,2,4,,0.88,M-261,0,True,M-261
+LIPI:2786.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-263_imp_a.jpg,,+090-740-400-350-031-545+,G090 G740 G400 G350 G031 G545,C090 C740 C400 C350 C031 C545,G,R/L,zebu,,,,0,6,,1.00,M-263,0,True,M-263
+LIPI:2796.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-275_imp_a.jpg,,+090-740-760-717-853+,G090 G740 G760 G717 G853,C090 C740 C760 C717 C853,G,R/L,rhinoceros,,,,0,5,,1.00,M-275,0,True,M-275
+LIPI:2818.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-299_imp_a.jpg,,]000-840-140+,? G000 G840 G140,C C000 C840 C140,G,R/L,other:compbull,,,,4,3,,0.26,M-299,0,True,M-299
+LIPI:2819.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-300_imp_a.jpg,,+740-390-590-001/060-820+,G740 G390 G590 G001 / G060 G820,C740 C390 C590 C001 / C060 C820,G,R/L,other:compbull,,,,0,6,,1.00,M-300,0,True,M-300
+LIPI:2823.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-304_imp_a.jpg,,+090-740-220-742-534-550-090+,G090 G740 G220 G742 G534 G550 G090,C090 C740 C220 C742 C534 C550 C090,G,R/L,pashupati,,,,3,7,,0.82,M-304,0,True,M-304
+LIPI:2825.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-306_imp_a.jpg,,+621-740-798-838-741-092-850+,G621 G740 G798 G838 G741 G092 G850,C621 C740 C798 C838 C741 C092 C850,G,R/L,other:t-m-t,,,,0,7,,1.00,M-306,0,True,M-306
+LIPI:2827.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-308_imp_a.jpg,,+520-220-002-727-317+,G520 G220 G002 G727 G317,C520 C220 C002 C727 C317,G,R/L,other:t-m-t,,,,2,5,,0.88,M-308,0,True,M-308
+LIPI:2829.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-310_imp_a.jpg,,+621/740-482-001-550+,G621 / G740 G482 G001 G550,C621 / C740 C482 C001 C550,G,R/L,other:t-a-t,,,,0,5,,1.00,M-310,0,True,M-310
+LIPI:2842.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-324_imp_a.jpg,,+740-215+,G740 G215,C740 C215,G,R/L,other:mult,,,,0,2,,1.00,M-324,0,True,M-324
+LIPI:2844.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-326_imp_a.jpg,,+740-904-235-741-060-920+,G740 G904 G235 G741 G060 G920,C740 C904 C235 C741 C060 C920,G,R/L,unicorn,,,,0,6,,1.00,M-326,0,True,M-326
+LIPI:2851.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-355_imp_a.jpg,,+740-877-032-033-705-231-235-002-861-360-520-919-140+,G740 G877 G032 G033 G705 G231 G235 G002 G861 G360 G520 G919 G140,C740 C877 C032 C033 C705 C231 C235 C002 C861 C360 C520 C919 C140,G,R/L,none,,,,0,13,,1.00,M-355,0,True,M-355
+LIPI:2855.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-359_imp_a.jpg,,+740-405-590-220-235-803-002-388-385-705-632+,G740 G405 G590 G220 G235 G803 G002 G388 G385 G705 G632,C740 C405 C590 C220 C235 C803 C002 C388 C385 C705 C632,G,R/L,none,,,,0,11,,1.00,M-359,0,True,M-359
+LIPI:2856.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,,data/raw/lipi/public/seal_images/M-360_imp_a.jpg,,+090-740-717-770-235+,G090 G740 G717 G770 G235,C090 C740 C717 C770 C235,G,R/L,none,,,,0,5,,1.00,M-360,0,True,M-360
+LIPI:2860.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-364_imp_a.jpg,,+740-354-002-817+,G740 G354 G002 G817,C740 C354 C002 C817,G,R/L,none,,,,0,4,,1.00,M-364,0,True,M-364
+LIPI:2864.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-368_imp_a.jpg,,+527-555-407-844-055-000+,G527 G555 G407 G844 G055 G000,C527 C555 C407 C844 C055 C000,G,R/L,none,,,,4,6,,0.26,M-368,0,True,M-368
+LIPI:2866.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-370_imp_a.jpg,,+832-904-740-444-388-233-798-806+,G832 G904 G740 G444 G388 G233 G798 G806,C832 C904 C740 C444 C388 C233 C798 C806,G,R/L,none,,,,0,8,,1.00,M-370,0,True,M-370
+LIPI:2868.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-372_imp_a.jpg,,+740-338-605-176-001-820+,G740 G338 G605 G176 G001 G820,C740 C338 C605 C176 C001 C820,G,R/L,none,,,,0,6,,1.00,M-372,0,True,M-372
+LIPI:2880.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-384_imp_a.jpg,,+740-900-003-803-002-820+,G740 G900 G003 G803 G002 G820,C740 C900 C003 C803 C002 C820,G,R/L,none,,,,0,6,,1.00,M-384,0,True,M-384
+LIPI:2891.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-395_imp_a.jpg,,+520-220-415-798+,G520 G220 G415 G798,C520 C220 C415 C798,G,R/L,none,,,,0,4,,1.00,M-395,0,True,M-395
+LIPI:2893.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-397_imp_a.jpg,,+740-752-055-233+,G740 G752 G055 G233,C740 C752 C055 C233,G,R/L,none,,,,0,4,,1.00,M-397,0,True,M-397
+LIPI:2908.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-412_imp_a.jpg,,+031-625-140-220-415+,G031 G625 G140 G220 G415,C031 C625 C140 C220 C415,G,R/L,none,,,,1,5,,0.94,M-412,0,True,M-412
+LIPI:2912.1,lipi,Mohenjo-daro,Lower Indus,SEAL:C,Steatite,data/raw/lipi/public/seal_images/M-416_imp_a.jpg,,+324-255-001-405-016+,G324 G255 G001 G405 G016,C324 C255 C001 C405 C016,G,R/L,other:gaur,,,,0,5,,1.00,M-416,0,True,M-416
+LIPI:2914.1,lipi,Mohenjo-daro,Lower Indus,POT:T:s,Clay,data/raw/lipi/public/seal_images/M-420_A_2_.jpg,,+747-004-408+,G747 G004 G408,C747 C004 C408,G,L/R,none,,,,1,3,,0.94,M-420,0,True,M-420
+LIPI:2922.1,lipi,Mohenjo-daro,Lower Indus,TAB:B,Clay,data/raw/lipi/public/seal_images/M-428_A.jpg,,+090-740-176-000-000+,G090 G740 G176 G000 G000,C090 C740 C176 C000 C000,G,R/L,unicorn,,,,1,5,,0.44,M-428,0,True,M-428
+LIPI:2937.1,lipi,Mohenjo-daro,Lower Indus,TAB:B,Clay,data/raw/lipi/public/seal_images/M-452_A.jpg,,+856-000-000-368+,G856 G000 G000 G368,C856 C000 C000 C368,G,unknown,other:mult,,,,1,4,,0.44,M-452,0,True,M-452
+LIPI:2965.1,lipi,Mohenjo-daro,Lower Indus,TAB:B,Clay,data/raw/lipi/public/seal_images/M-481_imp_a.jpg,,+103-740-803-060-540+,G103 G740 G803 G060 G540,C103 C740 C803 C060 C540,G,R/L,other:anth,,,,1,5,,0.94,M-481,0,True,M-481
+LIPI:2972.1,lipi,Mohenjo-daro,Lower Indus,TAB:B,Clay,data/raw/lipi/public/seal_images/M-490_imp_a.jpg,,+850-140-803-002-840-016+,G850 G140 G803 G002 G840 G016,C850 C140 C803 C002 C840 C016,G,R/L,other:scene,,,,3,6,,0.82,M-490,0,True,M-490
+LIPI:2981.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-504_A.jpg,,+740-384-233-806+,G740 G384 G233 G806,C740 C384 C233 C806,G,R/L,other:othr,,,,1,4,,0.94,M-504,0,True,M-504
+LIPI:2983.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-507_A.jpg,,+407-845-220-415+,G407 G845 G220 G415,C407 C845 C220 C415,G,R/L,geometric,,,,0,4,,1.00,M-507,0,True,M-507
+LIPI:2998.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-523_A.jpg,,+407-071-032+,G407 G071 G032,C407 C071 C032,G,R/L,other:gaur,,,,3,3,,0.82,M-523,0,True,M-523
+LIPI:3006.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-534_A.jpg,,+407-321-407-845-033-705-235+,G407 G321 G407 G845 G033 G705 G235,C407 C321 C407 C845 C033 C705 C235,G,R/L,other:hare,,,,0,7,,1.00,M-534,0,True,M-534
+LIPI:3022.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-550_A.jpg,,+740-100-233-003+,G740 G100 G233 G003,C740 C100 C233 C003,G,R/L,other:comp,,,,1,4,,0.94,M-550,0,True,M-550
+LIPI:3044.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-574_A.jpg,,+617-142-001-368-861+,G617 G142 G001 G368 G861,C617 C142 C001 C368 C861,G,R/L,other:othr,,,,0,5,,1.00,M-574,0,True,M-574
+LIPI:3059.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-597_A.jpg,,+749+,G749,C749,G,unknown,none,,,,1,1,,0.94,M-597,0,True,M-597
+LIPI:3062.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-600_A.jpg,,+000-797[,G000 G797 ?,C000 C797 C,G,R/L,none,,,,4,2,,0.26,M-600,0,True,M-600
+LIPI:3069.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-608_A.jpg,,+740-220-000+,G740 G220 G000,C740 C220 C000,G,R/L,,,,,1,3,,0.44,M-608,0,True,M-608
+LIPI:3074.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-623_a_iE.jpg,,+740-760-175-176-220-415-798-002-299-530-820+,G740 G760 G175 G176 G220 G415 G798 G002 G299 G530 G820,C740 C760 C175 C176 C220 C415 C798 C002 C299 C530 C820,G,R/L,unicorn,,,,1,11,,0.94,M-623,0,True,M-623
+LIPI:3083.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-633_imp_a.jpg,,+930/000-071-235-745-617+,G930 / G000 G071 G235 G745 G617,C930 / C000 C071 C235 C745 C617,G,unknown,unicorn,,,,2,6,,0.38,M-633,0,True,M-633
+LIPI:3088.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-639_a.jpg,,+226-415-002-190-751+,G226 G415 G002 G190 G751,C226 C415 C002 C190 C751,G,R/L,unicorn,,,,4,5,,0.76,M-639,0,True,M-639
+LIPI:3095.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-651_imp_a.jpg,,+740-717-220-240-002-820+,G740 G717 G220 G240 G002 G820,C740 C717 C220 C240 C002 C820,G,R/L,unicorn,,,,3,6,,0.82,M-651,0,True,M-651
+LIPI:3099.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-658_imp_a.jpg,,]000-003-070-002-002-817+,? G000 G003 G070 G002 G002 G817,C C000 C003 C070 C002 C002 C817,G,R/L,unicorn,,,,2,6,,0.38,M-658,0,True,M-658
+LIPI:3100.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-661_imp_a.jpg,,+740-798-220-415-741-072+,G740 G798 G220 G415 G741 G072,C740 C798 C220 C415 C741 C072,G,R/L,unicorn,,,,2,6,,0.88,M-661,0,True,M-661
+LIPI:3104.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-665_imp_a.jpg,,+871-740-643/740-798-463-350-002-374-575+,G871 G740 G643 / G740 G798 G463 G350 G002 G374 G575,C871 C740 C643 / C740 C798 C463 C350 C002 C374 C575,G,R/L,unicorn,,,,4,10,,0.76,M-665,0,True,M-665
+LIPI:3118.1,lipi,,Other,SEAL:S,,,,+520-070-255-832-220-003-853+,G520 G070 G255 G832 G220 G003 G853,C520 C070 C255 C832 C220 C003 C853,G,R/L,other:gaur,,,,0,7,,0.80,,0,True,
+LIPI:3119.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-683_a.jpg,,+740-798-231-002-298-460-032+,G740 G798 G231 G002 G298 G460 G032,C740 C798 C231 C002 C298 C460 C032,G,R/L,unicorn,,,,4,7,,0.76,M-683,0,True,M-683
+LIPI:3122.1,lipi,Mohenjo-daro,Lower Indus,SEAL,Steatite,data/raw/lipi/public/seal_images/M-686_imp_a.jpg,,+520-235-806+,G520 G235 G806,C520 C235 C806,G,R/L,none,,,,4,3,,0.76,M-686,0,True,M-686
+LIPI:3129.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-702_imp_a.jpg,,]368-286+,? G368 G286,C C368 C286,G,R/L,unicorn,,,,4,2,,0.51,M-702,0,True,M-702
+LIPI:3130.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-703_imp_a.jpg,,+000-000-233-235-002-817+,G000 G000 G233 G235 G002 G817,C000 C000 C233 C235 C002 C817,G,R/L,unicorn,,,,4,6,,0.26,M-703,0,True,M-703
+LIPI:3139.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-714_imp_a.jpg,,+740-585-017-033-705-233-798-803-002-861-603+,G740 G585 G017 G033 G705 G233 G798 G803 G002 G861 G603,C740 C585 C017 C033 C705 C233 C798 C803 C002 C861 C603,G,R/L,unicorn,,,,3,11,,0.82,M-714,0,True,M-714
+LIPI:3144.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-720_imp_a.jpg,,+000-740-923-220-032-002-817+,G000 G740 G923 G220 G032 G002 G817,C000 C740 C923 C220 C032 C002 C817,G,R/L,unicorn,,,,4,7,,0.26,M-720,0,True,M-720
+LIPI:3145.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-721_imp_a.jpg,,]000-233-002-111-700+,? G000 G233 G002 G111 G700,C C000 C233 C002 C111 C700,G,R/L,unicorn,,,,4,5,,0.26,M-721,0,True,M-721
+LIPI:3162.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-738_imp_a.jpg,,+717-000/740-000[,G717 G000 / G740 G000 ?,C717 C000 / C740 C000 C,G,R/L,unicorn,,,,4,4,,0.26,M-738,0,True,M-738
+LIPI:3164.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-740_imp_a.jpg,,+226-491-742-705-575+,G226 G491 G742 G705 G575,C226 C491 C742 C705 C575,G,R/L,unicorn,,,,1,5,,0.94,M-740,0,True,M-740
+LIPI:3167.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-744_imp_a.jpg,,+090-740-543-000[,G090 G740 G543 G000 ?,C090 C740 C543 C000 C,G,R/L,unicorn,,,,1,4,,0.44,M-744,0,True,M-744
+LIPI:3174.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-751_imp_a.jpg,,+692-451+,G692 G451,C692 C451,G,unknown,unicorn,,,,0,2,,1.00,M-751,0,True,M-751
+LIPI:3175.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-752_imp_a.jpg,,+527-550-000-404+,G527 G550 G000 G404,C527 C550 C000 C404,G,R/L,unicorn,,,,1,4,,0.44,M-752,0,True,M-752
+LIPI:3178.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-755_imp_a.jpg,,+740-337-484-741-060-920+,G740 G337 G484 G741 G060 G920,C740 C337 C484 C741 C060 C920,G,R/L,unicorn,,,,2,6,,0.88,M-755,0,True,M-755
+LIPI:3189.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-772_imp_a.jpg,,+740-100-415-382-000+,G740 G100 G415 G382 G000,C740 C100 C415 C382 C000,G,R/L,bull,,,,4,5,,0.26,M-772,0,True,M-772
+LIPI:3192.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-778_imp_a.jpg,,]000-892+,? G000 G892,C C000 C892,G,R/L,unicorn,,,,4,2,,0.26,M-778,0,True,M-778
+LIPI:3193.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-779_imp_a.jpg,,+520-515-921+,G520 G515 G921,C520 C515 C921,G,R/L,unicorn,,,,0,3,,1.00,M-779,0,True,M-779
+LIPI:3205.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-791_A.jpg,,+740-000[,G740 G000 ?,C740 C000 C,G,R/L,unicorn,,,,1,2,,0.44,M-791,0,True,M-791
+LIPI:3208.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-794_imp_a.jpg,,+804-231-002-861+,G804 G231 G002 G861,C804 C231 C002 C861,G,R/L,unicorn,,,,2,4,,0.88,M-794,0,True,M-794
+LIPI:3216.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-802_imp_a.jpg,,+106-741-500-209+,G106 G741 G500 G209,C106 C741 C500 C209,G,R/L,unicorn,,,,3,4,,0.82,M-802,0,True,M-802
+LIPI:3233.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-820_imp_a.jpg,,]000-741-060-920+,? G000 G741 G060 G920,C C000 C741 C060 C920,G,R/L,unicorn,,,,2,4,,0.38,M-820,0,True,M-820
+LIPI:3243.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-831_imp_a.jpg,,+832-136+,G832 G136,C832 C136,G,unknown,unicorn,,,,0,2,,1.00,M-831,0,True,M-831
+LIPI:3255.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-843_imp_a.jpg,,]000-760-268-741-925+,? G000 G760 G268 G741 G925,C C000 C760 C268 C741 C925,G,R/L,unicorn,,,,3,5,,0.32,M-843,0,True,M-843
+LIPI:3270.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-858_imp_a.jpg,,]636-240+,? G636 G240,C C636 C240,G,R/L,unicorn,,,,4,2,,0.51,M-858,0,True,M-858
+LIPI:3282.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-873_imp_a.jpg,,+520-033-705-231-060-550+,G520 G033 G705 G231 G060 G550,C520 C033 C705 C231 C060 C550,G,R/L,unicorn,,,,2,6,,0.88,M-873,0,True,M-873
+LIPI:3285.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-877_imp_a.jpg,,+223-066/000-000-000-060-920+,G223 G066 / G000 G000 G000 G060 G920,C223 C066 / C000 C000 C000 C060 C920,G,R/L,unicorn,,,,4,7,,0.26,M-877,0,True,M-877
+LIPI:3288.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-880_imp_a.jpg,,+740-861-877-741-705-319+,G740 G861 G877 G741 G705 G319,C740 C861 C877 C741 C705 C319,G,R/L,unicorn,,,,0,6,,1.00,M-880,0,True,M-880
+LIPI:3297.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-892_imp_a.jpg,,+740-798-463-350-742-706-032+,G740 G798 G463 G350 G742 G706 G032,C740 C798 C463 C350 C742 C706 C032,G,unknown,unicorn,,,,3,7,,0.82,M-892,0,True,M-892
+LIPI:3306.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,+090-125-002-861+,G090 G125 G002 G861,C090 C125 C002 C861,G,R/L,unicorn,,,,4,4,,0.76,M-901,0,True,M-901
+LIPI:3318.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-921_imp_a.jpg,,+550-740-220-060-297-630+,G550 G740 G220 G060 G297 G630,C550 C740 C220 C060 C297 C630,G,R/L,unicorn,,,,0,6,,1.00,M-921,0,True,M-921
+LIPI:3320.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-924_imp_a.jpg,,+000-772-002-817+,G000 G772 G002 G817,C000 C772 C002 C817,G,R/L,unicorn,,,,2,4,,0.38,M-924,0,True,M-924
+LIPI:3321.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-925_imp_a.jpg,,+592+,G592,C592,G,unknown,unicorn,,,,0,1,,1.00,M-925,0,True,M-925
+LIPI:3327.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-932_imp_a.jpg,,+740-705-171-360-064+,G740 G705 G171 G360 G064,C740 C705 C171 C360 C064,G,R/L,unicorn,,,,0,5,,1.00,M-932,0,True,M-932
+LIPI:3336.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-941_imp_a.jpg,,+000-642-240-031-002-861+,G000 G642 G240 G031 G002 G861,C000 C642 C240 C031 C002 C861,G,R/L,unicorn,,,,4,6,,0.26,M-941,0,True,M-941
+LIPI:3339.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-944_imp_a.jpg,,+090-740-233-060-368-817+,G090 G740 G233 G060 G368 G817,C090 C740 C233 C060 C368 C817,G,R/L,unicorn,,,,0,6,,1.00,M-944,0,True,M-944
+LIPI:3365.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Faience,data/raw/lipi/public/seal_images/M-972_imp_a.jpg,,+740-142-066+,G740 G142 G066,C740 C142 C066,G,R/L,unicorn,,,,2,3,,0.88,M-972,0,True,M-972
+LIPI:3396.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-1005_imp_a.jpg,,+930/740-100-233-240-000[,G930 / G740 G100 G233 G240 G000 ?,C930 / C740 C100 C233 C240 C000 C,G,R/L,,,,,4,6,,0.26,M-1005,0,True,M-1005
+LIPI:3407.1,lipi,Mohenjo-daro,Lower Indus,SEAL,,data/raw/lipi/public/seal_images/M-1022_imp_a.jpg,,+390-000[,G390 G000 ?,C390 C000 C,G,R/L,,,,,4,2,,0.26,M-1022,0,True,M-1022
+LIPI:3423.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-1046_imp_a.jpg,,+165-745[,G165 G745 ?,C165 C745 C,G,R/L,bull,,,,4,2,,0.51,M-1046,0,True,M-1046
+LIPI:3429.1,lipi,Mohenjo-daro,Lower Indus,SEAL,Steatite,data/raw/lipi/public/seal_images/M-1054_imp_a.jpg,,+098-060-702[,G098 G060 G702 ?,C098 C060 C702 C,G,unknown,none,,,,4,3,,0.51,M-1054,0,True,M-1054
+LIPI:3431.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Faience,data/raw/lipi/public/seal_images/M-1057_a.jpg,,+353-090-350-001-440-220-705-000[,G353 G090 G350 G001 G440 G220 G705 G000 ?,C353 C090 C350 C001 C440 C220 C705 C000 C,G,R/L,none,,,,4,8,,0.26,M-1057,0,True,M-1057
+LIPI:3438.1,lipi,Mohenjo-daro,Lower Indus,SEAL,Steatite,data/raw/lipi/public/seal_images/M-1064_imp_a.jpg,,]000-235-002[,? G000 G235 G002 ?,C C000 C235 C002 C,G,R/L,,,,,4,3,,0.26,M-1064,0,True,M-1064
+LIPI:3442.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-1068_a_M-1068_B.jpg,,+520-033-705-240[,G520 G033 G705 G240 ?,C520 C033 C705 C240 C,G,R/L,,,,,4,4,,0.51,M-1068,0,True,M-1068
+LIPI:3443.1,lipi,Mohenjo-daro,Lower Indus,SEAL,Steatite,data/raw/lipi/public/seal_images/M-1069_imp_a.jpg,,+740-690-435[,G740 G690 G435 ?,C740 C690 C435 C,G,R/L,none,,,,4,3,,0.51,M-1069,0,True,M-1069
+LIPI:3445.1,lipi,Mohenjo-daro,Lower Indus,SEAL,Steatite,data/raw/lipi/public/seal_images/M-1071_imp_a.jpg,,]740-760-000[,? G740 G760 G000 ?,C C740 C760 C000 C,G,R/L,,,,,4,3,,0.26,M-1071,0,True,M-1071
+LIPI:3448.1,lipi,Mohenjo-daro,Lower Indus,SEAL,,data/raw/lipi/public/seal_images/M-1074_A.jpg,,]002-000[,? G002 G000 ?,C C002 C000 C,G,R/L,,,,,4,2,,0.26,M-1074,0,True,M-1074
+LIPI:3458.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-1084_imp_a.jpg,,+236+,G236,C236,G,unknown,other:gaur,,,,4,1,,0.76,M-1084,0,True,M-1084
+LIPI:3477.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,]717-593-706+,? G717 G593 G706,C C717 C593 C706,G,unknown,zebu,,,,4,3,,0.51,M-1106,0,True,M-1106
+LIPI:3503.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,data/raw/lipi/public/seal_images/M-1136_imp_a.jpg,,]740-717-240-002-820+,? G740 G717 G240 G002 G820,C C740 C717 C240 C002 C820,G,R/L,rhinoceros,,,,4,5,,0.51,M-1136,0,True,M-1136
+LIPI:3538.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-1186_imp_a.jpg,,+621/090-740-231-740-560-534+,G621 / G090 G740 G231 G740 G560 G534,C621 / C090 C740 C231 C740 C560 C534,G,unknown,other:scene,,,,0,7,,1.00,M-1186,0,True,M-1186
+LIPI:3540.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,,,]861-892-692/000-220-002-824[,? G861 G892 G692 / G000 G220 G002 G824 ?,C C861 C892 C692 / C000 C220 C002 C824 C,G,R/L,,,,,4,7,,0.26,M-1189,0,True,M-1189
+LIPI:3541.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Faience,data/raw/lipi/public/seal_images/M-1190_imp_a.jpg,,]000-000-741-000/740-231-235-741-060-920+,? G000 G000 G741 G000 / G740 G231 G235 G741 G060 G920,C C000 C000 C741 C000 / C740 C231 C235 C741 C060 C920,G,R/L,none,,,,4,10,,0.26,M-1190,0,True,M-1190
+LIPI:3550.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Silver,data/raw/lipi/public/seal_images/M-1199_imp_a.jpg,,+740-048-232+,G740 G048 G232,C740 C048 C232,G,R/L,unicorn,,,,0,3,,1.00,M-1199,0,True,M-1199
+LIPI:3560.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Steatite,data/raw/lipi/public/seal_images/M-1225_imp_a.jpg,,+740-900-005-877+,G740 G900 G005 G877,C740 C900 C005 C877,G,R/L,other:gaur,,,,0,4,,1.00,M-1225,0,True,M-1225
+LIPI:3573.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1266_imp_a.jpg,,+740-483-233-235-055+,G740 G483 G233 G235 G055,C740 C483 C233 C235 C055,G,R/L,none,,,,0,5,,1.00,M-1266,0,True,M-1266
+LIPI:3581.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1274_imp_a.jpg,,+130-032-905+,G130 G032 G905,C130 C032 C905,G,R/L,none,,,,4,3,,0.76,M-1274,0,True,M-1274
+LIPI:3586.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1280_imp_a.jpg,,]000-803-742-060-920+,? G000 G803 G742 G060 G920,C C000 C803 C742 C060 C920,G,R/L,none,,,,4,5,,0.26,M-1280,0,True,M-1280
+LIPI:3591.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1286_imp_a.jpg,,]000-233-231-001-820+,? G000 G233 G231 G001 G820,C C000 C233 C231 C001 C820,G,R/L,none,,,,4,5,,0.26,M-1286,0,True,M-1286
+LIPI:3601.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,,data/raw/lipi/public/seal_images/M-1296_imp_a.jpg,,+407-370[,G407 G370 ?,C407 C370 C,G,unknown,none,,,,4,2,,0.51,M-1296,0,True,M-1296
+LIPI:3606.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,,data/raw/lipi/public/seal_images/M-1301_imp_a.jpg,,+740-407-590-000[,G740 G407 G590 G000 ?,C740 C407 C590 C000 C,G,R/L,none,,,,4,4,,0.26,M-1301,0,True,M-1301
+LIPI:3619.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1314_imp_a.jpg,,+407-016-001-740-923+,G407 G016 G001 G740 G923,C407 C016 C001 C740 C923,G,R/L,none,,,,0,5,,1.00,M-1314,0,True,M-1314
+LIPI:3632.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1327_imp_a.jpg,,]740-335[,? G740 G335 ?,C C740 C335 C,G,R/L,none,,,,4,2,,0.51,M-1327,0,True,M-1327
+LIPI:3638.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1333_imp_a.jpg,,]000-798-746-924+,? G000 G798 G746 G924,C C000 C798 C746 C924,G,R/L,none,,,,4,4,,0.26,M-1333,0,True,M-1333
+LIPI:3639.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1334_a.jpg,,+154-806-468-001-000[,G154 G806 G468 G001 G000 ?,C154 C806 C468 C001 C000 C,G,R/L,none,,,,4,5,,0.26,M-1334,0,True,M-1334
+LIPI:3640.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1335_imp_a.jpg,,+617-142[,G617 G142 ?,C617 C142 C,G,R/L,none,,,,4,2,,0.51,M-1335,0,True,M-1335
+LIPI:3651.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1350_imp_a.jpg,,+406-371-220-415-803-742-920-320+,G406 G371 G220 G415 G803 G742 G920 G320,C406 C371 C220 C415 C803 C742 C920 C320,G,R/L,none,,,,0,8,,1.00,M-1350,0,True,M-1350
+LIPI:3654.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1354_imp_a.jpg,,]000-002-820+,? G000 G002 G820,C C000 C002 C820,G,R/L,none,,,,4,3,,0.26,M-1354,0,True,M-1354
+LIPI:3660.1,lipi,Mohenjo-daro,Lower Indus,SEAL,Steatite,data/raw/lipi/public/seal_images/M-1361_imp_a.jpg,,+740-717-000[,G740 G717 G000 ?,C740 C717 C000 C,G,R/L,none,,,,4,3,,0.26,M-1361,0,True,M-1361
+LIPI:3663.1,lipi,Mohenjo-daro,Lower Indus,SEAL:R,Steatite,data/raw/lipi/public/seal_images/M-1364_imp_a.jpg,,+405-003-060-820+,G405 G003 G060 G820,C405 C003 C060 C820,G,R/L,none,,,,4,4,,0.76,M-1364,0,True,M-1364
+LIPI:3669.1,lipi,Mohenjo-daro,Lower Indus,SEAL:CY,Steatite,data/raw/lipi/public/seal_images/M-1370_a.jpg,,+091[,G091 ?,C091 C,G,unknown,other:phyt,,,,4,1,,0.51,M-1370,0,True,M-1370
+LIPI:3685.1,lipi,Mohenjo-daro,Lower Indus,TAG:O,Clay,data/raw/lipi/public/seal_images/M-1391_A.jpg,,+000-000-000-798-002-817-032-320+,G000 G000 G000 G798 G002 G817 G032 G320,C000 C000 C000 C798 C002 C817 C032 C320,G,R/L,unicorn,,,,1,8,,0.44,M-1391,0,True,M-1391
+LIPI:3695.1,lipi,Mohenjo-daro,Lower Indus,TAB:B,Faience,data/raw/lipi/public/seal_images/M-1406_A.jpg,,+740-000[,G740 G000 ?,C740 C000 C,G,unknown,other:anth,,,,4,2,,0.26,M-1406,0,True,M-1406
+LIPI:3757.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-1497_A.jpg,,+740-100-176-422-003+,G740 G100 G176 G422 G003,C740 C100 C176 C422 C003,G,R/L,,,,,1,5,,0.94,M-1497,0,True,M-1497
+LIPI:3782.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-1532_A.jpg,,+407-004-002-365-460-495+,G407 G004 G002 G365 G460 G495,C407 C004 C002 C365 C460 C495,G,R/L,other:othr,,,,1,6,,0.94,M-1532,0,True,M-1532
+LIPI:3795.1,lipi,Mohenjo-daro,Lower Indus,TAB:C,Copper,data/raw/lipi/public/seal_images/M-1561_A.jpg,,]231+,? G231,C C231,G,unknown,,,,,4,1,,0.51,M-1561,0,True,M-1561
+LIPI:3814.1,lipi,Mohenjo-daro,Lower Indus,POT:T:g,Clay,data/raw/lipi/public/seal_images/M-1597_A_1_50_.jpg,,+740-900-003-999-741-017-440[,G740 G900 G003 G999 G741 G017 G440 ?,C740 C900 C003 C999 C741 C017 C440 C,G,R/L,none,,,,0,7,,0.75,M-1597,0,True,M-1597
+LIPI:3816.1,lipi,Mohenjo-daro,Lower Indus,POT:T:g,Clay,,,+520-515-240[,G520 G515 G240 ?,C520 C515 C240 C,G,R/L,none,,,,4,3,,0.51,M-1605,0,True,M-1605
+LIPI:3818.1,lipi,Mohenjo-daro,Lower Indus,POT:T:g,Clay,,,+617-142[,G617 G142 ?,C617 C142 C,G,R/L,none,,,,4,2,,0.51,M-1609,0,True,M-1609
+LIPI:3823.1,lipi,Mohenjo-daro,Lower Indus,BNGL,Stoneware,data/raw/lipi/public/seal_images/M-1629_A_2_400_.jpg,,+705-032-595-090-175+,G705 G032 G595 G090 G175,C705 C032 C595 C090 C175,G,R/L,none,,,,4,5,,0.76,M-1629,0,True,M-1629
+LIPI:3869.1,lipi,Rakhigarhi,Eastern Headwaters,SEAL:S,,,,+740-760-335-741-060-920+,G740 G760 G335 G741 G060 G920,C740 C760 C335 C741 C060 C920,G,R/L,unicorn,,,,2,6,,0.88,RGR-1,0,True,RGR-1
+LIPI:3890.1,lipi,,Other,SEAL:S,,,,+740-585-231-240-060-820+,G740 G585 G231 G240 G060 G820,C740 C585 C231 C240 C060 C820,G,R/L,unicorn,,,,2,6,,0.68,,0,True,
+LIPI:3897.1,lipi,Ur,Mesopotamia,SEAL:C,Steatite,,,+093-340-924-220-528+,G093 G340 G924 G220 G528,C093 C340 C924 C220 C528,G,R/L,other:gaur,,,,2,5,,0.88,,0,True,
+LIPI:3905.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,,,+812-500-060-920+,G812 G500 G060 G920,C812 C500 C060 C920,G,R/L,unicorn,,,,0,4,,1.00,M-1664,0,True,M-1664
+LIPI:3917.1,lipi,Harappa,Inter-Riverine,SEAL:S,,,,+232-000-000[,G232 G000 G000 ?,C232 C000 C000 C,G,R/L,unicorn,,,,3,3,,0.32,H-1023,0,True,H-1023
+LIPI:3920.1,lipi,Harappa,Inter-Riverine,SEAL:S,,,,+400-435-000-632+,G400 G435 G000 G632,C400 C435 C000 C632,G,R/L,unicorn,,,,0,4,,0.50,H-1035,0,True,H-1035
+LIPI:3928.1,lipi,Harappa,Inter-Riverine,SEAL,,,,+740-760-000[,G740 G760 G000 ?,C740 C760 C000 C,G,R/L,,,,,4,3,,0.26,H-1059,0,True,H-1059
+LIPI:3946.1,lipi,Harappa,Inter-Riverine,MISC,Clay,,,]000-298+,? G000 G298,C C000 C298,G,R/L,,,,,4,2,,0.26,H-2557,0,True,H-2557
+LIPI:3983.1,lipi,Harappa,Inter-Riverine,TAB:I,,,,+400-740[,G400 G740 ?,C400 C740 C,G,L/R,,,,,4,2,,0.51,H-1161,0,True,H-1161
+LIPI:3993.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,,,+154-900-004-001-390-032+,G154 G900 G004 G001 G390 G032,C154 C900 C004 C001 C390 C032,G,R/L,unicorn,,,,0,6,,1.00,M-1835,0,True,M-1835
+LIPI:4001.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,,,,+740-440-233-002-413-368-031+,G740 G440 G233 G002 G413 G368 G031,C740 C440 C233 C002 C413 C368 C031,G,R/L,zebu,,,,0,7,,1.00,M-1894,0,True,M-1894
+LIPI:4046.1,lipi,Mohenjo-daro,Lower Indus,ROD,Ivory,,,+742-031-090[,G742 G031 G090 ?,C742 C031 C090 C,G,R/L,none,,,,1,3,,0.69,M-2114,0,True,M-2114
+LIPI:4066.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+368-000+,G368 G000,C368 C000,G,R/L,none,,,,2,2,,0.38,H-1270,0,True,H-1270
+LIPI:4067.1,lipi,Harappa,Inter-Riverine,TAB:I,,,,+400-740[,G400 G740 ?,C400 C740 C,G,R/L,none,,,,4,2,,0.51,H-1279,0,True,H-1279
+LIPI:4083.1,lipi,Harappa,Inter-Riverine,TAB:I,,,,+740-000+,G740 G000,C740 C000,G,R/L,none,,,,4,2,,0.26,H-1334,0,True,H-1334
+LIPI:4090.1,lipi,Harappa,Inter-Riverine,TAB:I,,,,+226-032+,G226 G032,C226 C032,G,R/L,other:bult,,,,1,2,,0.94,H-1350,0,True,H-1350
+LIPI:4111.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,]000-740-000[,? G000 G740 G000 ?,C C000 C740 C000 C,G,R/L,,,,,4,3,,0.26,H-1406,0,True,H-1406
+LIPI:4116.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,]818[,? G818 ?,C C818 C,G,unknown,,,,,4,1,,0.51,H-1416,0,True,H-1416
+LIPI:4156.1,lipi,Dholavira,Gujarat/Kutch,TAG,Clay,,,+520-000-002-820+,G520 G000 G002 G820,C520 C000 C002 C820,G,R/L,unicorn,,,,1,4,,0.44,,0,True,
+LIPI:4163.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,Steatite,,,+400-125-000+,G400 G125 G000,C400 C125 C000,G,R/L,unicorn,,,,1,3,,0.44,,0,True,
+LIPI:4168.1,lipi,Dholavira,Gujarat/Kutch,SEAL:R,,,,+840-527-002-000+,G840 G527 G002 G000,C840 C527 C002 C000,G,R/L,none,,,,2,4,,0.38,,0,True,
+LIPI:4170.1,lipi,Dholavira,Gujarat/Kutch,TAB:I,,,,]000-520-220-032+,? G000 G520 G220 G032,C C000 C520 C220 C032,G,L/R,none,,,,4,4,,0.26,,0,True,
+LIPI:4171.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,,,,]000-000-000-032-840-000+,? G000 G000 G000 G032 G840 G000,C C000 C000 C000 C032 C840 C000,G,R/L,unicorn,,,,2,6,,0.38,,0,True,
+LIPI:4188.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,,,,]000-861[,? G000 G861 ?,C C000 C861 C,G,R/L,,,,,4,2,,0.26,,0,True,
+LIPI:4207.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,Steatite,,,]519+,? G519,C C519,G,unknown,bull,,,,4,1,,0.51,,0,True,
+LIPI:4209.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,Steatite,,,+740-384-002-629-279+,G740 G384 G002 G629 G279,C740 C384 C002 C629 C279,G,R/L,other:gaur,,,,0,5,,1.00,,0,True,
+LIPI:4216.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,,,,+520-000-235+,G520 G000 G235,C520 C000 C235,G,R/L,none,,,,1,3,,0.44,,0,True,
+LIPI:4218.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,Steatite,,,]000-350-125-812-033+,? G000 G350 G125 G812 G033,C C000 C350 C125 C812 C033,G,R/L,unicorn,,,,4,5,,0.26,,0,True,
+LIPI:4222.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,Steatite,,,]000-615-000[,? G000 G615 G000 ?,C C000 C615 C000 C,G,R/L,,,,,4,3,,0.26,,0,True,
+LIPI:4224.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,,,,+740-235-220+,G740 G235 G220,C740 C235 C220,G,R/L,unicorn,,,,1,3,,0.94,,0,True,
+LIPI:4233.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,,,,+423-003-031-005-130-090-000[,G423 G003 G031 G005 G130 G090 G000 ?,C423 C003 C031 C005 C130 C090 C000 C,G,R/L,unicorn,,,,2,7,,0.38,,0,True,
+LIPI:4237.1,lipi,Dholavira,Gujarat/Kutch,SEAL:S,,,,+151-032-388-002-390-705+,G151 G032 G388 G002 G390 G705,C151 C032 C388 C002 C390 C705,G,R/L,unicorn,,,,4,6,,0.76,,0,True,
+LIPI:4244.1,lipi,Dholavira,Gujarat/Kutch,MISC,Steatite,,,+033-705-233-235-002-457+,G033 G705 G233 G235 G002 G457,C033 C705 C233 C235 C002 C457,G,R/L,,,,,2,6,,0.88,,0,True,
+LIPI:4261.1,lipi,Dholavira,Gujarat/Kutch,TAB:I,,,,]000-625+,? G000 G625,C C000 C625,G,R/L,none,,,,4,2,,0.26,,0,True,
+LIPI:4268.1,lipi,Dholavira,Gujarat/Kutch,SEAL:R,,,,]000-032+,? G000 G032,C C000 C032,G,R/L,none,,,,4,2,,0.26,,0,True,
+LIPI:4270.1,lipi,Dholavira,Gujarat/Kutch,SEAL:R,,,,]806-002-808+,? G806 G002 G808,C C806 C002 C808,G,R/L,none,,,,4,3,,0.51,,0,True,
+LIPI:4277.1,lipi,Dholavira,Gujarat/Kutch,SEAL:R,,,,+740-067-900-002-003+,G740 G067 G900 G002 G003,C740 C067 C900 C002 C003,G,R/L,none,,,,1,5,,0.94,,0,True,
+LIPI:4284.1,lipi,Dholavira,Gujarat/Kutch,SEAL:R,,,,+590-407-790-001-746+,G590 G407 G790 G001 G746,C590 C407 C790 C001 C746,G,R/L,none,,,,0,5,,1.00,,0,True,
+LIPI:4295.1,lipi,Dholavira,Gujarat/Kutch,TAG,,,,]000-000+,? G000 G000,C C000 C000,G,R/L,,,,,5,2,,0.20,,0,True,
+LIPI:4302.1,lipi,Dholavira,Gujarat/Kutch,TAB:B,Terracotta,,,+740-519-002-900-630+,G740 G519 G002 G900 G630,C740 C519 C002 C900 C630,G,R/L,other:scene,,,,0,5,,1.00,,0,True,
+LIPI:4303.1,lipi,Dholavira,Gujarat/Kutch,TAG,,,,]706-002-850+,? G706 G002 G850,C C706 C002 C850,G,R/L,unicorn,,,,4,3,,0.51,,0,True,
+LIPI:4305.1,lipi,Dholavira,Gujarat/Kutch,TAG,,,,+368[,G368 ?,C368 C,G,unknown,,,,,2,1,,0.63,,0,True,
+LIPI:4336.1,lipi,Dholavira,Gujarat/Kutch,TAG:PC,,,,+354-794-892[,G354 G794 G892 ?,C354 C794 C892 C,G,R/L,,,,,4,3,,0.51,,0,True,
+LIPI:4338.1,lipi,Dholavira,Gujarat/Kutch,TAG,Clay,,,]000-240[,? G000 G240 ?,C C000 C240 C,G,R/L,,,,,4,2,,0.26,,0,True,
+LIPI:4344.1,lipi,Dholavira,Gujarat/Kutch,TAG,Clay,,,]240-002-031-000[,? G240 G002 G031 G000 ?,C C240 C002 C031 C000 C,G,R/L,,,,,4,4,,0.26,,0,True,
+LIPI:4347.1,lipi,Dholavira,Gujarat/Kutch,TAG,Clay,,,]000-803-740-000[,? G000 G803 G740 G000 ?,C C000 C803 C740 C000 C,G,R/L,,,,,4,4,,0.26,,0,True,
+LIPI:4359.1,lipi,Dholavira,Gujarat/Kutch,TAG,Clay,,,+426-000[,G426 G000 ?,C426 C000 C,G,R/L,,,,,4,2,,0.26,,0,True,
+LIPI:4530.1,lipi,Harappa,Inter-Riverine,TAB:I,Steatite,,,+520-400[,G520 G400 ?,C520 C400 C,G,L/R,,,,,4,2,,0.51,H-1285,0,True,H-1285
+LIPI:4629.1,lipi,Harappa,Inter-Riverine,TAB:B,,data/raw/lipi/public/seal_images/H-221_A.jpg,,]000-176-000[,? G000 G176 G000 ?,C C000 C176 C000 C,G,R/L,none,,,,4,3,,0.26,H-221,0,True,H-221
+LIPI:4894.1,lipi,Nausharo,Lower Indus,SEAL:S,Steatite,,,+111-002-001-250+,G111 G002 G001 G250,C111 C002 C001 C250,G,R/L,unicorn,,,,1,4,,0.94,NS-56,0,True,NS-56
+LIPI:4952.1,lipi,Mohenjo-daro,Lower Indus,TAG:C,Faience,,,+034-000+,G034 G000,C034 C000,G,unknown,other:mult,,,,2,2,,0.38,,0,True,
+LIPI:5191.1,lipi,Mohenjo-daro,Lower Indus,SEAL:S,Faience,data/raw/lipi/public/seal_images/M-654_imp_a.jpg,,+368-000-091-031+,G368 G000 G091 G031,C368 C000 C091 C031,G,unknown,unicorn,,,,1,4,,0.44,M-654,0,True,M-654
+LIPI:5218.1,lipi,Gola Dhoro (Bagasra),Gujarat/Kutch,SEAL:S,,,,+520-070-495-240-060-297-368-632-032+,G520 G070 G495 G240 G060 G297 G368 G632 G032,C520 C070 C495 C240 C060 C297 C368 C632 C032,G,R/L,unicorn,,,,0,9,,1.00,,0,True,
+LIPI:5297.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Clay,,,]000-033+,? G000 G033,C C000 C033,G,unknown,,,,,4,2,,0.26,K-172,0,True,K-172
+LIPI:5300.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Clay,,,]039[,? G039 ?,C C039 C,G,unknown,,,,,4,1,,0.51,K-175,0,True,K-175
+LIPI:5323.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Clay,,,]000-031-850+,? G000 G031 G850,C C000 C031 C850,G,unknown,,,,,4,3,,0.26,K-404,0,True,K-404
+LIPI:5334.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Clay,,,]740-912-002-000[,? G740 G912 G002 G000 ?,C C740 C912 C002 C000 C,G,R/L,,,,,4,4,,0.26,K-419,0,True,K-419
+LIPI:5338.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Clay,,,]740-752-000[,? G740 G752 G000 ?,C C740 C752 C000 C,G,L/R,,,,,4,3,,0.26,K-424,0,True,K-424
+LIPI:5340.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Clay,,,]000-850[,? G000 G850 ?,C C000 C850 C,G,unknown,,,,,4,2,,0.26,K-426,0,True,K-426
+LIPI:5342.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Clay,,,]000-000-817+,? G000 G000 G817,C C000 C000 C817,G,L/R,,,,,4,3,,0.26,K-428,0,True,K-428
+LIPI:5343.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Clay,,,]002-031-820[,? G002 G031 G820 ?,C C002 C031 C820 C,G,L/R,,,,,4,3,,0.51,K-429,0,True,K-429
+LIPI:5370.1,lipi,Nausharo,Lower Indus,POT:T:g,Clay,,,+645-031+,G645 G031,C645 C031,G,unknown,,,,,4,2,,0.76,NS-69,0,True,NS-69
+LIPI:5376.1,lipi,Nausharo,Lower Indus,POT:T:g,Clay,,,]000-741[,? G000 G741 ?,C C000 C741 C,G,unknown,,,,,4,2,,0.26,NS-76,0,True,NS-76
+LIPI:5398.1,lipi,Harappa,Inter-Riverine,POT:T:g,Clay,,,+740-000-000+,G740 G000 G000,C740 C000 C000,G,L/R,,,,,4,3,,0.26,,0,True,
+LIPI:5481.1,lipi,Kalibangan,Inter-Riverine,POT:T:g,Ceramic,data/raw/lipi/public/seal_images/K-113_A_50_.jpg,,+452+,G452,C452,G,unknown,none,,,,4,1,,0.76,K-113,0,True,K-113
+LIPI:5500.1,lipi,Kalibangan,Inter-Riverine,MISC,Terracotta,,,+000+,G000,C000,G,unknown,none,,,,1,1,,0.44,K-468,0,True,K-468
+LIPI:5550.1,lipi,Shikarpur,Gujarat/Kutch,POT:T:p,Ceramic,,,]002-920+,? G002 G920,C C002 C920,G,R/L,,,,,4,2,,0.51,,0,True,
+SSC:101-200:45,ssc,,,LC,,,,+798-821-001-480-850-820-388-611-820+,G798 G821 G001 G480 G850 G820 G388 G611 G820,C798 C821 C001 C480 C850 C820 C388 C611 C820,G,R/L,,,,,,9,,0.65,,3,True,
+SSC:101-200:49,ssc,,,SC,,,,]090-001-350-716+,G090 G001 G350 G716,C090 C001 C350 C716,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:101-200:92,ssc,,,NU,,,,]615[,G615,C615,G,unknown,,,,,,1,,0.4,,3,True,
+SSC:101-200:102,ssc,,,UC,,,,]551+,G551,C551,G,unknown,,,,,,1,,0.4,,3,True,
+SSC:200-300:52,ssc,,,UC,,,,]000-503+,G000 G503,C000 C503,G,R/L,,,,,,2,,0.15,,3,True,
+SSC:200-300:65,ssc,,,UC,,,,+400-142[,G400 G142,C400 C142,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:200-300:105,ssc,,,UC,,,,]455-710+,G455 G710,C455 C710,G,unknown,,,,,,2,,0.4,,3,True,
+SSC:200-300:115,ssc,,,MS,,,,+617-142-001-595-095[,G617 G142 G001 G595 G095,C617 C142 C001 C595 C095,G,R/L,,,,,,5,,0.4,,3,True,
+SSC:200-300:126,ssc,,,SS,,,,+740-840+,G740 G840,C740 C840,G,R/L,,,,,,2,,0.65,,3,True,
+SSC:200-300:132,ssc,,,UC,,,,+740-000-836+,G740 G000 G836,C740 C000 C836,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:300-400:25,ssc,,,UC,,,,+740-441[,G740 G441,C740 C441,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:300-400:51,ssc,,,UC,,,,+740-000-090-400+,G740 G000 G090 G400,C740 C000 C090 C400,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:300-400:101,ssc,,,??,,,,]000-034+,G000 G034,C000 C034,G,unknown,,,,,,2,,0.15,,3,True,
+SSC:300-400:111,ssc,,,UC,,,,]685-031+,G685 G031,C685 C031,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:400-500:24,ssc,,,LP,,,,]000-832-002-817+,G000 G832 G002 G817,C000 C832 C002 C817,G,L/R,,,,,,4,,0.15,,3,True,
+SSC:400-500:51,ssc,,,SC,,,,]000-590-832-741-003+,G000 G590 G832 G741 G003,C000 C590 C832 C741 C003,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:400-500:99,ssc,,,UC,,,,]176-790[,G176 G790,C176 C790,G,unknown,,,,,,2,,0.4,,3,True,
+SSC:500-750:44,ssc,,,UC,,,,+861-705-590+,G861 G705 G590,C861 C705 C590,G,R/L,,,,,,3,,0.65,,3,True,
+SSC:500-750:104,ssc,,,UC,,,,+740-806[,G740 G806,C740 C806,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:500-750:127,ssc,,,UC,,,,+519-742-849+,G519 G742 G849,C519 C742 C849,G,R/L,,,,,,3,,0.65,,3,True,
+SSC:500-750:137,ssc,,,UC,,,,+140-706[,G140 G706,C140 C706,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:500-750:185,ssc,,,PP,,,,+740-390-590-741[,G740 G390 G590 G741,C740 C390 C590 C741,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:500-750:203,ssc,,,UC,,,,]415-240+,G415 G240,C415 C240,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:500-750:293,ssc,,,PP,,,,+740-240-235+,G740 G240 G235,C740 C240 C235,G,R/L,,,,,,3,,0.65,,3,True,
+SSC:750-1000:10,ssc,,,UC,,,,+400-520[,G400 G520,C400 C520,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:750-1000:21,ssc,,,UC,,,,]000-900+,G000 G900,C000 C900,G,unknown,,,,,,2,,0.15,,3,True,
+SSC:750-1000:26,ssc,,,UC,,,,]861-416+,G861 G416,C861 C416,G,unknown,,,,,,2,,0.4,,3,True,
+SSC:750-1000:69,ssc,,,PP,,,,+405-004-001-002-817+,G405 G004 G001 G002 G817,C405 C004 C001 C002 C817,G,R/L,,,,,,5,,0.65,,3,True,
+SSC:750-1000:76,ssc,,,UC,,,,]436-032-923[,G436 G032 G923,C436 C032 C923,G,unknown,,,,,,3,,0.4,,3,True,
+SSC:750-1000:84,ssc,,,UC,,,,]220-760[,G220 G760,C220 C760,G,unknown,,,,,,2,,0.4,,3,True,
+SSC:750-1000:152,ssc,,,UC,,,,+062-000[,G062 G000,C062 C000,G,unknown,,,,,,2,,0.15,,3,True,
+SSC:750-1000:230,ssc,,,??,,,,]033-605+,G033 G605,C033 C605,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:750-1000:240,ssc,,,UC,,,,+520[,G520,C520,G,unknown,,,,,,1,,0.4,,3,True,
+SSC:750-1000:241,ssc,,,UC,,,,+090-000[,G090 G000,C090 C000,G,unknown,,,,,,2,,0.15,,3,True,
+SSC:750-1000:316,ssc,,,UC,,,,+060-550-000[,G060 G550 G000,C060 C550 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:750-1000:326,ssc,,,UC,,,,]000-630[,G000 G630,C000 C630,G,R/L,,,,,,2,,0.15,,3,True,
+SSC:750-1000:340,ssc,,,UC,,,,+740-760-838-240-000[,G740 G760 G838 G240 G000,C740 C760 C838 C240 C000,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:750-1000:350,ssc,,,??,,,,+033-413-893-405-090-405-326[,G033 G413 G893 G405 G090 G405 G326,C033 C413 C893 C405 C090 C405 C326,G,R/L,,,,,,7,,0.4,,3,True,
+SSC:750-1000:362,ssc,,,UC,,,,+407-033-127-000[,G407 G033 G127 G000,C407 C033 C127 C000,G,unknown,,,,,,4,,0.15,,3,True,
+SSC:750-1000:414,ssc,,,UC,,,,+645-645+,G645 G645,C645 C645,G,unknown,,,,,,2,,0.65,,3,True,
+SSC:1000-1500:110,ssc,,,UC,,,,+740-760-033-706-000-000[,G740 G760 G033 G706 G000 G000,C740 C760 C033 C706 C000 C000,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:1000-1500:199,ssc,,,UC,,,,+405-585-033-705-235-000[,G405 G585 G033 G705 G235 G000,C405 C585 C033 C705 C235 C000,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:1000-1500:222,ssc,,,UC,,,,]000-540-000+,G000 G540 G000,C000 C540 C000,G,unknown,,,,,,3,,0.15,,3,True,
+SSC:1000-1500:458,ssc,,,UC,,,,+013-840-032-626-000[,G013 G840 G032 G626 G000,C013 C840 C032 C626 C000,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:1000-1500:525,ssc,,,SC,,,,]595-820-311-243+,G595 G820 G311 G243,C595 C820 C311 C243,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:1000-1500:527,ssc,,,UC,,,,]745+,G745,C745,G,unknown,,,,,,1,,0.4,,3,True,
+SSC:1000-1500:546,ssc,,,UC,,,,]000-000-817[,G000 G000 G817,C000 C000 C817,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:1000-1500:557,ssc,,,UC,,,,]235-803-002-000+,G235 G803 G002 G000,C235 C803 C002 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:1000-1500:573,ssc,,,UC,,,,]003-741-630+,G003 G741 G630,C003 C741 C630,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:1000-1500:575,ssc,,,UC,,,,]740-217+,G740 G217,C740 C217,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:1000-1500:577,ssc,,,UC,,,,]741-390-125+,G741 G390 G125,C741 C390 C125,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:1000-1500:600,ssc,,,??,,,,+165-000[,G165 G000,C165 C000,G,unknown,,,,,,2,,0.15,,3,True,
+SSC:1000-1500:621,ssc,,,SP,,,,+740-017-503-000-060-000[,G740 G017 G503 G000 G060 G000,C740 C017 C503 C000 C060 C000,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:1500-2000:6,ssc,,,UC,,,,+740-405-000[,G740 G405 G000,C740 C405 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:1500-2000:24,ssc,,,UC,,,,]861[,G861,C861,G,unknown,,,,,,1,,0.4,,3,True,
+SSC:1500-2000:30,ssc,,,UC,,,,+000-435-255-060-368-000[,G000 G435 G255 G060 G368 G000,C000 C435 C255 C060 C368 C000,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:1500-2000:32,ssc,,,UC,,,,+585-220-000[,G585 G220 G000,C585 C220 C000,G,unknown,,,,,,3,,0.15,,3,True,
+SSC:1500-2000:66,ssc,,,UC,,,,]368-632-706-140+,G368 G632 G706 G140,C368 C632 C706 C140,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:1500-2000:67,ssc,,,UC,,,,+353-001-740-000[,G353 G001 G740 G000,C353 C001 C740 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:1500-2000:76,ssc,,,UC,,,,+407-061-231-235-000[,G407 G061 G231 G235 G000,C407 C061 C231 C235 C000,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:1500-2000:102,ssc,,,??,,,,]000-615+,G000 G615,C000 C615,G,unknown,,,,,,2,,0.15,,3,True,
+SSC:1500-2000:127,ssc,,,UC,,,,]240-000+,G240 G000,C240 C000,G,R/L,,,,,,2,,0.15,,3,True,
+SSC:1500-2000:128,ssc,,,SS,,,,+156-388[,G156 G388,C156 C388,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:1500-2000:576,ssc,,,SC,,,,+740-717-415-836-900+,G740 G717 G415 G836 G900,C740 C717 C415 C836 C900,G,R/L,,,,,,5,,0.65,,3,True,
+SSC:1500-2000:583,ssc,,,SC,,,,+307-762-002-460-140+,G307 G762 G002 G460 G140,C307 C762 C002 C460 C140,G,unknown,,,,,,5,,0.65,,3,True,
+SSC:1500-2000:600,ssc,,,UC,,,,+740-337-176-002-000-000[,G740 G337 G176 G002 G000 G000,C740 C337 C176 C002 C000 C000,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:1500-2000:678,ssc,,,UC,,,,]000-552-920-000-632+,G000 G552 G920 G000 G632,C000 C552 C920 C000 C632,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:1500-2000:702,ssc,,,UC,,,,]803-000-861+,G803 G000 G861,C803 C000 C861,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:2000-2500:5,ssc,,,UC,,,,+390-016-140-000[,G390 G016 G140 G000,C390 C016 C140 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:2000-2500:8,ssc,,,UC,,,,+090-255-740-233-000[,G090 G255 G740 G233 G000,C090 C255 C740 C233 C000,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:2000-2500:40,ssc,,,UC,,,,+031-625-000[,G031 G625 G000,C031 C625 C000,G,unknown,,,,,,3,,0.15,,3,True,
+SSC:2000-2500:91,ssc,,,UC,,,,+320-706-000-220[,G320 G706 G000 G220,C320 C706 C000 C220,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:2000-2500:109,ssc,,,UC,,,,+740-100-140-000[,G740 G100 G140 G000,C740 C100 C140 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:2000-2500:113,ssc,,,UC,,,,]151-740[,G151 G740,C151 C740,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:2000-2500:123,ssc,,,UC,,,,]235-002-861+,G235 G002 G861,C235 C002 C861,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:2000-2500:135,ssc,,,UC,,,,]000-220-240-002-000[,G000 G220 G240 G002 G000,C000 C220 C240 C002 C000,G,unknown,,,,,,5,,0.15,,3,True,
+SSC:2000-2500:146,ssc,,,??,,,,]000-002-000[,G000 G002 G000,C000 C002 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:2000-2500:167,ssc,,,UC,,,,]000-495-002-861+,G000 G495 G002 G861,C000 C495 C002 C861,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:2000-2500:318,ssc,,,UC,,,,]310-350+,G310 G350,C310 C350,G,unknown,,,,,,2,,0.4,,3,True,
+SSC:2000-2500:356,ssc,,,UC,,,,+520-033-705-002-585[,G520 G033 G705 G002 G585,C520 C033 C705 C002 C585,G,R/L,,,,,,5,,0.4,,3,True,
+SSC:2000-2500:420,ssc,,,UC,,,,+390-090-000[,G390 G090 G000,C390 C090 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:2000-2500:428,ssc,,,UC,,,,]000-415-233-853+,G000 G415 G233 G853,C000 C415 C233 C853,G,unknown,,,,,,4,,0.15,,3,True,
+SSC:2000-2500:432,ssc,,,UC,,,,+750-090+,G750 G090,C750 C090,G,unknown,,,,,,2,,0.65,,3,True,
+SSC:2000-2500:433,ssc,,,PP,,,,]000-005-002-817+,G000 G005 G002 G817,C000 C005 C002 C817,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:2000-2500:468,ssc,,,UC,,,,]904-220-032-002[,G904 G220 G032 G002,C904 C220 C032 C002,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:2500-3000:251,ssc,,,SC,,,,+740-368-278-061+,G740 G368 G278 G061,C740 C368 C278 C061,G,R/L,,,,,,4,,0.65,,3,True,
+SSC:2500-3000:258,ssc,,,2L,,,,+842-535-099-004/740-483-060-692-520-220-235-001-920+,G842 G535 G099 G004 / G740 G483 G060 G692 G520 G220 G235 G001 G920,C842 C535 C099 C004 / C740 C483 C060 C692 C520 C220 C235 C001 C920,G,R/L,,,,,,13,,0.65,,3,True,
+SSC:2500-3000:289,ssc,,,LP,,,,+565-740-798-235-233-001-002-269-632+,G565 G740 G798 G235 G233 G001 G002 G269 G632,C565 C740 C798 C235 C233 C001 C002 C269 C632,G,R/L,,,,,,9,,0.65,,3,True,
+SSC:2500-3000:305,ssc,,,UC,,,,+740-760-335-000[,G740 G760 G335 G000,C740 C760 C335 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:2500-3000:376,ssc,,,SC,,,,+422-003-263-104-745-055+,G422 G003 G263 G104 G745 G055,C422 C003 C263 C104 C745 C055,G,R/L,,,,,,6,,0.65,,3,True,
+SSC:2500-3000:410,ssc,,,PP,,,,+617-142-001-002-820+,G617 G142 G001 G002 G820,C617 C142 C001 C002 C820,G,R/L,,,,,,5,,0.65,,3,True,
+SSC:2500-3000:434,ssc,,,??,,,,+527-550-231-798[,G527 G550 G231 G798,C527 C550 C231 C798,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:3000-3500:63,ssc,,,UC,,,,]806[,G806,C806,G,unknown,,,,,,1,,0.4,,3,True,
+SSC:3000-3500:66,ssc,,,SS,,,,]090-520-032-408+,G090 G520 G032 G408,C090 C520 C032 C408,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:3000-3500:109,ssc,,,UC,,,,]000-003-070-002-002-817+,G000 G003 G070 G002 G002 G817,C000 C003 C070 C002 C002 C817,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:3000-3500:133,ssc,,,UC,,,,+000-004-002-817-000[,G000 G004 G002 G817 G000,C000 C004 C002 C817 C000,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:3000-3500:223,ssc,,,??,,,,]000-137+,G000 G137,C000 C137,G,R/L,,,,,,2,,0.15,,3,True,
+SSC:3000-3500:240,ssc,,,UC,,,,+740-760-335-235-000-000[,G740 G760 G335 G235 G000 G000,C740 C760 C335 C235 C000 C000,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:3000-3500:247,ssc,,,SP,,,,+226-240-002-000[,G226 G240 G002 G000,C226 C240 C002 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:3000-3500:297,ssc,,,UC,,,,]220-065-615-066+,G220 G065 G615 G066,C220 C065 C615 C066,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:3000-3500:304,ssc,,,PP,,,,+740-798-460-350-742-706-032+,G740 G798 G460 G350 G742 G706 G032,C740 C798 C460 C350 C742 C706 C032,G,BUS,,,,,,7,,0.65,,3,True,
+SSC:3000-3500:371,ssc,,,UC,,,,]000-100-240+,G000 G100 G240,C000 C100 C240,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:3000-3500:390,ssc,,,SC,,,,+161-740-384[,G161 G740 G384,C161 C740 C384,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:3000-3500:408,ssc,,,PP,,,,+740-798-231[,G740 G798 G231,C740 C798 C231,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:3000-3500:409,ssc,,,SC,,,,+226-575-920-140[,G226 G575 G920 G140,C226 C575 C920 C140,G,R/L,,,,,,4,,0.4,,3,True,
+SSC:3000-3500:420,ssc,,,UC,,,,+226-415-031-741-000[,G226 G415 G031 G741 G000,C226 C415 C031 C741 C000,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:3000-3500:455,ssc,,,UC,,,,]740-033-000[,G740 G033 G000,C740 C033 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:3000-3500:503,ssc,,,2L,,,,+000/000-000-031-002-817+,G000 / G000 G000 G031 G002 G817,C000 / C000 C000 C031 C002 C817,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:3500-4000:39,ssc,,,2L,,,,+621/090-740-231-560-534+,G621 / G090 G740 G231 G560 G534,C621 / C090 C740 C231 C560 C534,G,unknown,,,,,,6,,0.65,,3,True,
+SSC:3500-4000:58,ssc,,,UC,,,,+269-315-255[,G269 G315 G255,C269 C315 C255,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:3500-4000:100,ssc,,,UC,,,,]000-137-060-165-763+,G000 G137 G060 G165 G763,C000 C137 C060 C165 C763,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:3500-4000:111,ssc,,,UC,,,,+000-064-845-527-555-000[,G000 G064 G845 G527 G555 G000,C000 C064 C845 C527 C555 C000,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:3500-4000:120,ssc,,,UC,,,,]000-877-032-000[,G000 G877 G032 G000,C000 C877 C032 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:3500-4000:157,ssc,,,UC,,,,+405-017-001-000[,G405 G017 G001 G000,C405 C017 C001 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:3500-4000:162,ssc,,,PP,,,,+740-407-220[,G740 G407 G220,C740 C407 C220,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:3500-4000:172,ssc,,,UC,,,,]000-017-741-060-920+,G000 G017 G741 G060 G920,C000 C017 C741 C060 C920,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:3500-4000:175,ssc,,,UC,,,,+000-615-503[,G000 G615 G503,C000 C615 C503,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:3500-4000:182,ssc,,,UC,,,,]000-055-592-140-832-002-060-820[,G000 G055 G592 G140 G832 G002 G060 G820,C000 C055 C592 C140 C832 C002 C060 C820,G,R/L,,,,,,8,,0.15,,3,True,
+SSC:3500-4000:236,ssc,,,LC,,,,+001-484-140-002-220-627-615-906-388+,G001 G484 G140 G002 G220 G627 G615 G906 G388,C001 C484 C140 C002 C220 C627 C615 C906 C388,G,R/L,,,,,,9,,0.65,,3,True,
+SSC:3500-4000:349,ssc,,,UC,,,,]031-000-031[,G031 G000 G031,C031 C000 C031,G,unknown,,,,,,3,,0.15,,3,True,
+SSC:3500-4000:361,ssc,,,UC,,,,]390-003-000-000[,G390 G003 G000 G000,C390 C003 C000 C000,G,L/R,,,,,,4,,0.15,,3,True,
+SSC:3500-4000:399,ssc,,,UC,,,,]000-741-000[,G000 G741 G000,C000 C741 C000,G,unknown,,,,,,3,,0.15,,3,True,
+SSC:3500-4000:471,ssc,,,UC,,,,+232-000-000[,G232 G000 G000,C232 C000 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:3500-4000:473,ssc,,,UC,,,,]000-090-000[,G000 G090 G000,C000 C090 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:4000-4500:11,ssc,,,UC,,,,]220-415+,G220 G415,C220 C415,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:4000-4500:20,ssc,,,UC,,,,+000-740-227-220-000[,G000 G740 G227 G220 G000,C000 C740 C227 C220 C000,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:4000-4500:106,ssc,,,UC,,,,+400-740[,G400 G740,C400 C740,G,R/L,,,,,,2,,0.4,,3,True,
+SSC:4000-4500:188,ssc,,,PP,,,,]240-803-002-861+,G240 G803 G002 G861,C240 C803 C002 C861,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:4000-4500:194,ssc,,,??,,,,+368-005-740-060-920+,G368 G005 G740 G060 G920,C368 C005 C740 C060 C920,G,R/L,,,,,,5,,0.65,,3,True,
+SSC:4000-4500:206,ssc,,,UC,,,,]000-000-000-032-840-000+,G000 G000 G000 G032 G840 G000,C000 C000 C000 C032 C840 C000,G,R/L,,,,,,6,,0.15,,3,True,
+SSC:4000-4500:238,ssc,,,2L,,,,+460-513/390-017-002-460-575+,G460 G513 / G390 G017 G002 G460 G575,C460 C513 / C390 C017 C002 C460 C575,G,R/L,,,,,,7,,0.65,,3,True,
+SSC:4000-4500:242,ssc,,,??,,,,]519+,G519,C519,G,unknown,,,,,,1,,0.4,,3,True,
+SSC:4000-4500:260,ssc,,,SS,,,,+156-017+,G156 G017,C156 C017,G,R/L,,,,,,2,,0.65,,3,True,
+SSC:4000-4500:266,ssc,,,??,,,,+000-798-000+,G000 G798 G000,C000 C798 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:4000-4500:273,ssc,,,UC,,,,]000-000-032+,G000 G000 G032,C000 C000 C032,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:4000-4500:299,ssc,,,??,,,,+520-095-000[,G520 G095 G000,C520 C095 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:4000-4500:300,ssc,,,??,,,,]000-590-820-033+,G000 G590 G820 G033,C000 C590 C820 C033,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:4000-4500:301,ssc,,,??,,,,]000-001-740-798-235+,G000 G001 G740 G798 G235,C000 C001 C740 C798 C235,G,R/L,,,,,,5,,0.15,,3,True,
+SSC:4000-4500:302,ssc,,,??,,,,+443[,G443,C443,G,unknown,,,,,,1,,0.4,,3,True,
+SSC:4000-4500:312,ssc,,,??,,,,]705-090-705+,G705 G090 G705,C705 C090 C705,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:4000-4500:324,ssc,,,UC,,,,]000-892-000[,G000 G892 G000,C000 C892 C000,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:4000-4500:328,ssc,,,??,,,,]148-794-220[,G148 G794 G220,C148 C794 C220,G,R/L,,,,,,3,,0.4,,3,True,
+SSC:4000-4500:335,ssc,,,UC,,,,]220-000-002-000[,G220 G000 G002 G000,C220 C000 C002 C000,G,R/L,,,,,,4,,0.15,,3,True,
+SSC:4000-4500:341,ssc,,,??,,,,]000-840-552+,G000 G840 G552,C000 C840 C552,G,R/L,,,,,,3,,0.15,,3,True,
+SSC:4500-5000:3,ssc,,,??,,,,+111-003-250+,G111 G003 G250,C111 C003 C250,G,R/L,,,,,,3,,0.65,,3,True,

@@ -1,0 +1,46 @@
+{
+  "raw": {
+    "n_inscriptions": 2536,
+    "n_tokens": 11135,
+    "n_sign_types": 591,
+    "mean_length": 4.391,
+    "median_length": 4.0,
+    "max_length": 17,
+    "zipf_slope": -1.489,
+    "unigram_entropy_bits": 6.855,
+    "conditional_entropy_bits": 3.727,
+    "hapax_rate_types": 0.337,
+    "uniqueness_observed": 0.75,
+    "uniqueness_null_mean": 0.9826,
+    "uniqueness_percentile_vs_null": 0.0,
+    "non_repetition_rate": 0.9606,
+    "top67_coverage": 0.775
+  },
+  "dedup_exact": {
+    "n_inscriptions": 1914,
+    "n_tokens": 8865,
+    "n_sign_types": 591,
+    "mean_length": 4.632,
+    "median_length": 4.0,
+    "max_length": 17,
+    "zipf_slope": -1.414,
+    "unigram_entropy_bits": 6.912,
+    "conditional_entropy_bits": 3.859,
+    "hapax_rate_types": 0.364,
+    "uniqueness_observed": 0.9937,
+    "uniqueness_null_mean": 0.9911,
+    "uniqueness_percentile_vs_null": 84.5,
+    "non_repetition_rate": 0.9557,
+    "top67_coverage": 0.764
+  },
+  "_paper": {
+    "raw_n": 2511,
+    "dedup_n": 1916,
+    "tokens_raw": 11110,
+    "types": 584,
+    "zipf": -1.492,
+    "cond_H": 3.232,
+    "hapax": 0.332,
+    "mean_len": 4.42
+  }
+}

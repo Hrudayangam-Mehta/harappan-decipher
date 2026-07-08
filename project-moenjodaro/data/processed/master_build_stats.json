@@ -1,0 +1,37 @@
+{
+  "total_records": 13721,
+  "primary_records": 4305,
+  "records_with_text": 13721,
+  "by_source": {
+    "lipi": 5680,
+    "ssc": 5319,
+    "indus-website": 2543,
+    "mayig": 179
+  },
+  "by_site_top": {
+    "Mohenjo-daro": 1289,
+    "Harappa": 1154,
+    "": 1008,
+    "Dholavira": 278,
+    "Lothal": 135,
+    "Kalibangan": 132,
+    "Chanhu-daro": 65,
+    "Nausharo": 23,
+    "Banawali": 21,
+    "Lakhanjo-daro": 15,
+    "Allahdino": 13,
+    "Rakhigarhi": 12,
+    "Farmana": 9,
+    "Gola Dhoro (Bagasra)": 9,
+    "Ur": 7,
+    "Kanmer": 7,
+    "Shikarpur": 7,
+    "Bhirrana": 6,
+    "Bala-kot": 6,
+    "Rupar": 5
+  },
+  "held_out": 625,
+  "working": 3680,
+  "cisi_linked_artifacts": 2375,
+  "sign_concordance_pairs": 284
+}

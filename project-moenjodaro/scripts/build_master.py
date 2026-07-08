@@ -102,11 +102,21 @@ def build_artifact_concordance(master: pd.DataFrame) -> pd.DataFrame:
 
 
 def elect_primaries(master: pd.DataFrame) -> pd.DataFrame:
-    """Mark cross-source duplicates via CISI key; elect one primary per artifact."""
+    """Mark cross-source duplicates; elect one primary per artifact.
+
+    Linking layers, in order:
+      1. CISI base key (side letters stripped: M-1A -> M-1) across sources.
+      2. SSC -> lipi verbatim text match (SSC is the same ICIT scrape, no ids:
+         demote every SSC row whose normalized sequence exists in lipi).
+    """
     prio = {s: i for i, s in enumerate(SOURCE_PRIORITY)}
     master["_prio"] = master["Corpus_Source"].map(lambda s: prio.get(s, 99))
     master["Is_Primary"] = True
-    for key, grp in master[master["_cisi_key"] != ""].groupby("_cisi_key"):
+
+    master["_cisi_base"] = master["_cisi_key"].map(
+        lambda k: re.sub(r"([A-Z]+)$", "", k.split("-")[0] + "-" + k.split("-")[1]) if k and "-" in k else k
+    )
+    for key, grp in master[master["_cisi_base"] != ""].groupby("_cisi_base"):
         if len(grp) < 2:
             continue
         primary_idx = grp.sort_values(["_prio", "Artifact_ID"]).index[0]
@@ -117,6 +127,23 @@ def elect_primaries(master: pd.DataFrame) -> pd.DataFrame:
             master.at[idx, "Is_Primary"] = False
             if not master.at[idx, "Duplicate_Of"]:
                 master.at[idx, "Duplicate_Of"] = primary_id
+
+    lipi_by_text = {}
+    lipi_rows = master[master["Corpus_Source"] == "lipi"]
+    for idx, r in lipi_rows.iterrows():
+        lipi_by_text.setdefault(r["Sign_Sequence_Normalized"], r["Artifact_ID"])
+    ssc_mask = master["Corpus_Source"] == "ssc"
+    demoted = 0
+    for idx in master[ssc_mask].index:
+        txt = master.at[idx, "Sign_Sequence_Normalized"]
+        hit = lipi_by_text.get(txt)
+        if hit:
+            master.at[idx, "Is_Primary"] = False
+            if not master.at[idx, "Duplicate_Of"]:
+                master.at[idx, "Duplicate_Of"] = hit
+            demoted += 1
+    print(f"[DEDUP] SSC rows demoted by verbatim lipi text match: {demoted}")
+
     # intra-source duplicates already carry Duplicate_Of from parsers
     master.loc[master["Duplicate_Of"] != "", "Is_Primary"] = False
     return master
@@ -127,7 +154,7 @@ def sign_concordance_votes(master: pd.DataFrame) -> pd.DataFrame:
     same artifact (CISI-matched) recorded in both systems."""
     votes = Counter()
     evid = defaultdict(set)
-    for key, grp in master[master["_cisi_key"] != ""].groupby("_cisi_key"):
+    for key, grp in master[master["_cisi_base"] != ""].groupby("_cisi_base"):
         systems = {}
         for _, r in grp.iterrows():
             seq = [t for t in str(r["Sign_Sequence_Normalized"]).split() if t != "/"]

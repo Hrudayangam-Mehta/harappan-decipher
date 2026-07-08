@@ -45,6 +45,20 @@ indus-valley-script-corpus (mayig), Indus-Valley-Text-Analysis, IVC_script_decod
 5. arXiv:2604.17828 + 6 methods papers downloaded to docs/papers/.
 6. Tamil Nadu $1M Iravatham Mahadevan Prize (Jan 2025) — field context.
 
+### Dataset milestone (Phase 1 complete)
+- All 4 inscription-bearing sources parsed to canonical schema (lipi 5,680 / ssc 5,319 /
+  indus-website 2,543 / mayig 179). Workflow agents for lipi/induswebsite hit a session limit
+  AFTER writing their outputs — files intact, reports verified.
+- Master built: 13,721 records → **4,305 primary artifact-texts**; SSC demoted via verbatim
+  text match (4,345 rows); CISI-base linking across catalogs (2,375 linked artifacts);
+  **284 P↔G sign-concordance candidates (95 with ≥2-artifact support)** from positional voting.
+- **Held-out set frozen**: 625 records (14.5%), seeded/stratified; working set 3,680.
+- **Replication audit PASSED** on arXiv:2604.17828 lineage: N/tokens/types/Zipf/mean/hapax all
+  within ~1%; conditional entropy matches under block-entropy-difference estimator (3.324 vs
+  3.232; plain-bigram estimator gives 3.727 — estimator identified via variant sweep).
+- Kriger uniqueness replicates: 98.9% (complete+unique view) vs his 98.3%.
+- Pushed to GitHub (commit d117126 + milestone commit).
+
 ### Scripts authored
 - `scripts/build_master.py` — merge, CISI-linking, primary election, P↔G sign-concordance voting,
   canonicalization (G→C backbone), guarded 15% stratified held-out split, sqlite/csv/json emit.
