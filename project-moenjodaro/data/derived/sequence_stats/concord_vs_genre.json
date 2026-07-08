@@ -1,0 +1,109 @@
+{
+ "n_texts": 1261,
+ "I_T_LEFT_given_GENRE": {
+  "obs_bits": 0.2736,
+  "null_mean": 0.0775,
+  "z": 27.3,
+  "p": 0.0
+ },
+ "I_T_GENRE_given_LEFT": {
+  "obs_bits": 0.1888,
+  "null_mean": 0.0822,
+  "z": 12.2,
+  "p": 0.0
+ },
+ "terminal_by_leftclass": {
+  "G740": {
+   "OTHER": 403,
+   "JARFAM": 95,
+   "CRESC": 89,
+   "NUM": 83,
+   "NOUN": 82,
+   "PERSON": 59,
+   "HEADER": 24
+  },
+  "G400": {
+   "JARFAM": 94,
+   "OTHER": 52,
+   "PERSON": 16,
+   "NUM": 10,
+   "NOUN": 8,
+   "CRESC": 5,
+   "HEADER": 3
+  },
+  "G520": {
+   "NOUN": 59,
+   "NUM": 49,
+   "OTHER": 40,
+   "HEADER": 3,
+   "JARFAM": 2,
+   "PERSON": 2
+  },
+  "G390": {
+   "NUM": 37,
+   "OTHER": 35,
+   "HEADER": 6,
+   "NOUN": 3,
+   "PERSON": 1,
+   "JARFAM": 1
+  }
+ },
+ "terminal_by_genre": {
+  "G740": {
+   "SEAL": 507,
+   "TAB": 121,
+   "UC": 75,
+   "POT": 35,
+   "TAG": 29,
+   "PP": 23,
+   "??": 17,
+   "SS": 8,
+   "LP": 7,
+   "SC": 3,
+   "SP": 3,
+   "MISC": 2,
+   "2L": 2,
+   "BNGL": 1,
+   "LC": 1,
+   "MS": 1
+  },
+  "G400": {
+   "TAB": 91,
+   "SEAL": 41,
+   "UC": 26,
+   "POT": 11,
+   "ROD": 8,
+   "SS": 6,
+   "PP": 3,
+   "TAG": 1,
+   "??": 1
+  },
+  "G520": {
+   "SEAL": 119,
+   "TAG": 10,
+   "TAB": 9,
+   "UC": 5,
+   "PP": 3,
+   "??": 2,
+   "LP": 2,
+   "SC": 2,
+   "POT": 1,
+   "SS": 1,
+   "SP": 1
+  },
+  "G390": {
+   "SEAL": 51,
+   "UC": 7,
+   "TAG": 6,
+   "TAB": 5,
+   "POT": 4,
+   "2L": 3,
+   "PP": 3,
+   "IMPL": 1,
+   "MISC": 1,
+   "??": 1,
+   "SC": 1
+  }
+ },
+ "interpretation_rule": "suffix/concord reading predicts LEFT>>GENRE; operator reading predicts GENRE>>LEFT; both significant = mixed system"
+}
