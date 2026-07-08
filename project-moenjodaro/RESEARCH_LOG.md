@@ -1,5 +1,32 @@
 # RESEARCH LOG — Project Moenjodaro
 
+## 2026-07-08 — Session 1 (continued): Phases 2–3
+
+### Phase 3 battery (reports/structural_analysis.md)
+- **Reading-order canonization**: ICIT-lineage corpora store VISUAL L→R = reverse reading order.
+  Proven via G740 jar-terminal test. All battery stats recomputed in reading order.
+- Terminal class: G740 jar (25% of finals), G400, G390, G520, G090, G700, G405/407, G151/154...
+- Initial class: lens/diamond family G820/G861/G817/G920 + G140, G550, G692...
+- Entropy funnel: initial z=+2.7 ABOVE null, final z=−12.5 below → header/payload/suffix record shape.
+- Numerals: value dist 2≫1>3≫rest (2 = 51%; anti-Benford AND anti-tally); registers co-occur
+  (247 texts short+long, 176 crescent+stroke) → multi-register denominations, not allographs.
+  [numeral][FISH] construction quantified (G032→G220 66×...); [CRESCENT][G740 jar] closing formula.
+- Louvain: 17 communities recover header/payload/suffix + TWO fish-counting clusters unsupervised.
+- Cross-site: MD vs Harappa — initial-slot JS 0.257 > terminal 0.190 > null p95 0.137:
+  shared closing grammar, site-specific openings.
+- K1 CORRECTION: uniqueness is AT/BELOW frequency-preserving shuffle null on every stratum
+  (Kriger's 98.3%-vs-91% not reproduced; his null looks wrong). K5 middle-substitution REPLICATES
+  (21 medial / 2 initial / 0 final on his stratum). K3 funnel strong.
+
+### Phase 2 vision (reports/vision_analysis.md, disagreement_cases.md)
+- Discovered 8,722 local seal photos (lipi/public/seal_images, 253MB) — full CISI plate rehost.
+- Rendered + vision-read ALL 698 font glyphs → gsign_visual_taxonomy.csv (numeral registers,
+  fish family, jar dynasty, lens initials identified by shape).
+- Blind-read audit ×9: damage-0 agreement 75–100% family-level, order preserved; template grammar
+  visible sign-for-sign on M-245 and M-357.
+- DC-1 finding: catalogs LEXICALIZE [strokes][fish][strokes] as one sign (G226 etc.) —
+  numeral context is undercounted; decomposition sensitivity analysis queued.
+
 ## 2026-07-08 — Session 1: Environment + Corpus Acquisition
 
 ### Environment

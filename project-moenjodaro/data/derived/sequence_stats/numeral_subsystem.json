@@ -1,0 +1,124 @@
+{
+ "registers": {
+  "NUM_SHORT": {
+   "G002": 703,
+   "G001": 204,
+   "G003": 120,
+   "G004": 64,
+   "G005": 28,
+   "G007": 4,
+   "G006": 4
+  },
+  "NUM_LONG": {
+   "G032": 331,
+   "G033": 228,
+   "G031": 202,
+   "G034": 30,
+   "G035": 24,
+   "G036": 5,
+   "G041": 2
+  },
+  "CRESCENT": {
+   "G798": 138,
+   "G900": 89,
+   "G904": 54,
+   "G892": 48,
+   "G906": 17,
+   "G905": 7,
+   "G893": 3,
+   "G909": 2,
+   "G890": 2,
+   "G896": 1,
+   "G897": 1,
+   "G908": 1
+  },
+  "NUM_STACKED": {
+   "G017": 51,
+   "G013": 32,
+   "G016": 30,
+   "G019": 7,
+   "G018": 6,
+   "G015": 5,
+   "G014": 4
+  },
+  "NUM_GRID": {
+   "G055": 52,
+   "G056": 3
+  }
+ },
+ "value_distribution": {
+  "1": 406,
+  "2": 1064,
+  "3": 387,
+  "4": 68,
+  "5": 33,
+  "6": 58,
+  "7": 55,
+  "8": 6,
+  "9": 7,
+  "12": 55
+ },
+ "positions": {
+  "NUM_SHORT": {
+   "medial": 850,
+   "initial": 164,
+   "final": 113
+  },
+  "NUM_LONG": {
+   "medial": 465,
+   "initial": 227,
+   "final": 130
+  },
+  "CRESCENT": {
+   "medial": 219,
+   "final": 50,
+   "initial": 94
+  },
+  "NUM_STACKED": {
+   "initial": 33,
+   "medial": 89,
+   "final": 13
+  },
+  "NUM_GRID": {
+   "medial": 28,
+   "initial": 24,
+   "final": 3
+  }
+ },
+ "cooccurrence": {
+  "texts_with_short": 1008,
+  "texts_with_long": 707,
+  "texts_with_both": 247,
+  "texts_with_either": 1468,
+  "crescent_texts": 345,
+  "crescent_and_stroke": 176
+ },
+ "benford": {
+  "expected_benford": {
+   "1": 0.301,
+   "2": 0.176,
+   "3": 0.125,
+   "4": 0.097,
+   "5": 0.079,
+   "6": 0.067,
+   "7": 0.058,
+   "8": 0.051,
+   "9": 0.046
+  },
+  "observed": {
+   "1": 0.195,
+   "2": 0.511,
+   "3": 0.186,
+   "4": 0.033,
+   "5": 0.016,
+   "6": 0.028,
+   "7": 0.026,
+   "8": 0.003,
+   "9": 0.003
+  }
+ },
+ "binary_weights": {
+  "powers_of_2_share": 0.741,
+  "note": "share of numeral tokens with value in {1,2,4,8}"
+ }
+}

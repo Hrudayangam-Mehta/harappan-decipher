@@ -1,0 +1,81 @@
+Artifact_ID,file,url,status,Find_Spot,Object_Type,Motif_Class,catalog_sequence,Reading_Direction
+LIPI:2700.1,LIPI_2700.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-175_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,unicorn,? G002 G861,R/L
+LIPI:2534.1,LIPI_2534.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-5_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,unicorn,G740 G773 G240 G235 G060 G692,R/L
+LIPI:217.1,LIPI_217.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-294_imp_a.jpg,http 200,Harappa,TAB:I,other:s590,G090 G740 G240 G220,R/L
+LIPI:3657.1,LIPI_3657.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1358_imp_a.jpg,http 200,Mohenjo-daro,SEAL:R,none,G032 G002 G900 G285,R/L
+LIPI:3876.1,LIPI_3876.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/Sktd-2_imp_a.jpg,http 200,Surkotada,SEAL:S,none,G740 G060 G390 G803 G740,R/L
+LIPI:1088.1,LIPI_1088.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-28_imp_a.jpg,http 200,Harappa,SEAL:S,unicorn,G595 G000 G705 G634,R/L
+LIPI:1674.1,LIPI_1674.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-783_A.jpg,http 200,Harappa,TAB:B,none,G400 G740 G690 G000,R/L
+LIPI:2089.1,LIPI_2089.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-147_A.jpg,http 200,Lothal,TAG,unicorn,G269 G031 G000 G000,R/L
+LIPI:3087.1,LIPI_3087.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-638_a.jpg,http 200,Mohenjo-daro,SEAL:S,none,G740 G482 G055 G240 G235 G745 G740 G590,R/L
+LIPI:2064.1,LIPI_2064.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-115_imp_a.jpg,http 200,Lothal,SEAL:R,none,G575 G705 G056 G031,R/L
+LIPI:1722.1,LIPI_1722.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-836_A.jpg,http 200,Harappa,TAB:B,none,G400 G000 G740 G000 G000,R/L
+LIPI:1449.1,LIPI_1449.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-459_imp_a.jpg,http 200,Harappa,SEAL:S,unicorn,G527 G555 G231 G002 G817,R/L
+LIPI:1920.1,LIPI_1920.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/K-59_imp_a.jpg,http 200,Kalibangan,SEAL:R,none,G015 G013 G031 G892,R/L
+LIPI:3514.1,LIPI_3514.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1153_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,elephant,G740 G923 G877 G032 G803 G000 G000,R/L
+LIPI:1877.1,LIPI_1877.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/K-1_imp_a.jpg,http 200,Kalibangan,SEAL:S,unicorn,G031 G504 G632 G032,R/L
+LIPI:1194.1,LIPI_1194.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-153_imp_a.jpg,http 200,Harappa,SEAL:R,none,G064 G706 G140,R/L
+LIPI:1384.1,LIPI_1384.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-365_imp_a.jpg,http 200,Harappa,TAB:I,other:bult,G740 G000 G740 G000 G590 G031,R/L
+LIPI:3482.1,LIPI_3482.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1111_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,zebu,G740 G798 G745 G924 G692,R/L
+LIPI:3702.1,LIPI_3702.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1413_A.jpg,http 200,Mohenjo-daro,TAB:B,,? G740 G630,R/L
+LIPI:2145.1,LIPI_2145.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-229_A.jpg,http 200,Lothal,POT:T:g,,? G550,unknown
+LIPI:4606.1,LIPI_4606.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-1013_A.jpg,http 200,Harappa,MISC,none,G000,unknown
+LIPI:1936.1,LIPI_1936.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/K-80_B.jpg,http 200,Kalibangan,TAG:L,unicorn,G156 G031 G060 G368 G206 G000,R/L
+LIPI:1882.1,LIPI_1882.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/K-7_imp_a.jpg,http 200,Kalibangan,SEAL:S,unicorn,G740 G100 G176 G838 G001 G220 G455 G530 G741,R/L
+LIPI:2041.1,LIPI_2041.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-87_imp_a.jpg,http 200,Lothal,SEAL:R,none,G740 G032 G840 G233 G220 G032 G060 G825 G002,R/L
+LIPI:1914.1,LIPI_1914.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/K-51_imp_a.jpg,http 200,Kalibangan,SEAL:S,none,G250 G255,R/L
+LIPI:2979.1,LIPI_2979.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-502_A.jpg,http 200,Mohenjo-daro,TAB:C,other:othr,G740 G176 G233 G000,R/L
+LIPI:1581.1,LIPI_1581.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-666_imp_a.jpg,http 200,Harappa,SEAL:R,none,G740 G007 G503 G626 G484,R/L
+LIPI:3875.1,LIPI_3875.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/Sktd-1_imp_a.jpg,http 200,Surkotada,SEAL:S,unicorn,G390 G004 G002 G390 G125 G820,R/L
+LIPI:48.1,LIPI_48.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/B-35_A.jpg,http 200,Banawali,POT:T:g,none,G700 G000,unknown
+LIPI:1394.1,LIPI_1394.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-375_A.jpg,http 200,Harappa,POT:T:g,none,? G000 G220 G002 G000 ?,R/L
+LIPI:5392.1,LIPI_5392.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-493_A.jpg,http 200,Mohenjo-daro,TAB:B,other:mult,G004 G740 G000 G503 G000 G625,unknown
+LIPI:2826.1,LIPI_2826.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-307_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,other:t-m-t,G740 G904 G032 G060 G550,R/L
+LIPI:5447.1,LIPI_5447.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1428_A.jpg,http 200,Mohenjo-daro,TAB:B,other:scene,G000 G000 G000 G000,unknown
+LIPI:3496.1,LIPI_3496.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1127_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,buffalo,G060 G692 / G740 G269 G140 G002,R/L
+LIPI:2084.1,LIPI_2084.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-142_A.jpg,http 200,Lothal,TAG:P,unicorn,G140 G015 G001 G031 G692,R/L
+LIPI:1524.1,LIPI_1524.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-571_B4C4D.jpg,http 200,Harappa,SEAL:S,,G000 G585 G000 ?,unknown
+LIPI:2024.1,LIPI_2024.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-57_imp_a.jpg,http 200,Lothal,SEAL:S,,G832 G002 G861,L/R
+LIPI:111.1,LIPI_111.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/C-24_imp_a.jpg,http 200,Chanhu-daro,SEAL:S,tiger,G390 G128 G702 G032 / G226 G032 G013 G480 G850,R/L
+LIPI:1919.1,LIPI_1919.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/K-56_imp_a.jpg,http 200,Kalibangan,MISC,unicorn,G740 G165 G060 G550,L/R
+LIPI:796.1,LIPI_796.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-233_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,bull,? G000,unknown
+LIPI:3709.1,LIPI_3709.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1424_c.jpg,http 200,Mohenjo-daro,TAB:B,other:gaur,G875 G700 G384 G125,R/L
+LIPI:1598.1,LIPI_1598.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-693_A.jpg,http 200,Harappa,TAG,none,? G336 G480 G000 ?,unknown
+LIPI:2997.1,LIPI_2997.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-522_A.jpg,http 200,Mohenjo-daro,TAB:C,other:gaur,G595 G343 G615,R/L
+LIPI:2760.1,LIPI_2760.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-237_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,other:gaur,G565 G740 G626 G220 G016 G000 ?,R/L
+LIPI:3529.1,LIPI_3529.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1169_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,other:comp,G520 G033 G705 G220 G032 / G231 G072 G002 G270 G633 G032,R/L
+LIPI:2813.1,LIPI_2813.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-293_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,other:gavi,G151 G416 G741 G849,R/L
+LIPI:3433.1,LIPI_3433.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1059_A.jpg,http 200,Mohenjo-daro,SEAL:S,,G161 ?,unknown
+LIPI:3418.1,LIPI_3418.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1036_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,,G740 G000 ?,R/L
+LIPI:1265.1,LIPI_1265.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-240_A.jpg,http 200,Harappa,TAG:P,none,G740 G904 G032 G233 G803,R/L
+LIPI:97.1,LIPI_97.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/C-9_A.jpg,http 200,Chanhu-daro,SEAL:S,unicorn,G151 G233 G803 G033 G705 G240,R/L
+LIPI:106.1,LIPI_106.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/C-18_imp_a.jpg,http 200,Chanhu-daro,SEAL:S,unicorn,? G000 G031 G002 G817,R/L
+LIPI:3453.1,LIPI_3453.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1079_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,other:gaur,G740 G760 G033 G706 G233 G803,R/L
+LIPI:3779.1,LIPI_3779.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1529_A.jpg,http 200,Mohenjo-daro,TAB:C,other:comp,G617 G142 G597 G032 G904,R/L
+LIPI:3812.1,LIPI_3812.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1592_A_100_.jpg,http 200,Mohenjo-daro,POT:T:g,none,G740 G390 G590 ?,R/L
+LIPI:3680.1,LIPI_3680.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1384_A.jpg,http 200,Mohenjo-daro,TAG:L,none,G904 G004 G821 G001 G480 G850 G595 G391,R/L
+LIPI:2053.1,LIPI_2053.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-101_A.jpg,http 200,Lothal,MISC,none,G390 G700 G790 G032 G063,R/L
+LIPI:3859.1,LIPI_3859.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/Nd-2_A.jpg,http 200,Nindowari-damb,SEAL:S,unicorn,G400 G798 G255,R/L
+LIPI:2805.1,LIPI_2805.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-284_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,elephant,G740 G760 G335 G000 ?,R/L
+LIPI:146.1,LIPI_146.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/Dlv-2_E.jpg,http 200,Dholavira,SEAL:R,none,? G000 G002 G817,R/L
+LIPI:1526.1,LIPI_1526.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-574_imp_a.jpg,http 200,Harappa,SEAL,,? G000 G803 G002 G820,R/L
+LIPI:1731.1,LIPI_1731.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-845_A.jpg,http 200,Harappa,TAB:B,other:mult,G400 G740 G840 G000,R/L
+LIPI:3400.1,LIPI_3400.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1015_a.jpg,http 200,Mohenjo-daro,SEAL:S,bull,G740 G798 G231 ?,R/L
+LIPI:7.1,LIPI_7.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/Ad-2_A.jpg,http 200,Allahdino,SEAL:S,unicorn,G368 G390 G125 G033,R/L
+LIPI:2017.1,LIPI_2017.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-46_a_he_ccd.jpg,http 200,Lothal,SEAL:S,other:gaur,G527 G388 G233 G740 G176 G002 G861 G392,R/L
+LIPI:3739.1,LIPI_3739.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1472_A.jpg,http 200,Mohenjo-daro,TAB:C,unicorn,? G001 G595 G142 G717 G747,R/L
+LIPI:1.1,LIPI_1.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/Agr-1_A_1_19_.jpg,http 200,Alamgirpur,POT:T:g,none,G410 G017,L/R
+LIPI:3043.1,LIPI_3043.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-573_A.jpg,http 200,Mohenjo-daro,TAB:C,other:othr,G740 G222 G233 G235 / G617 G142 G001 G368 G861,R/L
+LIPI:3822.1,LIPI_3822.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1628_A_1_50_.jpg,http 200,Mohenjo-daro,BNGL,none,G920 G130 G511,unknown
+LIPI:1053.1,LIPI_1053.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-731_A.jpg,http 200,Harappa,TAB:B,other:phyt,G740 G798 G463 G000 ?,R/L
+LIPI:2003.1,LIPI_2003.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-26_imp_a.jpg,http 200,Lothal,SEAL:S,unicorn,G740 G798 G240 G060 G111 G166,R/L
+LIPI:1224.1,LIPI_1224.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-191_A.jpg,http 200,Harappa,TAB:B,other:phyt,G740 G798 G463 G354,R/L
+LIPI:2068.1,LIPI_2068.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/L-124_A.jpg,http 200,Lothal,TAG:L,,G090 G740 G220 G055 G001 G741 G500 G705,R/L
+LIPI:1966.1,LIPI_1966.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/K-122_A_100_.jpg,http 200,Kalibangan,IMPL,none,G266 G628 G817,unknown
+LIPI:1942.1,LIPI_1942.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/K-87_A_1-2.jpg,http 200,Kalibangan,TAG:L,other:mult,G740 G000 ?,R/L
+LIPI:3744.1,LIPI_3744.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-1478_A.jpg,http 200,Mohenjo-daro,TAB:C,bull,G000 G003 G000,unknown
+LIPI:1206.1,LIPI_1206.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-171_A.jpg,http 200,Harappa,TAB:B,bull,G740 G176 G798 G231,R/L
+LIPI:1370.1,LIPI_1370.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/H-351_A.jpg,http 200,Harappa,TAB:I,geometric,G400 G740 G032 G060 G013,R/L
+LIPI:119.1,LIPI_119.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/C-38_A.jpg,http 200,Chanhu-daro,MISC,none,G220 G063 G706 G000,unknown
+LIPI:28.1,LIPI_28.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/B-3_imp_a.jpg,http 200,Banawali,SEAL:S,unicorn,G220 G014,R/L
+LIPI:2791.1,LIPI_2791.1.jpg,https://indusscript.net/seal_images/data/raw/lipi/public/seal_images/M-268_imp_a.jpg,http 200,Mohenjo-daro,SEAL:S,buffalo,G215 G001 G480 G090 G820,R/L

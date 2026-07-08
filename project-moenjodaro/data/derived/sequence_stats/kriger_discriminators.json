@@ -1,0 +1,40 @@
+{
+ "full_working": {
+  "label": "full working set",
+  "n": 3593,
+  "K1_uniqueness": 0.6938,
+  "K1_null_mean": 0.8525,
+  "K1_above_null": false,
+  "K2_nonrepetition": 0.9534,
+  "K3_edge_vs_middle_H": {
+   "H_initial": 7.143,
+   "H_medial": 6.743,
+   "H_final": 5.613
+  },
+  "K5_near_dup_pairs": {
+   "initial": 50,
+   "medial": 100,
+   "final": 15
+  },
+  "K5_total_pairs": 165
+ },
+ "md_unicorn": {
+  "label": "Mohenjo-daro unicorn seals (Kriger stratum)",
+  "n": 528,
+  "K1_uniqueness": 0.9848,
+  "K1_null_mean": 0.9928,
+  "K1_above_null": false,
+  "K2_nonrepetition": 0.9488,
+  "K3_edge_vs_middle_H": {
+   "H_initial": 6.554,
+   "H_medial": 6.391,
+   "H_final": 4.414
+  },
+  "K5_near_dup_pairs": {
+   "medial": 21,
+   "initial": 2
+  },
+  "K5_total_pairs": 23
+ },
+ "K4_note": "numeral value distribution + Benford comparison in numeral_subsystem.json"
+}
