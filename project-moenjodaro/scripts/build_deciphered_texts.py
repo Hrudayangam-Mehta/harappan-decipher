@@ -1,0 +1,197 @@
+"""Build the 'Texts Deciphered' dataset for the website + markdown mirror.
+
+Selects fully-glossed texts (every sign has a LEX gloss), tiers every token
+  CONFIRMED   conf >= 70  (held-out-verified constructions/positions, core numerals)
+  SUPPORTED   conf 50-69
+  HYPOTHETICAL conf <= 49 (weak/slot-induced)
+groups texts by template family, assembles per-sign translation rows and a
+functional sentence translation in BOTH voices (operator || suffix), copies the
+seal photos into web/public/seals/, and emits:
+  web/public/data/deciphered_texts.json
+  decipherments/texts_deciphered_catalog.md
+"""
+from __future__ import annotations
+import json, os, re, shutil, sys
+from collections import defaultdict
+import pandas as pd
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from generate_decipherments import LEX, DECOMP, toks
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SEALS = os.path.join(ROOT, "web", "public", "seals")
+os.makedirs(SEALS, exist_ok=True)
+
+def tier(conf):
+    return "CONFIRMED" if conf >= 70 else ("SUPPORTED" if conf >= 50 else "HYPOTHETICAL")
+
+NUM = {g for g, (t, a, c) in LEX.items() if a in ("A3",)}
+CRESC = {g for g, (t, a, c) in LEX.items() if a == "A4"}
+FISH = {"G219","G220","G231","G233","G235","G240","G242","G243"}
+JAR = {"G740","G741","G742","G760"}
+HEAD = {"G817","G820","G861","G920","G550","G692","G503","G790","G850"}
+
+CURATED = {  # flagship hand translations (operator voice / suffix voice)
+ "LIPI:3633.1": ("Marked-fish [consignment]: three jar-measures; one leaf-good; one pipal-good — received/due.",
+                  "[Of] Marked-Fish: the three-jar-measure, one-leaf, one-pipal [allocation]-CLOSE."),
+ "LIPI:3561.1": ("[Oval-office]: two — marked-fish and roofed-fish — three jar-measures — issued.",
+                  "[Oval]-2: fish4-fish3 of the three-jar-measure — [arrow-class close]."),
+ "LIPI:3278.1": ("[Oval-office]: two — fish and dotted-fish — three jar-measures — issued.",
+                  "[Oval]-2: fish1-fish5 of the three-jar-measure — [arrow-class close]."),
+ "LIPI:1020.1": ("[Office-curve, X-marked]: 2(A) 2(B) — fish, roofed-fish, leaf-goods — 3(A), ten(?), 2(B) — under the standard — closed — received.",
+                  "[Curve-office]-X: 2-2 fish roofed-fish leaf, 3-ten-2, standard-[rake close]-[CLOSE]."),
+ "LIPI:228.1": ("Received/due: twenty(?), two(B), one(A), one(B) — a pure quantity docket.",
+                 "The twenty-two-one-one [holding]-CLOSE."),
+ "LIPI:2768.1": ("[Office-oval]: 2 — [office-cone], peaks, [curve], pole — by authority — received/due.",
+                  "[Oval]-2 [title chain] -authority-CLOSE (honorific stack)."),
+ "LIPI:2853.1": ("[Office-wheel]: one — leaf, crossed-fish, [A-frame], leaf — person — received/due.",
+                  "[Wheel]-1: leaf crossed-fish leaf [role]-CLOSE."),
+}
+
+df = pd.read_csv(os.path.join(ROOT, "data/processed/harappan_corpus_working.csv"), dtype=str).fillna("")
+df = df[df["Sign_System"] == "G"].copy()
+df["_r"] = df["Sign_Sequence_Normalized"].map(toks)
+df = df[df["_r"].map(len) > 0]
+df["_r"] = df.apply(lambda r: r["_r"] if r["Reading_Direction"] == "L/R" else list(reversed(r["_r"])), axis=1)
+df["_d"] = df["_r"].map(lambda s: [x for t in s for x in DECOMP.get(t, [t])])
+
+def group_of(seq):
+    S = set(seq)
+    if all(t in NUM or t in CRESC or t in JAR for t in seq) and seq[-1] in JAR and len(seq) >= 3:
+        return "G1_QUANTITY_DOCKETS"
+    if "G017" in S and ("G575" in S or "G585" in S):
+        return "G2_T17_TEMPLATE"
+    if "G255" in S and "G435" in S and "G690" in S:
+        return "G3_TABLET_FORMULA_BLOCK"
+    if seq[-1] == "G520" and ("G705" in S or "G706" in S):
+        return "G4_MEASURED_ISSUE_FORMS"
+    if len(S & FISH) >= 2 or sum(1 for a, b in zip(seq, seq[1:]) if (a in NUM or a in CRESC) and b in FISH) >= 1:
+        return "G5_FISH_LEDGERS"
+    if seq[0] in HEAD and seq[-1] in JAR:
+        return "G6_OFFICE_ENTITLEMENTS"
+    return None
+
+GROUP_META = {
+ "G1_QUANTITY_DOCKETS": ("Quantity dockets", "Pure numeric records closed by the jar sign: quantities in one or more registers, nothing else. The receipt backbone of the corpus.", "CONFIRMED structure (numerals + close position held-out verified); crescent VALUES hypothetical"),
+ "G2_T17_TEMPLATE": ("The T-17 template", "Texts carrying the bound [7-stacked][G575][close] block. Formerly over-read as a 'gate fee'; panel-corrected to a neutral template whose 7s-slot is a quantity.", "Template CONFIRMED as structure; all semantics hypothetical"),
+ "G3_TABLET_FORMULA_BLOCK": ("The mass-formula block", "Texts containing the [bird][hook][X][close] block — mass-produced alone on tablets, embedded as terminator in long seal texts at 3+ sites.", "Block replication CONFIRMED; meaning unknown"),
+ "G4_MEASURED_ISSUE_FORMS": ("Measured-issue forms", "Texts closed by the arrow after a [container][numeral] phrase — the [G705 3(B) arrow] block is among the most strongly bound formulas (PMI 4.0). Twins M-1226/M-868 prove the two-commodity frame.", "Frame CONFIRMED by twin replication; 'issue' voice vs arrow-class-suffix voice both open"),
+ "G5_FISH_LEDGERS": ("Fish ledgers", "Texts with counted fish-family commodities — the [numeral][fish] construction is held-out verified 5:1. Fish grades partition into distinct numeric company (two network communities).", "Construction CONFIRMED; fish referent (commodity grade) SUPPORTED; species/goods identity unknown"),
+ "G6_OFFICE_ENTITLEMENTS": ("Office-headed records", "Header-class opening (lens/diamond family, 8x initial enrichment) with payload and jar close. Headers are universal category marks, NOT site stamps (H3 negative).", "Structure CONFIRMED; 'office' label hypothetical"),
+ "G7_FRONTIER": ("Frontier: longest compound documents", "The longest texts: multi-block documents with annex slots; includes signs still unread (marked). Read at 76-100%.", "Mixed; unread slots explicit"),
+}
+
+FRONTIER = ["LIPI:2832.1", "LIPI:3077.1", "LIPI:2551.1", "LIPI:2757.1", "LIPI:3150.1"]
+PIN = ["LIPI:3633.1", "LIPI:3561.1", "LIPI:3278.1", "LIPI:1020.1", "LIPI:228.1", "LIPI:2853.1", "LIPI:2768.1"]
+
+def render(seq):
+    rows, worst = [], "CONFIRMED"
+    order = {"CONFIRMED": 0, "SUPPORTED": 1, "HYPOTHETICAL": 2, "UNREAD": 3}
+    for t in seq:
+        if t in LEX:
+            g, aid, c = LEX[t]
+            tt = tier(c)
+        else:
+            g, aid, c, tt = "(unread)", "", 0, "UNREAD"
+        if order[tt] > order[worst]:
+            worst = tt
+        rows.append({"sign": t, "gloss": g, "assumption": aid, "conf": c, "tier": tt})
+    return rows, worst
+
+def sentence(seq):
+    parts = []
+    for t in seq:
+        parts.append(LEX[t][0] if t in LEX else f"({t}?)")
+    return " · ".join(parts)
+
+records = []
+seen = set()
+def add(row, gid, pinned=False):
+    aid = row["Artifact_ID"]
+    if aid in seen:
+        return
+    seq = row["_d"]
+    rows, worst = render(seq)
+    img = ""
+    src = row["Image_URL"].replace("/", os.sep)
+    if src and os.path.exists(os.path.join(ROOT, src)):
+        safe = re.sub(r"[^A-Za-z0-9._-]", "_", aid) + ".jpg"
+        shutil.copyfile(os.path.join(ROOT, src), os.path.join(SEALS, safe))
+        img = f"/seals/{safe}"
+    op, sx = CURATED.get(aid, ("", ""))
+    records.append({
+        "id": aid, "site": row["Find_Spot"], "motif": row["Motif_Class"],
+        "object": row["Object_Type"], "group": gid, "pinned": pinned,
+        "image": img, "sequence": seq, "tokens": rows,
+        "text_tier": worst,
+        "reading_auto": sentence(seq),
+        "translation_operator": op, "translation_suffix": sx,
+        "length": len(seq),
+    })
+    seen.add(aid)
+
+by_id = {r["Artifact_ID"]: r for _, r in df.iterrows()}
+for aid in PIN:
+    if aid in by_id:
+        r = by_id[aid]
+        add(r, group_of(r["_d"]) or "G6_OFFICE_ENTITLEMENTS", pinned=True)
+for aid in FRONTIER:
+    if aid in by_id:
+        add(by_id[aid], "G7_FRONTIER", pinned=True)
+
+# systematic expansion: fully-glossed texts len>=5, image preferred
+pool = []
+for _, r in df.iterrows():
+    seq = r["_d"]
+    if len(seq) < 5 or r["Artifact_ID"] in seen:
+        continue
+    if not all(t in LEX for t in seq):
+        continue
+    g = group_of(seq)
+    if not g:
+        continue
+    minc = min(LEX[t][2] for t in seq)
+    pool.append((g, -len(seq), -minc, 0 if r["Image_URL"] else 1, r["Artifact_ID"]))
+pool.sort()
+cap = defaultdict(int)
+for g, negl, negc, noimg, aid in pool:
+    if cap[g] >= 8:
+        continue
+    add(by_id[aid], g)
+    cap[g] += 1
+
+out = {"groups": [{"id": k, "title": v[0], "description": v[1], "evidence_status": v[2]} for k, v in GROUP_META.items()],
+       "texts": records}
+json.dump(out, open(os.path.join(ROOT, "web", "public", "data", "deciphered_texts.json"), "w", encoding="utf8"),
+          ensure_ascii=False, indent=0)
+
+# markdown mirror
+lines = ["# Texts Deciphered — Catalog\n",
+         "Per-text: seal image, symbol-by-symbol translation, sentence rendering in both voices.",
+         "Tiers: CONFIRMED (≥70, held-out-verified structure) · SUPPORTED (50–69) · HYPOTHETICAL (≤49) · UNREAD.\n"]
+for k, v in GROUP_META.items():
+    grp = [t for t in records if t["group"] == k]
+    if not grp:
+        continue
+    lines.append(f"\n## {v[0]} ({len(grp)} texts)\n{v[1]}\n*Evidence status: {v[2]}*\n")
+    for t in grp:
+        lines.append(f"\n### {t['id']} — {t['site'] or 'unprovenanced'} · {t['motif'] or 'no motif'} · {t['object']} [{t['text_tier']}]")
+        if t["image"]:
+            lines.append(f"![seal](../web/public{t['image']})")
+        lines.append("| " + " | ".join(f"![{x['sign']}](../web/public/signs/{x['sign']}.png)" for x in t["tokens"]) + " |")
+        lines.append("|" + "---|" * len(t["tokens"]))
+        lines.append("| " + " | ".join(x["sign"] for x in t["tokens"]) + " |")
+        lines.append("| " + " | ".join(x["gloss"] for x in t["tokens"]) + " |")
+        lines.append("| " + " | ".join(x["tier"][:4] for x in t["tokens"]) + " |")
+        if t["translation_operator"]:
+            lines.append(f"\n**Operator voice:** {t['translation_operator']}")
+            lines.append(f"**Suffix voice:** {t['translation_suffix']}")
+        else:
+            lines.append(f"\n**Functional reading:** {t['reading_auto']}")
+with open(os.path.join(ROOT, "decipherments", "texts_deciphered_catalog.md"), "w", encoding="utf8") as f:
+    f.write("\n".join(lines) + "\n")
+
+from collections import Counter
+print(json.dumps({"texts": len(records), "by_group": dict(Counter(r['group'] for r in records)),
+                  "with_image": sum(1 for r in records if r["image"]),
+                  "by_tier": dict(Counter(r['text_tier'] for r in records))}, indent=1))

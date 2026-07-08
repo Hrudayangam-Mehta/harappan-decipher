@@ -1,0 +1,18 @@
+{
+ "signs_glossed_A15": 645,
+ "coverage_LEX_only": 0.8047,
+ "coverage_LEX_plus_LEX3": 0.9977,
+ "role_distribution": {
+  "RARE": 358,
+  "HEAD": 103,
+  "ITEM": 89,
+  "GOOD": 41,
+  "MOD": 19,
+  "CLOSE": 35
+ },
+ "family_source": {
+  "series": 376,
+  "vision": 256,
+  "unknown": 13
+ }
+}

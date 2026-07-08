@@ -6,7 +6,9 @@ import type { AtlasRecord } from "./page";
 const STATUS_STYLES: Record<string, string> = {
   READ: "bg-emerald-900/40 text-emerald-300 border-emerald-700/50",
   PARTIAL: "bg-amber-900/40 text-amber-300 border-amber-700/50",
-  UNDECIPHERED: "bg-violet-900/40 text-violet-300 border-violet-700/50",
+  EXTRAPOLATED: "bg-sky-900/40 text-sky-300 border-sky-700/50",
+  "FAMILY-ONLY": "bg-violet-900/40 text-violet-300 border-violet-700/50",
+  UNDECIPHERED: "bg-red-900/30 text-red-300 border-red-800/50",
 };
 
 export default function AtlasBrowser({ records }: { records: AtlasRecord[] }) {
@@ -29,7 +31,7 @@ export default function AtlasBrowser({ records }: { records: AtlasRecord[] }) {
   return (
     <div>
       <div className="flex flex-wrap items-center gap-2 mb-6">
-        {["ALL", "READ", "PARTIAL", "UNDECIPHERED"].map((s) => (
+        {["ALL", "READ", "PARTIAL", "EXTRAPOLATED", "FAMILY-ONLY", "UNDECIPHERED"].map((s) => (
           <button
             key={s}
             onClick={() => setStatus(s)}

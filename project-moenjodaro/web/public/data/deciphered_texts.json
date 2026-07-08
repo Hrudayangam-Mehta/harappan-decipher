@@ -1,0 +1,4382 @@
+{
+"groups": [
+{
+"id": "G1_QUANTITY_DOCKETS",
+"title": "Quantity dockets",
+"description": "Pure numeric records closed by the jar sign: quantities in one or more registers, nothing else. The receipt backbone of the corpus.",
+"evidence_status": "CONFIRMED structure (numerals + close position held-out verified); crescent VALUES hypothetical"
+},
+{
+"id": "G2_T17_TEMPLATE",
+"title": "The T-17 template",
+"description": "Texts carrying the bound [7-stacked][G575][close] block. Formerly over-read as a 'gate fee'; panel-corrected to a neutral template whose 7s-slot is a quantity.",
+"evidence_status": "Template CONFIRMED as structure; all semantics hypothetical"
+},
+{
+"id": "G3_TABLET_FORMULA_BLOCK",
+"title": "The mass-formula block",
+"description": "Texts containing the [bird][hook][X][close] block — mass-produced alone on tablets, embedded as terminator in long seal texts at 3+ sites.",
+"evidence_status": "Block replication CONFIRMED; meaning unknown"
+},
+{
+"id": "G4_MEASURED_ISSUE_FORMS",
+"title": "Measured-issue forms",
+"description": "Texts closed by the arrow after a [container][numeral] phrase — the [G705 3(B) arrow] block is among the most strongly bound formulas (PMI 4.0). Twins M-1226/M-868 prove the two-commodity frame.",
+"evidence_status": "Frame CONFIRMED by twin replication; 'issue' voice vs arrow-class-suffix voice both open"
+},
+{
+"id": "G5_FISH_LEDGERS",
+"title": "Fish ledgers",
+"description": "Texts with counted fish-family commodities — the [numeral][fish] construction is held-out verified 5:1. Fish grades partition into distinct numeric company (two network communities).",
+"evidence_status": "Construction CONFIRMED; fish referent (commodity grade) SUPPORTED; species/goods identity unknown"
+},
+{
+"id": "G6_OFFICE_ENTITLEMENTS",
+"title": "Office-headed records",
+"description": "Header-class opening (lens/diamond family, 8x initial enrichment) with payload and jar close. Headers are universal category marks, NOT site stamps (H3 negative).",
+"evidence_status": "Structure CONFIRMED; 'office' label hypothetical"
+},
+{
+"id": "G7_FRONTIER",
+"title": "Frontier: longest compound documents",
+"description": "The longest texts: multi-block documents with annex slots; includes signs still unread (marked). Read at 76-100%.",
+"evidence_status": "Mixed; unread slots explicit"
+}
+],
+"texts": [
+{
+"id": "LIPI:3633.1",
+"site": "Mohenjo-daro",
+"motif": "none",
+"object": "SEAL:R",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": true,
+"image": "/seals/LIPI_3633.1.jpg",
+"sequence": [
+"G233",
+"G705",
+"G033",
+"G001",
+"G806",
+"G001",
+"G388",
+"G740"
+],
+"tokens": [
+{
+"sign": "G233",
+"gloss": "FISH₄(marked)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G806",
+"gloss": "LEAF₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G388",
+"gloss": "PIPAL",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "FISH₄(marked) · JAR-OF-X₁ · 3₂ · 1₁ · LEAF₂ · 1₁ · PIPAL · RECEIVED/DUE",
+"translation_operator": "Marked-fish [consignment]: three jar-measures; one leaf-good; one pipal-good — received/due.",
+"translation_suffix": "[Of] Marked-Fish: the three-jar-measure, one-leaf, one-pipal [allocation]-CLOSE.",
+"length": 8
+},
+{
+"id": "LIPI:3561.1",
+"site": "Mohenjo-daro",
+"motif": "other:gaur",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": true,
+"image": "/seals/LIPI_3561.1.jpg",
+"sequence": [
+"G817",
+"G002",
+"G233",
+"G235",
+"G705",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G817",
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G233",
+"gloss": "FISH₄(marked)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-OVAL · 2₁ · FISH₄(marked) · FISH₃(roofed) · JAR-OF-X₁ · 3₂ · ISSUED?",
+"translation_operator": "[Oval-office]: two — marked-fish and roofed-fish — three jar-measures — issued.",
+"translation_suffix": "[Oval]-2: fish4-fish3 of the three-jar-measure — [arrow-class close].",
+"length": 7
+},
+{
+"id": "LIPI:3278.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": true,
+"image": "/seals/LIPI_3278.1.jpg",
+"sequence": [
+"G817",
+"G002",
+"G220",
+"G231",
+"G705",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G817",
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G231",
+"gloss": "FISH₅(dotted)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-OVAL · 2₁ · FISH₁ · FISH₅(dotted) · JAR-OF-X₁ · 3₂ · ISSUED?",
+"translation_operator": "[Oval-office]: two — fish and dotted-fish — three jar-measures — issued.",
+"translation_suffix": "[Oval]-2: fish1-fish5 of the three-jar-measure — [arrow-class close].",
+"length": 7
+},
+{
+"id": "LIPI:1020.1",
+"site": "Harappa",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G5_FISH_LEDGERS",
+"pinned": true,
+"image": "",
+"sequence": [
+"G921",
+"G690",
+"G002",
+"G032",
+"G220",
+"G235",
+"G806",
+"G003",
+"G900",
+"G032",
+"G590",
+"G405",
+"G740"
+],
+"tokens": [
+{
+"sign": "G921",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G806",
+"gloss": "LEAF₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G003",
+"gloss": "3₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G900",
+"gloss": "TEN?",
+"assumption": "A4",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G590",
+"gloss": "STANDARD",
+"assumption": "A10",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G405",
+"gloss": "CLOSED?(rake)",
+"assumption": "A6",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "UNREAD",
+"reading_auto": "(G921?) · MARK-X · 2₁ · 2₂ · FISH₁ · FISH₃(roofed) · LEAF₂ · 3₁ · TEN? · 2₂ · STANDARD · CLOSED?(rake) · RECEIVED/DUE",
+"translation_operator": "[Office-curve, X-marked]: 2(A) 2(B) — fish, roofed-fish, leaf-goods — 3(A), ten(?), 2(B) — under the standard — closed — received.",
+"translation_suffix": "[Curve-office]-X: 2-2 fish roofed-fish leaf, 3-ten-2, standard-[rake close]-[CLOSE].",
+"length": 13
+},
+{
+"id": "LIPI:228.1",
+"site": "Harappa",
+"motif": "none",
+"object": "TAB:I",
+"group": "G1_QUANTITY_DOCKETS",
+"pinned": true,
+"image": "",
+"sequence": [
+"G032",
+"G001",
+"G904",
+"G031",
+"G740"
+],
+"tokens": [
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G904",
+"gloss": "TWENTY?",
+"assumption": "A4",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G031",
+"gloss": "1₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "SUPPORTED",
+"reading_auto": "2₂ · 1₁ · TWENTY? · 1₂ · RECEIVED/DUE",
+"translation_operator": "Received/due: twenty(?), two(B), one(A), one(B) — a pure quantity docket.",
+"translation_suffix": "The twenty-two-one-one [holding]-CLOSE.",
+"length": 5
+},
+{
+"id": "LIPI:2853.1",
+"site": "Mohenjo-daro",
+"motif": "none",
+"object": "SEAL:R",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": true,
+"image": "/seals/LIPI_2853.1.jpg",
+"sequence": [
+"G820",
+"G001",
+"G806",
+"G240",
+"G472",
+"G806",
+"G100",
+"G740"
+],
+"tokens": [
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G806",
+"gloss": "LEAF₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G472",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G806",
+"gloss": "LEAF₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G100",
+"gloss": "PERSON₂",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "UNREAD",
+"reading_auto": "OFFICE-WHEEL · 1₁ · LEAF₂ · FISH₂(crossed) · (G472?) · LEAF₂ · PERSON₂ · RECEIVED/DUE",
+"translation_operator": "[Office-wheel]: one — leaf, crossed-fish, [A-frame], leaf — person — received/due.",
+"translation_suffix": "[Wheel]-1: leaf crossed-fish leaf [role]-CLOSE.",
+"length": 8
+},
+{
+"id": "LIPI:2768.1",
+"site": "Mohenjo-daro",
+"motif": "other:gaur",
+"object": "SEAL:S",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": true,
+"image": "/seals/LIPI_2768.1.jpg",
+"sequence": [
+"G817",
+"G002",
+"G503",
+"G460",
+"G921",
+"G070",
+"G760",
+"G740"
+],
+"tokens": [
+{
+"sign": "G817",
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G503",
+"gloss": "OFFICE-CONE",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G460",
+"gloss": "PEAKS",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G921",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G070",
+"gloss": "POLE-4",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G760",
+"gloss": "RECEIVED-BY-AUTHORITY?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "UNREAD",
+"reading_auto": "OFFICE-OVAL · 2₁ · OFFICE-CONE · PEAKS · (G921?) · POLE-4 · RECEIVED-BY-AUTHORITY? · RECEIVED/DUE",
+"translation_operator": "[Office-oval]: 2 — [office-cone], peaks, [curve], pole — by authority — received/due.",
+"translation_suffix": "[Oval]-2 [title chain] -authority-CLOSE (honorific stack).",
+"length": 8
+},
+{
+"id": "LIPI:2832.1",
+"site": "Mohenjo-daro",
+"motif": "none",
+"object": "SEAL:S",
+"group": "G7_FRONTIER",
+"pinned": true,
+"image": "/seals/LIPI_2832.1.jpg",
+"sequence": [
+"G820",
+"G002",
+"G235",
+"G240",
+"G231",
+"G520",
+"G466",
+"G706",
+"G760",
+"G740",
+"G033",
+"G809",
+"G308",
+"G125",
+"G390",
+"G817",
+"G953"
+],
+"tokens": [
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G231",
+"gloss": "FISH₅(dotted)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G466",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G706",
+"gloss": "JAR-OF-X₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G760",
+"gloss": "RECEIVED-BY-AUTHORITY?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G809",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G308",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G125",
+"gloss": "ARCHER?",
+"assumption": "A9",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G390",
+"gloss": "CLOSED?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G817",
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G953",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+}
+],
+"text_tier": "UNREAD",
+"reading_auto": "OFFICE-WHEEL · 2₁ · FISH₃(roofed) · FISH₂(crossed) · FISH₅(dotted) · ISSUED? · (G466?) · JAR-OF-X₂ · RECEIVED-BY-AUTHORITY? · RECEIVED/DUE · 3₂ · (G809?) · (G308?) · ARCHER? · CLOSED? · OFFICE-OVAL · (G953?)",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 17
+},
+{
+"id": "LIPI:3077.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G7_FRONTIER",
+"pinned": true,
+"image": "/seals/LIPI_3077.1.jpg",
+"sequence": [
+"G692",
+"G060",
+"G255",
+"G435",
+"G690",
+"G740",
+"G692",
+"G060",
+"G803",
+"G740",
+"G125",
+"G374",
+"G001",
+"G840",
+"G001"
+],
+"tokens": [
+{
+"sign": "G692",
+"gloss": "OFFICE-X",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G692",
+"gloss": "OFFICE-X",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G125",
+"gloss": "ARCHER?",
+"assumption": "A9",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G374",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G840",
+"gloss": "DOUBLE-LENS-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "UNREAD",
+"reading_auto": "OFFICE-X · (link) · BIRD · (hook) · MARK-X · RECEIVED/DUE · OFFICE-X · (link) · LEAF₁ · RECEIVED/DUE · ARCHER? · (G374?) · 1₁ · DOUBLE-LENS-GOOD? · 1₁",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 15
+},
+{
+"id": "LIPI:2551.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G7_FRONTIER",
+"pinned": true,
+"image": "/seals/LIPI_2551.1.jpg",
+"sequence": [
+"G920",
+"G001",
+"G235",
+"G220",
+"G520",
+"G692",
+"G060",
+"G482",
+"G740",
+"G368",
+"G192",
+"G871",
+"G001",
+"G840",
+"G001"
+],
+"tokens": [
+{
+"sign": "G920",
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G692",
+"gloss": "OFFICE-X",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G482",
+"gloss": "(gable)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G368",
+"gloss": "BANNER",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G192",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G871",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G840",
+"gloss": "DOUBLE-LENS-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "UNREAD",
+"reading_auto": "OFFICE-CURVE · 1₁ · FISH₃(roofed) · FISH₁ · ISSUED? · OFFICE-X · (link) · (gable) · RECEIVED/DUE · BANNER · (G192?) · (G871?) · 1₁ · DOUBLE-LENS-GOOD? · 1₁",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 15
+},
+{
+"id": "LIPI:2757.1",
+"site": "Mohenjo-daro",
+"motif": "other:gaur",
+"object": "SEAL:S",
+"group": "G7_FRONTIER",
+"pinned": true,
+"image": "/seals/LIPI_2757.1.jpg",
+"sequence": [
+"G920",
+"G001",
+"G235",
+"G220",
+"G520",
+"G692",
+"G060",
+"G482",
+"G740",
+"G004",
+"G099",
+"G535",
+"G001",
+"G840",
+"G001"
+],
+"tokens": [
+{
+"sign": "G920",
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G692",
+"gloss": "OFFICE-X",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G482",
+"gloss": "(gable)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G004",
+"gloss": "4₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G099",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G535",
+"gloss": "(unread)",
+"assumption": "",
+"conf": 0,
+"tier": "UNREAD"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G840",
+"gloss": "DOUBLE-LENS-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "UNREAD",
+"reading_auto": "OFFICE-CURVE · 1₁ · FISH₃(roofed) · FISH₁ · ISSUED? · OFFICE-X · (link) · (gable) · RECEIVED/DUE · 4₁ · (G099?) · (G535?) · 1₁ · DOUBLE-LENS-GOOD? · 1₁",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 15
+},
+{
+"id": "LIPI:3150.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G7_FRONTIER",
+"pinned": true,
+"image": "/seals/LIPI_3150.1.jpg",
+"sequence": [
+"G820",
+"G002",
+"G803",
+"G032",
+"G220",
+"G002",
+"G235",
+"G002",
+"G140",
+"G850",
+"G031"
+],
+"tokens": [
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G140",
+"gloss": "WHISK-BEARER",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G850",
+"gloss": "OFFICE-DIAMOND₂",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G031",
+"gloss": "1₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-WHEEL · 2₁ · LEAF₁ · 2₂ · FISH₁ · 2₁ · FISH₃(roofed) · 2₁ · WHISK-BEARER · OFFICE-DIAMOND₂ · 1₂",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 11
+},
+{
+"id": "SSC:3500-4000:358",
+"site": "",
+"motif": "",
+"object": "2L",
+"group": "G1_QUANTITY_DOCKETS",
+"pinned": false,
+"image": "",
+"sequence": [
+"G002",
+"G741",
+"G003",
+"G900",
+"G740"
+],
+"tokens": [
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G741",
+"gloss": "RECEIVED(marked)",
+"assumption": "A6",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G003",
+"gloss": "3₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G900",
+"gloss": "TEN?",
+"assumption": "A4",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "SUPPORTED",
+"reading_auto": "2₁ · RECEIVED(marked) · 3₁ · TEN? · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 5
+},
+{
+"id": "SSC:750-1000:148",
+"site": "",
+"motif": "",
+"object": "UC",
+"group": "G1_QUANTITY_DOCKETS",
+"pinned": false,
+"image": "",
+"sequence": [
+"G904",
+"G002",
+"G001",
+"G032",
+"G740"
+],
+"tokens": [
+{
+"sign": "G904",
+"gloss": "TWENTY?",
+"assumption": "A4",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "SUPPORTED",
+"reading_auto": "TWENTY? · 2₁ · 1₁ · 2₂ · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 5
+},
+{
+"id": "LIPI:4010.1",
+"site": "Mohenjo-daro",
+"motif": "none",
+"object": "SEAL:R",
+"group": "G2_T17_TEMPLATE",
+"pinned": false,
+"image": "",
+"sequence": [
+"G861",
+"G002",
+"G550",
+"G233",
+"G017",
+"G575",
+"G740"
+],
+"tokens": [
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G550",
+"gloss": "OFFICE-HOURGLASS",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G233",
+"gloss": "FISH₄(marked)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G017",
+"gloss": "7ₛ",
+"assumption": "A3",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G575",
+"gloss": "GATE-MARK",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-DIAMOND · 2₁ · OFFICE-HOURGLASS · FISH₄(marked) · 7ₛ · GATE-MARK · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:3679.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "TAG:R",
+"group": "G2_T17_TEMPLATE",
+"pinned": false,
+"image": "/seals/LIPI_3679.1.jpg",
+"sequence": [
+"G920",
+"G060",
+"G741",
+"G031",
+"G017",
+"G575",
+"G740"
+],
+"tokens": [
+{
+"sign": "G920",
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G741",
+"gloss": "RECEIVED(marked)",
+"assumption": "A6",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G031",
+"gloss": "1₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G017",
+"gloss": "7ₛ",
+"assumption": "A3",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G575",
+"gloss": "GATE-MARK",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-CURVE · (link) · RECEIVED(marked) · 1₂ · 7ₛ · GATE-MARK · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:1536.1",
+"site": "Harappa",
+"motif": "other:gaur",
+"object": "SEAL:S",
+"group": "G2_T17_TEMPLATE",
+"pinned": false,
+"image": "/seals/LIPI_1536.1.jpg",
+"sequence": [
+"G803",
+"G415",
+"G220",
+"G017",
+"G575",
+"G740"
+],
+"tokens": [
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G415",
+"gloss": "RAKE-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G017",
+"gloss": "7ₛ",
+"assumption": "A3",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G575",
+"gloss": "GATE-MARK",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "LEAF₁ · RAKE-GOOD? · FISH₁ · 7ₛ · GATE-MARK · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 6
+},
+{
+"id": "LIPI:1318.1",
+"site": "Harappa",
+"motif": "none",
+"object": "TAB:I",
+"group": "G2_T17_TEMPLATE",
+"pinned": false,
+"image": "/seals/LIPI_1318.1.jpg",
+"sequence": [
+"G920",
+"G017",
+"G575",
+"G740",
+"G400"
+],
+"tokens": [
+{
+"sign": "G920",
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G017",
+"gloss": "7ₛ",
+"assumption": "A3",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G575",
+"gloss": "GATE-MARK",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G400",
+"gloss": "RECORDED",
+"assumption": "A6",
+"conf": 60,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-CURVE · 7ₛ · GATE-MARK · RECEIVED/DUE · RECORDED",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 5
+},
+{
+"id": "LIPI:2694.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G2_T17_TEMPLATE",
+"pinned": false,
+"image": "/seals/LIPI_2694.1.jpg",
+"sequence": [
+"G032",
+"G031",
+"G017",
+"G575",
+"G740"
+],
+"tokens": [
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G031",
+"gloss": "1₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G017",
+"gloss": "7ₛ",
+"assumption": "A3",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G575",
+"gloss": "GATE-MARK",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "2₂ · 1₂ · 7ₛ · GATE-MARK · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 5
+},
+{
+"id": "LIPI:2865.1",
+"site": "Mohenjo-daro",
+"motif": "none",
+"object": "SEAL:R",
+"group": "G3_TABLET_FORMULA_BLOCK",
+"pinned": false,
+"image": "/seals/LIPI_2865.1.jpg",
+"sequence": [
+"G920",
+"G060",
+"G742",
+"G806",
+"G415",
+"G220",
+"G240",
+"G255",
+"G435",
+"G690",
+"G740"
+],
+"tokens": [
+{
+"sign": "G920",
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G742",
+"gloss": "RECEIVED(marked)",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G806",
+"gloss": "LEAF₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G415",
+"gloss": "RAKE-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-CURVE · (link) · RECEIVED(marked) · LEAF₂ · RAKE-GOOD? · FISH₁ · FISH₂(crossed) · BIRD · (hook) · MARK-X · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 11
+},
+{
+"id": "LIPI:1073.1",
+"site": "Harappa",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G3_TABLET_FORMULA_BLOCK",
+"pinned": false,
+"image": "/seals/LIPI_1073.1.jpg",
+"sequence": [
+"G817",
+"G002",
+"G235",
+"G240",
+"G220",
+"G803",
+"G255",
+"G435",
+"G690",
+"G740"
+],
+"tokens": [
+{
+"sign": "G817",
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-OVAL · 2₁ · FISH₃(roofed) · FISH₂(crossed) · FISH₁ · LEAF₁ · BIRD · (hook) · MARK-X · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 10
+},
+{
+"id": "LIPI:1080.1",
+"site": "Harappa",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G3_TABLET_FORMULA_BLOCK",
+"pinned": false,
+"image": "/seals/LIPI_1080.1.jpg",
+"sequence": [
+"G550",
+"G060",
+"G806",
+"G032",
+"G220",
+"G255",
+"G435",
+"G690",
+"G176",
+"G740"
+],
+"tokens": [
+{
+"sign": "G550",
+"gloss": "OFFICE-HOURGLASS",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G806",
+"gloss": "LEAF₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G176",
+"gloss": "(bond)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-HOURGLASS · (link) · LEAF₂ · 2₂ · FISH₁ · BIRD · (hook) · MARK-X · (bond) · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 10
+},
+{
+"id": "LIPI:1885.1",
+"site": "Kalibangan",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G3_TABLET_FORMULA_BLOCK",
+"pinned": false,
+"image": "/seals/LIPI_1885.1.jpg",
+"sequence": [
+"G368",
+"G032",
+"G590",
+"G861",
+"G368",
+"G002",
+"G255",
+"G435",
+"G690",
+"G740"
+],
+"tokens": [
+{
+"sign": "G368",
+"gloss": "BANNER",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G590",
+"gloss": "STANDARD",
+"assumption": "A10",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G368",
+"gloss": "BANNER",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "BANNER · 2₂ · STANDARD · OFFICE-DIAMOND · BANNER · 2₁ · BIRD · (hook) · MARK-X · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 10
+},
+{
+"id": "LIPI:2490.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G3_TABLET_FORMULA_BLOCK",
+"pinned": false,
+"image": "",
+"sequence": [
+"G820",
+"G717",
+"G002",
+"G032",
+"G220",
+"G255",
+"G435",
+"G690",
+"G740"
+],
+"tokens": [
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G717",
+"gloss": "(horn)",
+"assumption": "A10",
+"conf": 20,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-WHEEL · (horn) · 2₁ · 2₂ · FISH₁ · BIRD · (hook) · MARK-X · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 9
+},
+{
+"id": "LIPI:2410.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G3_TABLET_FORMULA_BLOCK",
+"pinned": false,
+"image": "",
+"sequence": [
+"G906",
+"G741",
+"G240",
+"G255",
+"G435",
+"G690",
+"G740"
+],
+"tokens": [
+{
+"sign": "G906",
+"gloss": "TEN-FACING?",
+"assumption": "A4",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G741",
+"gloss": "RECEIVED(marked)",
+"assumption": "A6",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "TEN-FACING? · RECEIVED(marked) · FISH₂(crossed) · BIRD · (hook) · MARK-X · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:4148.1",
+"site": "Rakhigarhi",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G3_TABLET_FORMULA_BLOCK",
+"pinned": false,
+"image": "",
+"sequence": [
+"G033",
+"G255",
+"G002",
+"G255",
+"G435",
+"G690",
+"G740"
+],
+"tokens": [
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "3₂ · BIRD · 2₁ · BIRD · (hook) · MARK-X · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:2873.1",
+"site": "Mohenjo-daro",
+"motif": "none",
+"object": "SEAL:R",
+"group": "G3_TABLET_FORMULA_BLOCK",
+"pinned": false,
+"image": "/seals/LIPI_2873.1.jpg",
+"sequence": [
+"G235",
+"G240",
+"G255",
+"G435",
+"G690",
+"G740"
+],
+"tokens": [
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G435",
+"gloss": "(hook)",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G690",
+"gloss": "MARK-X",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "FISH₃(roofed) · FISH₂(crossed) · BIRD · (hook) · MARK-X · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 6
+},
+{
+"id": "LIPI:1103.1",
+"site": "Harappa",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": false,
+"image": "/seals/LIPI_1103.1.jpg",
+"sequence": [
+"G892",
+"G031",
+"G002",
+"G803",
+"G798",
+"G235",
+"G706",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G892",
+"gloss": "TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G031",
+"gloss": "1₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G798",
+"gloss": "PAIRED-TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G706",
+"gloss": "JAR-OF-X₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "TEN? · 1₂ · 2₁ · LEAF₁ · PAIRED-TEN? · FISH₃(roofed) · JAR-OF-X₂ · 3₂ · ISSUED?",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 9
+},
+{
+"id": "LIPI:2644.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": false,
+"image": "/seals/LIPI_2644.1.jpg",
+"sequence": [
+"G820",
+"G002",
+"G055",
+"G803",
+"G220",
+"G705",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G055",
+"gloss": "12-GRID",
+"assumption": "A3",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-WHEEL · 2₁ · 12-GRID · LEAF₁ · FISH₁ · JAR-OF-X₁ · 3₂ · ISSUED?",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 8
+},
+{
+"id": "LIPI:1401.1",
+"site": "Harappa",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": false,
+"image": "/seals/LIPI_1401.1.jpg",
+"sequence": [
+"G817",
+"G002",
+"G806",
+"G231",
+"G706",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G817",
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G806",
+"gloss": "LEAF₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G231",
+"gloss": "FISH₅(dotted)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G706",
+"gloss": "JAR-OF-X₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-OVAL · 2₁ · LEAF₂ · FISH₅(dotted) · JAR-OF-X₂ · 3₂ · ISSUED?",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:2613.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": false,
+"image": "/seals/LIPI_2613.1.jpg",
+"sequence": [
+"G700",
+"G820",
+"G002",
+"G231",
+"G705",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G700",
+"gloss": "MEASURED-OUT?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G231",
+"gloss": "FISH₅(dotted)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "MEASURED-OUT? · OFFICE-WHEEL · 2₁ · FISH₅(dotted) · JAR-OF-X₁ · 3₂ · ISSUED?",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:3354.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": false,
+"image": "",
+"sequence": [
+"G803",
+"G002",
+"G235",
+"G002",
+"G705",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "LEAF₁ · 2₁ · FISH₃(roofed) · 2₁ · JAR-OF-X₁ · 3₂ · ISSUED?",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:2178.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": false,
+"image": "",
+"sequence": [
+"G861",
+"G002",
+"G415",
+"G220",
+"G705",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G415",
+"gloss": "RAKE-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-DIAMOND · 2₁ · RAKE-GOOD? · FISH₁ · JAR-OF-X₁ · 3₂ · ISSUED?",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:2759.1",
+"site": "Mohenjo-daro",
+"motif": "other:gaur",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": false,
+"image": "/seals/LIPI_2759.1.jpg",
+"sequence": [
+"G803",
+"G233",
+"G240",
+"G706",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G233",
+"gloss": "FISH₄(marked)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G706",
+"gloss": "JAR-OF-X₂",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "LEAF₁ · FISH₄(marked) · FISH₂(crossed) · JAR-OF-X₂ · 3₂ · ISSUED?",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 6
+},
+{
+"id": "LIPI:95.1",
+"site": "Chanhu-daro",
+"motif": "bull",
+"object": "SEAL:S",
+"group": "G4_MEASURED_ISSUE_FORMS",
+"pinned": false,
+"image": "/seals/LIPI_95.1.jpg",
+"sequence": [
+"G002",
+"G798",
+"G240",
+"G705",
+"G033",
+"G520"
+],
+"tokens": [
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G798",
+"gloss": "PAIRED-TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G520",
+"gloss": "ISSUED?",
+"assumption": "A6",
+"conf": 50,
+"tier": "SUPPORTED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "2₁ · PAIRED-TEN? · FISH₂(crossed) · JAR-OF-X₁ · 3₂ · ISSUED?",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 6
+},
+{
+"id": "LIPI:99.1",
+"site": "Chanhu-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G5_FISH_LEDGERS",
+"pinned": false,
+"image": "/seals/LIPI_99.1.jpg",
+"sequence": [
+"G920",
+"G060",
+"G001",
+"G240",
+"G002",
+"G231",
+"G002",
+"G140",
+"G615",
+"G590"
+],
+"tokens": [
+{
+"sign": "G920",
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G231",
+"gloss": "FISH₅(dotted)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G140",
+"gloss": "WHISK-BEARER",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G615",
+"gloss": "ALLOTMENT?",
+"assumption": "A6",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G590",
+"gloss": "STANDARD",
+"assumption": "A10",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-CURVE · (link) · 1₁ · FISH₂(crossed) · 2₁ · FISH₅(dotted) · 2₁ · WHISK-BEARER · ALLOTMENT? · STANDARD",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 10
+},
+{
+"id": "LIPI:2582.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G5_FISH_LEDGERS",
+"pinned": false,
+"image": "/seals/LIPI_2582.1.jpg",
+"sequence": [
+"G820",
+"G002",
+"G798",
+"G705",
+"G033",
+"G240",
+"G002",
+"G235",
+"G002"
+],
+"tokens": [
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G798",
+"gloss": "PAIRED-TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-WHEEL · 2₁ · PAIRED-TEN? · JAR-OF-X₁ · 3₂ · FISH₂(crossed) · 2₁ · FISH₃(roofed) · 2₁",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 9
+},
+{
+"id": "LIPI:2063.1",
+"site": "Lothal",
+"motif": "none",
+"object": "SEAL:R",
+"group": "G5_FISH_LEDGERS",
+"pinned": false,
+"image": "/seals/LIPI_2063.1.jpg",
+"sequence": [
+"G920",
+"G060",
+"G803",
+"G032",
+"G220",
+"G904",
+"G590",
+"G407",
+"G740"
+],
+"tokens": [
+{
+"sign": "G920",
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G904",
+"gloss": "TWENTY?",
+"assumption": "A4",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G590",
+"gloss": "STANDARD",
+"assumption": "A10",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G407",
+"gloss": "CLOSED?(rake)",
+"assumption": "A6",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-CURVE · (link) · LEAF₁ · 2₂ · FISH₁ · TWENTY? · STANDARD · CLOSED?(rake) · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 9
+},
+{
+"id": "LIPI:2618.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G5_FISH_LEDGERS",
+"pinned": false,
+"image": "/seals/LIPI_2618.1.jpg",
+"sequence": [
+"G416",
+"G255",
+"G861",
+"G002",
+"G032",
+"G220",
+"G798",
+"G100",
+"G740"
+],
+"tokens": [
+{
+"sign": "G416",
+"gloss": "RAKE-GOOD?(dbl)",
+"assumption": "A7",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G798",
+"gloss": "PAIRED-TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G100",
+"gloss": "PERSON₂",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "RAKE-GOOD?(dbl) · BIRD · OFFICE-DIAMOND · 2₁ · 2₂ · FISH₁ · PAIRED-TEN? · PERSON₂ · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 9
+},
+{
+"id": "LIPI:3043.1",
+"site": "Mohenjo-daro",
+"motif": "other:othr",
+"object": "TAB:C",
+"group": "G5_FISH_LEDGERS",
+"pinned": false,
+"image": "/seals/LIPI_3043.1.jpg",
+"sequence": [
+"G861",
+"G368",
+"G001",
+"G142",
+"G617",
+"G235",
+"G233",
+"G220",
+"G740"
+],
+"tokens": [
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G368",
+"gloss": "BANNER",
+"assumption": "A8",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G142",
+"gloss": "PERSON+2",
+"assumption": "A9",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G617",
+"gloss": "ALLOTMENT?",
+"assumption": "A6",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G235",
+"gloss": "FISH₃(roofed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G233",
+"gloss": "FISH₄(marked)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-DIAMOND · BANNER · 1₁ · PERSON+2 · ALLOTMENT? · FISH₃(roofed) · FISH₄(marked) · FISH₁ · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 9
+},
+{
+"id": "IWDB:4229",
+"site": "Dholavira",
+"motif": "other:Bull1:V",
+"object": "SEAL:S",
+"group": "G5_FISH_LEDGERS",
+"pinned": false,
+"image": "",
+"sequence": [
+"G060",
+"G820",
+"G001",
+"G240",
+"G460",
+"G220",
+"G590",
+"G390",
+"G740"
+],
+"tokens": [
+{
+"sign": "G060",
+"gloss": "(link)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G001",
+"gloss": "1₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G240",
+"gloss": "FISH₂(crossed)",
+"assumption": "A7",
+"conf": 60,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G460",
+"gloss": "PEAKS",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G590",
+"gloss": "STANDARD",
+"assumption": "A10",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G390",
+"gloss": "CLOSED?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "(link) · OFFICE-WHEEL · 1₁ · FISH₂(crossed) · PEAKS · FISH₁ · STANDARD · CLOSED? · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 9
+},
+{
+"id": "LIPI:3157.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G5_FISH_LEDGERS",
+"pinned": false,
+"image": "/seals/LIPI_3157.1.jpg",
+"sequence": [
+"G032",
+"G850",
+"G590",
+"G892",
+"G220",
+"G760",
+"G740",
+"G151"
+],
+"tokens": [
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G850",
+"gloss": "OFFICE-DIAMOND₂",
+"assumption": "A8",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G590",
+"gloss": "STANDARD",
+"assumption": "A10",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G892",
+"gloss": "TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G760",
+"gloss": "RECEIVED-BY-AUTHORITY?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G151",
+"gloss": "DIGNITARY₁",
+"assumption": "A9",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "2₂ · OFFICE-DIAMOND₂ · STANDARD · TEN? · FISH₁ · RECEIVED-BY-AUTHORITY? · RECEIVED/DUE · DIGNITARY₁",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 8
+},
+{
+"id": "LIPI:4221.1",
+"site": "Dholavira",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G5_FISH_LEDGERS",
+"pinned": false,
+"image": "",
+"sequence": [
+"G590",
+"G740",
+"G741",
+"G002",
+"G220",
+"G002",
+"G760",
+"G740"
+],
+"tokens": [
+{
+"sign": "G590",
+"gloss": "STANDARD",
+"assumption": "A10",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G741",
+"gloss": "RECEIVED(marked)",
+"assumption": "A6",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G760",
+"gloss": "RECEIVED-BY-AUTHORITY?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "STANDARD · RECEIVED/DUE · RECEIVED(marked) · 2₁ · FISH₁ · 2₁ · RECEIVED-BY-AUTHORITY? · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 8
+},
+{
+"id": "SSC:3500-4000:235",
+"site": "",
+"motif": "",
+"object": "LP",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": false,
+"image": "",
+"sequence": [
+"G861",
+"G002",
+"G798",
+"G415",
+"G220",
+"G033",
+"G033",
+"G760",
+"G740"
+],
+"tokens": [
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G798",
+"gloss": "PAIRED-TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G415",
+"gloss": "RAKE-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G033",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G760",
+"gloss": "RECEIVED-BY-AUTHORITY?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-DIAMOND · 2₁ · PAIRED-TEN? · RAKE-GOOD? · FISH₁ · 3₂ · 3₂ · RECEIVED-BY-AUTHORITY? · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 9
+},
+{
+"id": "LIPI:3711.1",
+"site": "Mohenjo-daro",
+"motif": "none",
+"object": "TAB:B",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": false,
+"image": "/seals/LIPI_3711.1.jpg",
+"sequence": [
+"G861",
+"G002",
+"G798",
+"G415",
+"G220",
+"G036",
+"G760",
+"G740"
+],
+"tokens": [
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G798",
+"gloss": "PAIRED-TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G415",
+"gloss": "RAKE-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G220",
+"gloss": "FISH₁",
+"assumption": "A7",
+"conf": 65,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G036",
+"gloss": "3₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G760",
+"gloss": "RECEIVED-BY-AUTHORITY?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-DIAMOND · 2₁ · PAIRED-TEN? · RAKE-GOOD? · FISH₁ · 3₂ · RECEIVED-BY-AUTHORITY? · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 8
+},
+{
+"id": "LIPI:3459.1",
+"site": "Mohenjo-daro",
+"motif": "other:gaur",
+"object": "SEAL:S",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": false,
+"image": "/seals/LIPI_3459.1.jpg",
+"sequence": [
+"G817",
+"G002",
+"G350",
+"G460",
+"G798",
+"G415",
+"G100",
+"G740"
+],
+"tokens": [
+{
+"sign": "G817",
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G350",
+"gloss": "(insect)",
+"assumption": "A10",
+"conf": 20,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G460",
+"gloss": "PEAKS",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G798",
+"gloss": "PAIRED-TEN?",
+"assumption": "A4",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G415",
+"gloss": "RAKE-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G100",
+"gloss": "PERSON₂",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-OVAL · 2₁ · (insect) · PEAKS · PAIRED-TEN? · RAKE-GOOD? · PERSON₂ · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 8
+},
+{
+"id": "LIPI:2600.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": false,
+"image": "/seals/LIPI_2600.1.jpg",
+"sequence": [
+"G861",
+"G002",
+"G003",
+"G140",
+"G705",
+"G255",
+"G740"
+],
+"tokens": [
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G003",
+"gloss": "3₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G140",
+"gloss": "WHISK-BEARER",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G705",
+"gloss": "JAR-OF-X₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G255",
+"gloss": "BIRD",
+"assumption": "A7",
+"conf": 50,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-DIAMOND · 2₁ · 3₁ · WHISK-BEARER · JAR-OF-X₁ · BIRD · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:3650.1",
+"site": "Mohenjo-daro",
+"motif": "none",
+"object": "SEAL:R",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": false,
+"image": "/seals/LIPI_3650.1.jpg",
+"sequence": [
+"G820",
+"G002",
+"G803",
+"G233",
+"G032",
+"G861",
+"G740"
+],
+"tokens": [
+{
+"sign": "G820",
+"gloss": "OFFICE-WHEEL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G803",
+"gloss": "LEAF₁",
+"assumption": "A7",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G233",
+"gloss": "FISH₄(marked)",
+"assumption": "A7",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-WHEEL · 2₁ · LEAF₁ · FISH₄(marked) · 2₂ · OFFICE-DIAMOND · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:2310.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": false,
+"image": "",
+"sequence": [
+"G920",
+"G156",
+"G002",
+"G003",
+"G140",
+"G100",
+"G740"
+],
+"tokens": [
+{
+"sign": "G920",
+"gloss": "OFFICE-CURVE",
+"assumption": "A8",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G156",
+"gloss": "DIGNITARY₃",
+"assumption": "A9",
+"conf": 40,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G003",
+"gloss": "3₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G140",
+"gloss": "WHISK-BEARER",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G100",
+"gloss": "PERSON₂",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-CURVE · DIGNITARY₃ · 2₁ · 3₁ · WHISK-BEARER · PERSON₂ · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:2643.1",
+"site": "Mohenjo-daro",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": false,
+"image": "/seals/LIPI_2643.1.jpg",
+"sequence": [
+"G817",
+"G002",
+"G013",
+"G840",
+"G176",
+"G100",
+"G740"
+],
+"tokens": [
+{
+"sign": "G817",
+"gloss": "OFFICE-OVAL",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G013",
+"gloss": "3ₛ",
+"assumption": "A3",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G840",
+"gloss": "DOUBLE-LENS-GOOD?",
+"assumption": "A7",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G176",
+"gloss": "(bond)",
+"assumption": "A10",
+"conf": 30,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G100",
+"gloss": "PERSON₂",
+"assumption": "A9",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-OVAL · 2₁ · 3ₛ · DOUBLE-LENS-GOOD? · (bond) · PERSON₂ · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+},
+{
+"id": "LIPI:1540.1",
+"site": "Harappa",
+"motif": "unicorn",
+"object": "SEAL:S",
+"group": "G6_OFFICE_ENTITLEMENTS",
+"pinned": false,
+"image": "/seals/LIPI_1540.1.jpg",
+"sequence": [
+"G861",
+"G002",
+"G032",
+"G070",
+"G590",
+"G390",
+"G740"
+],
+"tokens": [
+{
+"sign": "G861",
+"gloss": "OFFICE-DIAMOND",
+"assumption": "A8",
+"conf": 55,
+"tier": "SUPPORTED"
+},
+{
+"sign": "G002",
+"gloss": "2₁",
+"assumption": "A3",
+"conf": 85,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G032",
+"gloss": "2₂",
+"assumption": "A3",
+"conf": 80,
+"tier": "CONFIRMED"
+},
+{
+"sign": "G070",
+"gloss": "POLE-4",
+"assumption": "A10",
+"conf": 25,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G590",
+"gloss": "STANDARD",
+"assumption": "A10",
+"conf": 35,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G390",
+"gloss": "CLOSED?",
+"assumption": "A6",
+"conf": 45,
+"tier": "HYPOTHETICAL"
+},
+{
+"sign": "G740",
+"gloss": "RECEIVED/DUE",
+"assumption": "A6",
+"conf": 70,
+"tier": "CONFIRMED"
+}
+],
+"text_tier": "HYPOTHETICAL",
+"reading_auto": "OFFICE-DIAMOND · 2₁ · 2₂ · POLE-4 · STANDARD · CLOSED? · RECEIVED/DUE",
+"translation_operator": "",
+"translation_suffix": "",
+"length": 7
+}
+]
+}

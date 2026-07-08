@@ -16,7 +16,7 @@ export type AtlasRecord = {
   gloss: string;
   assumption: string;
   confidence: number;
-  status: "READ" | "PARTIAL" | "UNDECIPHERED";
+  status: "READ" | "PARTIAL" | "EXTRAPOLATED" | "FAMILY-ONLY" | "UNDECIPHERED";
   shape: string;
 };
 
@@ -30,6 +30,8 @@ export default function AtlasPage() {
     total: records.length,
     read: records.filter((r) => r.status === "READ").length,
     partial: records.filter((r) => r.status === "PARTIAL").length,
+    ext: records.filter((r) => r.status === "EXTRAPOLATED").length,
+    fam: records.filter((r) => r.status === "FAMILY-ONLY").length,
     und: records.filter((r) => r.status === "UNDECIPHERED").length,
   };
 
@@ -38,7 +40,7 @@ export default function AtlasPage() {
       <PageHeader
         eyebrow="Complete inventory"
         title="Sign Atlas"
-        lede={`All ${counts.total} font-attested signs with glyph images: ${counts.read} READ (functional gloss, conf ≥45), ${counts.partial} PARTIAL (weak or slot-induced gloss), ${counts.und} UNDECIPHERED. Glosses are EXPERIMENTAL-tier functional readings under the assumption manifest A1–A13 — never phonetic values. The undeciphered tail covers ~11% of corpus tokens.`}
+        lede={`All ${counts.total} font-attested signs with glyph images: ${counts.read} READ (functional gloss, conf ≥45), ${counts.partial} PARTIAL (weak/slot-induced), ${counts.ext} EXTRAPOLATED (A15: family × behavioral-role gloss, hypothesis tier), ${counts.fam} FAMILY-ONLY (rare signs, shape family only)${counts.und ? `, ${counts.und} UNDECIPHERED` : ""}. With the A15 layer, 99.8% of corpus tokens carry a functional gloss — every gloss a falsifiable positional prediction, never a phonetic value (manifest A1–A15).`}
       />
       <AtlasBrowser records={records} />
     </main>

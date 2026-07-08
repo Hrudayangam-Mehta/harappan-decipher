@@ -29,6 +29,11 @@ try:
     ind_map = {r["sign"]: r for _, r in induced.iterrows() if r["induced_gloss"]}
 except FileNotFoundError:
     ind_map = {}
+try:
+    lex3 = pd.read_csv(os.path.join(ROOT, "decipherments", "lex3_full_glosses.csv"), dtype=str).fillna("")
+    lex3_map = {r["sign"]: r for _, r in lex3.iterrows()}
+except FileNotFoundError:
+    lex3_map = {}
 
 # corpus frequencies from the working set (reading-order independent)
 work = pd.read_csv(os.path.join(ROOT, "data", "processed", "harappan_corpus_working.csv"), dtype=str).fillna("")
@@ -67,6 +72,10 @@ for _, r in signs.iterrows():
     elif g in ind_map:
         gloss, aid, conf = ind_map[g]["induced_gloss"], "A13", int(float(ind_map[g]["confidence"] or 0))
         status = "PARTIAL"
+    elif g in lex3_map:
+        r3 = lex3_map[g]
+        gloss, aid, conf = r3["gloss"], "A15", int(float(r3["confidence"] or 0))
+        status = "FAMILY-ONLY" if r3["role"] == "RARE" else "EXTRAPOLATED"
     shape = tax_map.get(g, {}).get("Shape_Description", "") if g in tax_map else ""
     records.append({"sign": g, "freq": n, "gloss": gloss, "assumption": aid,
                     "confidence": conf, "status": status, "shape": shape})
