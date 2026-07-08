@@ -19,6 +19,35 @@
 
 ### Phase 6 workflow launched (wf_90dad1f3-561): website + Mahadevan integration + rebus test.
 
+### Session 2 (continued): round-2 decipherment + agent results
+- **Rebus stress test (P5) — REFUTATION-leaning**: fish=mīn-as-star-name fails corpus-wide:
+  no 6/7 enrichment (perm p=0.86); [7][FISH] = 0 vs 8.1 expected (p=2.7e-4, significant
+  AVOIDANCE); fish z-profile matches counted-commodity (1.04) not headers (4.76);
+  [FISH][G090 servant] construction = 0 vs 10.5 expected (p=2.7e-5). Sole survivor:
+  [6][FISH] exists 12× (weak, p=0.077). Discovered new fixed formula [G017 7ₛ][G575 GATE][G740].
+- **Mahadevan audit — data REJECTED**: holdatllc/div3/glossa-lab "M77" corpora fail
+  authenticity (13.6% ≈ chance length agreement vs lipi; evidence-free crosswalks;
+  internal contradictions). 0-row source emitted + ACCESS_BLOCKED_mahadevan.md.
+  No fabricated data entered the corpus. Genuine M77 digitization remains an open need (RMRL outreach).
+- **Round-2 decipherment**: intent-first reading (10 intent classes, 2,506 texts typed,
+  136 family-propagated), 99 slot-induced glosses (A13) → coverage 88.3% (+10pts),
+  930 full-coverage len≥4 texts (+363). New insights: composite closing blocks shared
+  by tablets and long seals; gate-fee construction; arrow-terminal=issue documents w/
+  container vocabulary; Kish (Mesopotamia) seal follows identical grammar.
+- decipherments/: round2_readings.csv, round2_induced_lexicon.csv, round2_intents.csv,
+  round2_stats.json, translations_round2.md.
+
+### Website (Phase 6) — LIVE
+- Next.js 14 portal built by agent (13/13 pages, exit 0): 9 routes — /, /corpus, /signs
+  (interactive top-100 browser), /visualizations (entropy funnel + Benford charts),
+  /hypotheses, /decipherment, /experimental (violet-banner showcase + A1–A12),
+  /methodology, /about. Museum aesthetic (stone/parchment/terracotta/teal,
+  Cormorant Garamond + Inter), TierBadge component throughout.
+- **Hosted locally: http://localhost:8420** (production `next start`, portable Node
+  v20.19.4 from session scratchpad — note: scratchpad is session-scoped; for a
+  permanent server install Node system-wide and run `npm run start -- -p 8420` in web/).
+- All 9 routes verified HTTP 200.
+
 ## 2026-07-08 — Session 1 (continued): Phases 2–3
 
 ### Phase 3 battery (reports/structural_analysis.md)

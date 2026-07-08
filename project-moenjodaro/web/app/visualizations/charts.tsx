@@ -76,10 +76,14 @@ export function EntropyChart({ data }: { data: EntropyByLength }) {
           />
           <Tooltip
             contentStyle={TOOLTIP_STYLE}
-            formatter={(value: number | string, name: string, item: { payload?: { z?: number } }) => {
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            formatter={(value: any, name: any, item: any) => {
               if (name === "observed H") {
-                const z = item?.payload?.z;
-                return [`${Number(value).toFixed(2)} bits (z = ${z !== undefined && z > 0 ? "+" : ""}${z?.toFixed(2)})`, name];
+                const z: number | undefined = item?.payload?.z;
+                return [
+                  `${Number(value).toFixed(2)} bits (z = ${z !== undefined && z > 0 ? "+" : ""}${z !== undefined ? z.toFixed(2) : "?"})`,
+                  name,
+                ];
               }
               return [`${Number(value).toFixed(2)} bits`, name];
             }}
@@ -118,7 +122,8 @@ export function BenfordChart({
           label={{ value: "numeral value", position: "insideBottom", offset: -2, fill: "#A89F8C", fontSize: 12 }} />
         <YAxis tick={AXIS} axisLine={{ stroke: GRID }} tickLine={false}
           label={{ value: "share of tokens (%)", angle: -90, position: "insideLeft", fill: "#A89F8C", fontSize: 12 }} />
-        <Tooltip contentStyle={TOOLTIP_STYLE} formatter={(v: number | string) => `${v}%`} cursor={{ fill: "rgba(245,237,216,0.04)" }} />
+        {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
+        <Tooltip contentStyle={TOOLTIP_STYLE} formatter={(v: any) => `${v}%`} cursor={{ fill: "rgba(245,237,216,0.04)" }} />
         <Legend wrapperStyle={{ color: "#D8CDB2", fontSize: 13 }} />
         <Bar dataKey="observed" name="observed (Harappan numerals)" fill="#C05A44" radius={[3, 3, 0, 0]} maxBarSize={40} />
         <Bar dataKey="benford" name="Benford expectation" fill="#3D9DB2" radius={[3, 3, 0, 0]} maxBarSize={40} />
