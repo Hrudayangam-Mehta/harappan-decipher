@@ -1,0 +1,23 @@
+{
+  "source": "papers",
+  "records": 0,
+  "records_with_text": 0,
+  "unique_signs": 0,
+  "fields_populated": {},
+  "anomalies": [],
+  "access_blocked": [],
+  "checks": {
+    "pdf:2604.17828": "OK (749585 bytes)",
+    "pdf:0901.3017": "OK (679476 bytes)",
+    "pdf:1005.4997": "OK (1512446 bytes)",
+    "pdf:1702.00523": "OK (9681735 bytes)",
+    "pdf:2503.21074": "OK (15868899 bytes)",
+    "pdf:1812.00049": "OK (4207327 bytes)",
+    "pdf:1509.09121": "OK (373362 bytes)",
+    "notes:docs/arxiv_2604_17828_notes.md": "OK (8524 bytes)",
+    "notes:docs/papers/README.md": "OK (7182 bytes)",
+    "kaggle:pngs": "417",
+    "kaggle:csv_shape": "417x22500",
+    "zenodo:21158710": "OK (118200951 bytes, 13813 members)"
+  }
+}

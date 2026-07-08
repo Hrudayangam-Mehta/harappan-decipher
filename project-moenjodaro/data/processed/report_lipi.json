@@ -1,0 +1,38 @@
+{
+  "source": "lipi",
+  "records": 5680,
+  "records_with_text": 5680,
+  "unique_signs": 714,
+  "fields_populated": {
+    "Artifact_ID": 5680,
+    "Corpus_Source": 5680,
+    "Find_Spot": 5652,
+    "Site_Region": 5680,
+    "Object_Type": 5680,
+    "Material": 4706,
+    "Image_URL": 2946,
+    "Image_License": 0,
+    "Sign_Sequence_Original": 5680,
+    "Sign_Sequence_Normalized": 5680,
+    "Canonical_Sign_Sequence": 0,
+    "Sign_System": 5680,
+    "Reading_Direction": 5680,
+    "Motif_Class": 5141,
+    "Stroke_Mark_Count": 0,
+    "Date_BCE_Start": 0,
+    "Date_BCE_End": 0,
+    "Damage_Level": 5671,
+    "Inscription_Length": 5680,
+    "Duplicate_Of": 2071,
+    "Record_Confidence": 5680
+  },
+  "anomalies": [
+    "32.1: preservation typo 'complsete' read as 'complete'",
+    "262.2: unterminated text bounds ']700-033'",
+    "2731.1: unterminated text bounds '+892-831'",
+    "symbol-frequency.json: non-3-digit sign code ''",
+    "symbol-frequency.json: non-3-digit sign code '83'",
+    "27 rows: computed sign count differs from source 'text length' column (source counts differently around 000/damage; ours = G-token count)"
+  ],
+  "access_blocked": []
+}

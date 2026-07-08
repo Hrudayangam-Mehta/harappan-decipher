@@ -1,0 +1,46 @@
+{
+  "source": "ssc",
+  "records": 5319,
+  "records_with_text": 5319,
+  "unique_signs": 702,
+  "fields_populated": {
+    "Artifact_ID": 5319,
+    "Corpus_Source": 5319,
+    "Find_Spot": 0,
+    "Site_Region": 0,
+    "Object_Type": 5319,
+    "Material": 0,
+    "Image_URL": 0,
+    "Image_License": 0,
+    "Sign_Sequence_Original": 5319,
+    "Sign_Sequence_Normalized": 5319,
+    "Canonical_Sign_Sequence": 0,
+    "Sign_System": 5319,
+    "Reading_Direction": 5319,
+    "Motif_Class": 0,
+    "Stroke_Mark_Count": 0,
+    "Date_BCE_Start": 0,
+    "Date_BCE_End": 0,
+    "Damage_Level": 0,
+    "Inscription_Length": 5319,
+    "Duplicate_Of": 0,
+    "Record_Confidence": 5319
+  },
+  "anomalies": [
+    "Scraper did not persist the ICIT 'idicit' index: the unnamed first column of the segment CSVs is only the HTML-table row index (odd values 1,3,5,...), so no source-native artifact ID exists; positional IDs SSC:<segment>:<rownum> assigned instead.",
+    "6 rows contain marker token 999 (excluded from the source 'signs' count); normalized to '?' so Inscription_Length is +1 vs source 'signs' for those rows.",
+    "1252 rows have broken-edge bracket markers [ or ] in text (ICIT convention); kept verbatim in Sign_Sequence_Original, stripped from Sign_Sequence_Normalized.",
+    "Reading_Direction values beyond schema enum kept verbatim as stated by source: T/B (16 rows), BUS (10 rows); 'R/l' case-normalized to R/L (2 rows); blank -> unknown (969 rows).",
+    "Source columns 'alignment' and 'sign height' have no canonical column and were not carried over.",
+    "'images' column is empty for all rows -> Image_URL empty.",
+    "signs-count mismatches vs source: 6 rows (all contain 999).",
+    "valid.csv rows=3086; recomputed notebook filter (complete==Y & direction in {R/L,L/R})=3086"
+  ],
+  "access_blocked": [],
+  "provenance": {
+    "scraped_from": "https://www.indus.epigraphica.de/icitview.php",
+    "method": "POST idicit=1..5000, HTTP basic auth (icit/seal123), per Scrape.ipynb",
+    "database": "ICIT (Interactive Corpus of Indus Texts, Wells & Fuls)"
+  },
+  "lipi_comparison": "lipi overlap: 3362/3537 unique SSC texts (95.1%) appear verbatim in lipi text column; 5135/5319 SSC rows (96.5%). lipi has 3746 unique texts; 384 lipi texts absent from SSC."
+}

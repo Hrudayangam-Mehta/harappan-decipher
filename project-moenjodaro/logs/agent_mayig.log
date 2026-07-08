@@ -1,0 +1,29 @@
+parse_mayig.py run summary
+input tree : c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\raw\indus-valley-script-corpus\corpus
+files read : 179
+records    : 179 (one per artefact side; all files single-sided)
+records with text: 179
+id prefixes: {'M': 179} (M = Mohenjo-daro per repo README)
+unique signs: 182 (system P, repo's simplified Parpola numbering)
+total sign tokens: 1003
+license    : MIT (LICENSE, (c) 2024 Michael Carlson); digitization of CISI (Parpola et al.)
+features arrays: [damage%, line, uncertainty%, *sign-specific] per README; preserved
+  verbatim in sidecar_mayig_features.json
+reading direction: R/L per README ('script is read right-to-left'); grapheme order
+  is visual left-to-right of the SEALING (impression), NOT reversed at parse stage
+P000 = damage/lost-material marker (features/P000.json); kept as token P000
+stroke-numeral set used for Stroke_Mark_Count: ['P119', 'P121', 'P122', 'P123', 'P124', 'P125', 'P126', 'P127', 'P128', 'P129', 'P130', 'P139', 'P140', 'P141', 'P142', 'P144', 'P145', 'P147', 'P150', 'P151', 'P152', 'P153']
+  (pure vertical-stroke groups per features/*.json descriptions; README calls these
+   'the numerical signs, the groups of vertical strokes')
+multi-line sides joined with ' / ' via line feature (features[1])
+Record_Confidence = 0.5*0.5 + 0.3*0.5 + 0.2*has_site (condition unknown -> 0.5 terms)
+anomalies (2):
+  - corpus/m001_m099/m004.json:M-4A: grapheme P205 damage feature 1410 > 100 (likely typo); preserved verbatim in features sidecar
+  - corpus/m100_m199/m180.json:M-180A: grapheme P324 damage feature 110 > 100 (likely typo); preserved verbatim in features sidecar
+outputs:
+  c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\source_mayig.csv
+  c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\sidecar_mayig_signs.csv
+  c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\sidecar_mayig_concordance.csv
+  c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\sidecar_mayig_iconography.csv
+  c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\sidecar_mayig_features.json
+  c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\report_mayig.json

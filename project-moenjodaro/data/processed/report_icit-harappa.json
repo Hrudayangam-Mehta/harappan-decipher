@@ -1,0 +1,15 @@
+{
+  "source": "icit-harappa",
+  "records": 0,
+  "records_with_text": 0,
+  "unique_signs": 0,
+  "fields_populated": {},
+  "anomalies": [
+    "harappa.com blocks non-browser user agents (Cloudflare 403); old.harappa.com is behind a Cloudflare JS challenge.",
+    "harappa.com PDF 'The-Indus-Script.pdf' is the Walking with the Unicorn felicitation volume (Archaeopress 2018), not a sign list.",
+    "No downloadable sign database exists on harappa.com; sign lists appear only inside hosted PDFs and essay figure images."
+  ],
+  "access_blocked": [
+    "https://www.indus.epigraphica.de/ \u2014 entire ICIT site behind HTTP Basic Auth (401); request credentials from fuls@epigraphica.de (Wells & Fuls, ICIT: 4537 objects, 5509 texts, 19616 sign occurrences). See data/raw/ACCESS_BLOCKED_icit.md."
+  ]
+}

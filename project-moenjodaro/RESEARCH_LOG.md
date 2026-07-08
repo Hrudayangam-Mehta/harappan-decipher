@@ -1,0 +1,53 @@
+# RESEARCH LOG — Project Moenjodaro
+
+## 2026-07-08 — Session 1: Environment + Corpus Acquisition
+
+### Environment
+- Windows 11, Python 3.12.9, venv at `.venv` with pandas/numpy/scipy/networkx/sklearn/matplotlib/bs4/lxml/tqdm/Pillow/rich/openpyxl. Verified `ENV OK`.
+- Directory tree created per project plan.
+
+### Source discovery (web)
+- **arXiv:2604.17828** confirmed real: "How Non-Linguistic Is the Indus Sign System? A Synthetic-Baseline Scorecard" (Ashish Nair).
+  Uses ICIT/Yajnadevam corpus: 1,916 dedup inscriptions, 11,110 tokens, 584 sign types. Code "on request" → ACCESS_BLOCKED candidate.
+- **Yajnadevam GitHub**: `indus-website` (SQL relational corpus), `lipi` (live app: inscriptions.csv 5,680 rows w/ CISI ids,
+  sites, motifs, direction, +###-###+ sign codes, image mapping JSON 241KB), `SSC` (scraped corpus segments + valid.csv 3,086 rows).
+- **mayig/indus-valley-script-corpus**: per-artifact JSON, CISI-style IDs (M-1A), Parpola sign codes + feature vectors.
+- **DM-BiCLab/Deep-Learning-...**: JCAA 2025 paper repo (NEH grant PR-290075-23), ASR-net + MI-net, seal images.
+- **oohalakkadi/ivc2tyc**: undergrad thesis, IVC vs Tibetan-Yi corridor script sign images (arXiv:2503.21074 related).
+- **varundataquest/Indus-Valley-Text-Analysis**: ICIT text analysis notebooks (may embed corpus extracts).
+- **ramnerd/IVC_script_decoded**, **agnelsh/ivc_script**: hobbyist decipherment attempts w/ datasets.
+- **Mahadevan 1977** scanned on Archive.org (TheIndusScript.TextConcordanceAndTablesIravathanMahadevan). Machine-readable M77: hunting.
+- ICIT online (indus.epigraphica.de): 4,537 objects / 5,509 texts / 19,616 sign occurrences — interactive, downloadability unknown.
+- Kaggle: "Im-417-150 Indus Script Sign Dataset" (2024) — needs auth check.
+
+### Acquired (git shallow clones into data/raw/)
+indus-website, Deep-Learning-in-Archiving-Indus-Script-and-Motif-Information, ivc2tyc,
+indus-valley-script-corpus (mayig), Indus-Valley-Text-Analysis, IVC_script_decoded, ivc_script, lipi, SSC. All OK.
+
+### Key decision
+- Canonical schema pinned in `docs/CANONICAL_SCHEMA.md` v1.0. Sign systems: G (Yajnadevam/ICIT numeric), P (Parpola), M (Mahadevan), W (Wells).
+- Yajnadevam Sanskrit readings are quarantined to a sidecar claims file — hypothesis, not ground truth.
+- Parse fan-out via workflow: one agent per source (9 agents, run wf_97d1a7fc-78e).
+
+### Provenance discoveries (major)
+1. **SSC = raw scrape of ICIT itself** (indus.epigraphica.de/icitview.php, per Scrape.ipynb):
+   5,319 records, 702 unique signs. lipi text overlap 95.1% → lipi is ICIT-derived + Yajnadevam
+   metadata enrichment. Therefore our G codes ARE ICIT/Wells sign numbers. Cite Wells & Fuls.
+2. **mayig repo = Kriger's 2026 corpus exactly**: 179 MD unicorn seals, 182 sign types (matches
+   his published numbers 1:1), Parpola sign codes. His K1–K5 exact values captured in
+   `docs/kriger_2026_notes.md` (98.3% vs 91% null uniqueness; entropy dip at pos-4; 8 near-dup
+   pairs varying middle-only).
+3. **Images**: lipi `seal_id_and_image_mapping.json` → 3,318 CISI-keyed artifacts with photos at
+   `https://indusscript.net/seal_images/<file>` (verified live). License: CISI plates rehosted —
+   treat as research-use, credit CISI.
+4. **DM-BiCLab**: no data in repo (on-request only) → ACCESS_BLOCKED_dmbiclab.md. Their grapheme
+   labels use undocumented hex codes; no concordance possible from repo alone.
+5. arXiv:2604.17828 + 6 methods papers downloaded to docs/papers/.
+6. Tamil Nadu $1M Iravatham Mahadevan Prize (Jan 2025) — field context.
+
+### Scripts authored
+- `scripts/build_master.py` — merge, CISI-linking, primary election, P↔G sign-concordance voting,
+  canonicalization (G→C backbone), guarded 15% stratified held-out split, sqlite/csv/json emit.
+- `scripts/analysis_baselines.py` — replication battery under 4 corpus views (A all / B complete /
+  C unique texts / D complete+unique) incl. 1,000-shuffle uniqueness null.
+- `docs/FABLE_DECIPHERMENT_METHODOLOGY.md` — the P1–P8 protocol contract for Phases 2–5.

@@ -1,0 +1,165 @@
+{
+  "source": "indus-website",
+  "records": 2543,
+  "records_with_text": 2543,
+  "unique_signs": 591,
+  "fields_populated": {
+    "Artifact_ID": 2543,
+    "Corpus_Source": 2543,
+    "Find_Spot": 2531,
+    "Site_Region": 0,
+    "Object_Type": 2543,
+    "Material": 2126,
+    "Image_URL": 0,
+    "Image_License": 0,
+    "Sign_Sequence_Original": 2543,
+    "Sign_Sequence_Normalized": 2543,
+    "Canonical_Sign_Sequence": 0,
+    "Sign_System": 2543,
+    "Reading_Direction": 2543,
+    "Motif_Class": 1507,
+    "Stroke_Mark_Count": 0,
+    "Date_BCE_Start": 0,
+    "Date_BCE_End": 0,
+    "Damage_Level": 2543,
+    "Inscription_Length": 2543,
+    "Duplicate_Of": 0,
+    "Record_Confidence": 2543
+  },
+  "anomalies": [
+    "SITE \"Unknown\" (SI22) mapped to empty Find_Spot for 12 seals",
+    "motif codes without legend mapping (kept as other:<code>): {'Bull1': 170, 'Bull1:J': 168, 'Bull1:II': 14, 'Goat:1': 1, 'Bull1:O': 3, 'Goat:4': 4, 'Goat:3': 3, 'Bull1:W': 323, 'Bull1:V': 12, 'Bull1:I': 107, 'Bull1:S': 139, 'Bull1:L': 41, 'Bull1:U': 26, 'Bull1:X': 11, 'Goat:2': 2, 'Bull1:T': 5, 'Goat:6': 2, 'Goat:8': 4, 'Goat:7': 1}",
+    "GLYPHID 0 ('<br>' in GLYPH) conflates lipi's '/' line separator and '000' illegible marker; emitted uniformly as G000 marker token",
+    "Gavi mapped to rhinoceros per the website's own legend (usefulMaps.js); note Gavi usually denotes gharial in Wells-style codes"
+  ],
+  "access_blocked": [],
+  "verification": {
+    "available": true,
+    "comparable_seals": 2543,
+    "exact_matches": 2453,
+    "match_rate": 0.9646,
+    "mismatch_examples": [
+      {
+        "seal": 37,
+        "iwdb": [
+          236,
+          2,
+          308,
+          90
+        ],
+        "lipi": [
+          [
+            236,
+            2,
+            308,
+            72
+          ]
+        ]
+      },
+      {
+        "seal": 75,
+        "iwdb": [
+          32,
+          0,
+          226,
+          32,
+          817
+        ],
+        "lipi": [
+          [
+            226,
+            14,
+            817
+          ]
+        ]
+      },
+      {
+        "seal": 111,
+        "iwdb": [
+          390,
+          128,
+          702,
+          2,
+          0,
+          226,
+          32,
+          2,
+          1,
+          480,
+          850
+        ],
+        "lipi": [
+          [
+            390,
+            128,
+            702,
+            32,
+            0,
+            226,
+            32,
+            13,
+            480,
+            850
+          ]
+        ]
+      },
+      {
+        "seal": 123,
+        "iwdb": [
+          740,
+          920,
+          320,
+          233,
+          240,
+          1,
+          2,
+          817
+        ],
+        "lipi": [
+          [
+            740,
+            920,
+            324,
+            233,
+            240,
+            13,
+            817
+          ]
+        ]
+      },
+      {
+        "seal": 130,
+        "iwdb": [
+          244,
+          165,
+          0,
+          740,
+          879,
+          220,
+          416,
+          803,
+          2,
+          856
+        ],
+        "lipi": [
+          [
+            244,
+            165,
+            0,
+            740,
+            879,
+            220,
+            416,
+            803,
+            2,
+            861
+          ]
+        ]
+      }
+    ]
+  },
+  "glyph_inventory_size": 700,
+  "similarity_pairs": 69,
+  "iconography_feature_rows": 2543,
+  "concordance_rows": 2375
+}

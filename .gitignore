@@ -1,0 +1,22 @@
+# environments
+project-moenjodaro/.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# raw cloned repositories — re-fetch with project-moenjodaro/scripts/fetch_sources.ps1
+project-moenjodaro/data/raw/indus-website/
+project-moenjodaro/data/raw/Deep-Learning-in-Archiving-Indus-Script-and-Motif-Information/
+project-moenjodaro/data/raw/ivc2tyc/
+project-moenjodaro/data/raw/indus-valley-script-corpus/
+project-moenjodaro/data/raw/Indus-Valley-Text-Analysis/
+project-moenjodaro/data/raw/IVC_script_decoded/
+project-moenjodaro/data/raw/ivc_script/
+project-moenjodaro/data/raw/lipi/
+project-moenjodaro/data/raw/SSC/
+
+# oversized / redundant archives (GitHub 100MB limit; re-fetch via fetch_sources.ps1)
+project-moenjodaro/data/raw/zenodo_21158710/
+project-moenjodaro/data/raw/kaggle_im417_150/IM_417_150_PNG/
+project-moenjodaro/data/raw/kaggle_im417_150/extracted/
+project-moenjodaro/data/raw/kaggle_im417_150/im_417_150.csv

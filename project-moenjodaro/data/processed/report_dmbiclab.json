@@ -1,0 +1,28 @@
+{
+  "source": "dmbiclab",
+  "records": 0,
+  "records_with_text": 0,
+  "unique_signs": 67,
+  "fields_populated": {
+    "sidecar_signs_rows": 79,
+    "sidecar_images_rows": 3,
+    "mahadevan_grapheme_classes": 39,
+    "hexcode_grapheme_classes_unique": 28,
+    "motif_classes": 11
+  },
+  "anomalies": [
+    "mobileNet.ipynb label list has duplicated entries ['E38-0', 'E39-6']: 31 items but only 29 unique, while executed output reports 31 directory-derived classes ('Found 671 images belonging to 31 classes' train / 'Found 162 images belonging to 31 classes' val). The hard-coded list is therefore not a reliable class index.",
+    "mobileNet.ipynb label 'EOF-C' uses letter O where sibling codes use zero (likely typo for 'E0F-C'); kept verbatim.",
+    "mobileNet.ipynb 'E##-#' hex-style grapheme codes are undocumented in the repo; no mapping to Mahadevan/ICIT numbering is provided anywhere in the repo, so no concordance sidecar was emitted.",
+    "No inscription-level records, no per-class image counts, and no image dataset in the repo: README states full datasets are available from authors upon request -> source_dmbiclab.csv NOT emitted (0 records); see data/raw/ACCESS_BLOCKED_dmbiclab.md."
+  ],
+  "access_blocked": [
+    "https://github.com/DM-BiCLab/Deep-Learning-in-Archiving-Indus-Script-and-Motif-Information — full grapheme/motif image datasets not in repo; README: 'The full data sets may be obtained from authors upon request.' See data/raw/ACCESS_BLOCKED_dmbiclab.md"
+  ],
+  "sign_system": "M (Mahadevan 1977) for MA.py labels; other/undocumented hex codes for mobileNet.ipynb labels",
+  "license": "CC0-1.0 (repo LICENSE file; applies to repo contents incl. sample images)",
+  "dataset_evidence": [
+    "Found 671 images belonging to 31 classes.",
+    "Found 162 images belonging to 31 classes."
+  ]
+}

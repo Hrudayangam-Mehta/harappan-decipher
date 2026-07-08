@@ -1,0 +1,9 @@
+[2026-07-08T05:38:02.495507+00:00] parse_dmbiclab.py run
+MA.py grapheme labels (Mahadevan M77): 40 -> ['M8', 'M12', 'M15', 'M17', 'M19', 'M28', 'M48', 'M51', 'M53', 'M59', 'M102', 'M104', 'M141', 'M162', 'M173', 'M174', 'M176', 'M204', 'M205', 'M211', 'M216', 'M245', 'M249', 'M267', 'M287', 'M294', 'M296', 'M302', 'M307', 'M326', 'M327', 'M328', 'M330', 'M336', 'M342', 'M387', 'M389', 'M391', 'M403', 'Other']
+MI.py motif labels: 11 -> ['buffalo', 'bull', 'elephant', 'horned ram', 'man holding tigers', 'pashupati', 'sharp horn and long trunk', 'short horned bull with head lowered towards a trough', 'swastik', 'tiger looking man on tree', 'unicorn']
+mobileNet.ipynb grapheme labels (undocumented hex codes): 31 -> ['E00-0', 'E0A-0', 'EOF-C', 'E1B-A', 'E1D-8', 'E2C-8', 'E3A-1', 'E04-2', 'E4E-5', 'E05-3', 'E5A-A', 'E5C-3', 'E06-2', 'E6B-2', 'E6E-0', 'E16-3', 'E18-B', 'E22-3', 'E24-4', 'E27-7', 'E38-0', 'E39-6', 'E38-0', 'E39-6', 'E46-D', 'E51-1', 'E53-B', 'E60-D', 'E68-2', 'E70-4', 'Other']
+mobileNet.ipynb dataset-size evidence: ['Found 671 images belonging to 31 classes.', 'Found 162 images belonging to 31 classes.']
+wrote c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\sidecar_dmbiclab_signs.csv (79 rows)
+wrote c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\sidecar_dmbiclab_images.csv (3 rows)
+wrote c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\raw\ACCESS_BLOCKED_dmbiclab.md
+wrote c:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\processed\report_dmbiclab.json

@@ -1,0 +1,11139 @@
+{
+  "MAYIG:M-1A": {
+    "cisi_id": "M-1A",
+    "source_file": "corpus/m001_m099/m001.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P073",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P108",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-3A": {
+    "cisi_id": "M-3A",
+    "source_file": "corpus/m001_m099/m003.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P320",
+        "features": [
+          0,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P094",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-4A": {
+    "cisi_id": "M-4A",
+    "source_file": "corpus/m001_m099/m004.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P205",
+        "features": [
+          1410,
+          1,
+          10,
+          3,
+          4,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P186",
+        "features": [
+          0,
+          1,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P237",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-5A": {
+    "cisi_id": "M-5A",
+    "source_file": "corpus/m001_m099/m005.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          80,
+          1,
+          50,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P096",
+        "features": [
+          20,
+          1,
+          10,
+          5,
+          3,
+          1
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          10,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          10,
+          1,
+          20
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          10,
+          1,
+          10,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-6A": {
+    "cisi_id": "M-6A",
+    "source_file": "corpus/m001_m099/m006.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P384",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P201",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P065",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-7A": {
+    "cisi_id": "M-7A",
+    "source_file": "corpus/m001_m099/m007.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P352",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P009",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P175",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-8A": {
+    "cisi_id": "M-8A",
+    "source_file": "corpus/m001_m099/m008.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P270",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-9A": {
+    "cisi_id": "M-9A",
+    "source_file": "corpus/m001_m099/m009.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P144",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          3,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P327",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-10A": {
+    "cisi_id": "M-10A",
+    "source_file": "corpus/m001_m099/m010.json",
+    "description": "unicorn I seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P204",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P114",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P151",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P067",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P221",
+        "features": [
+          20,
+          1,
+          30,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-12A": {
+    "cisi_id": "M-12A",
+    "source_file": "corpus/m001_m099/m012.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          20,
+          1,
+          30,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P276",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P386",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P182",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P108",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-13A": {
+    "cisi_id": "M-13A",
+    "source_file": "corpus/m001_m099/m013.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          5,
+          1,
+          13,
+          0
+        ]
+      },
+      {
+        "sign": "P035",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-14A": {
+    "cisi_id": "M-14A",
+    "source_file": "corpus/m001_m099/m014.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P117",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P210",
+        "features": [
+          0,
+          1,
+          0,
+          6
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-15A": {
+    "cisi_id": "M-15A",
+    "source_file": "corpus/m001_m099/m015.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          10,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P194",
+        "features": [
+          0,
+          1,
+          0,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-16A": {
+    "cisi_id": "M-16A",
+    "source_file": "corpus/m001_m099/m016.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P026",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "sign": "P151",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P346",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-17A": {
+    "cisi_id": "M-17A",
+    "source_file": "corpus/m001_m099/m017.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          10,
+          1,
+          10,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P126",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P369",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P232",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-18A": {
+    "cisi_id": "M-18A",
+    "source_file": "corpus/m001_m099/m018.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P341",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P142",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-19A": {
+    "cisi_id": "M-19A",
+    "source_file": "corpus/m001_m099/m019.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          75
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          50,
+          1,
+          40,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-20A": {
+    "cisi_id": "M-20A",
+    "source_file": "corpus/m001_m099/m020.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          30,
+          1,
+          20,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P125",
+        "features": [
+          20,
+          1,
+          10,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          10,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          10,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P215",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P275",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-21A": {
+    "cisi_id": "M-21A",
+    "source_file": "corpus/m001_m099/m021.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P091",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P272",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-22A": {
+    "cisi_id": "M-22A",
+    "source_file": "corpus/m001_m099/m022.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          30,
+          1,
+          10,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P172",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P194",
+        "features": [
+          0,
+          1,
+          0,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          10,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          10,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          20,
+          1,
+          10,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          15
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-23A": {
+    "cisi_id": "M-23A",
+    "source_file": "corpus/m001_m099/m023.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P197",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P160",
+        "features": [
+          50,
+          1,
+          40
+        ]
+      },
+      {
+        "sign": "P350",
+        "features": [
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P390",
+        "features": [
+          10,
+          2,
+          20,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P076",
+        "features": [
+          0,
+          2,
+          0,
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          2,
+          0,
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-24A": {
+    "cisi_id": "M-24A",
+    "source_file": "corpus/m001_m099/m024.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P174",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          30,
+          1,
+          70,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-25A": {
+    "cisi_id": "M-25A",
+    "source_file": "corpus/m001_m099/m025.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P268",
+        "features": [
+          10,
+          1,
+          0,
+          2,
+          7
+        ]
+      },
+      {
+        "sign": "P268",
+        "features": [
+          20,
+          1,
+          10,
+          2,
+          7
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          50
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P276",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-26A": {
+    "cisi_id": "M-26A",
+    "source_file": "corpus/m001_m099/m026.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P228",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-27A": {
+    "cisi_id": "M-27A",
+    "source_file": "corpus/m001_m099/m027.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P238",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P311",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          80,
+          1,
+          50,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-28A": {
+    "cisi_id": "M-28A",
+    "source_file": "corpus/m001_m099/m028.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          10
+        ]
+      },
+      {
+        "sign": "P103",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P095",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-29A": {
+    "cisi_id": "M-29A",
+    "source_file": "corpus/m001_m099/m029.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P142",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P221",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P210",
+        "features": [
+          20,
+          1,
+          20,
+          3
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-30A": {
+    "cisi_id": "M-30A",
+    "source_file": "corpus/m001_m099/m030.json",
+    "description": "unicorn II seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P127",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P210",
+        "features": [
+          0,
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-31A": {
+    "cisi_id": "M-31A",
+    "source_file": "corpus/m001_m099/m031.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          40,
+          1,
+          50,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P067",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P275",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-32A": {
+    "cisi_id": "M-32A",
+    "source_file": "corpus/m001_m099/m032.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-33A": {
+    "cisi_id": "M-33A",
+    "source_file": "corpus/m001_m099/m033.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          20,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P175",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P111",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P041",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-34A": {
+    "cisi_id": "M-34A",
+    "source_file": "corpus/m001_m099/m034.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P309",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P194",
+        "features": [
+          0,
+          1,
+          0,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P108",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P103",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-35A": {
+    "cisi_id": "M-35A",
+    "source_file": "corpus/m001_m099/m035.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P276",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P007",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-36A": {
+    "cisi_id": "M-36A",
+    "source_file": "corpus/m001_m099/m036.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          40,
+          1,
+          50,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P358",
+        "features": [
+          10,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P270",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P174",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P307",
+        "features": [
+          0,
+          1,
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-37A": {
+    "cisi_id": "M-37A",
+    "source_file": "corpus/m001_m099/m037.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P092",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-38A": {
+    "cisi_id": "M-38A",
+    "source_file": "corpus/m001_m099/m038.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P188",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P073",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P035",
+        "features": [
+          10,
+          1,
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P270",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          40,
+          1,
+          50
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-39A": {
+    "cisi_id": "M-39A",
+    "source_file": "corpus/m001_m099/m039.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          15
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          40,
+          1,
+          50,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P139",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P083",
+        "features": [
+          10,
+          1,
+          10,
+          3
+        ]
+      },
+      {
+        "sign": "P303",
+        "features": [
+          30,
+          1,
+          50,
+          2,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-40A": {
+    "cisi_id": "M-40A",
+    "source_file": "corpus/m001_m099/m040.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P089",
+        "features": [
+          10,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P301",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P186",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          3,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "sign": "P125",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-41A": {
+    "cisi_id": "M-41A",
+    "source_file": "corpus/m001_m099/m041.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P270",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P035",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          20,
+          1,
+          10,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-42A": {
+    "cisi_id": "M-42A",
+    "source_file": "corpus/m001_m099/m042.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P301",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-43A": {
+    "cisi_id": "M-43A",
+    "source_file": "corpus/m001_m099/m043.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P142",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P360",
+        "features": [
+          0,
+          1,
+          0,
+          5,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-44A": {
+    "cisi_id": "M-44A",
+    "source_file": "corpus/m001_m099/m044.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          20,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P296",
+        "features": [
+          0,
+          1,
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-45A": {
+    "cisi_id": "M-45A",
+    "source_file": "corpus/m001_m099/m045.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "sign": "P372",
+        "features": [
+          0,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "sign": "P139",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          4,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-46A": {
+    "cisi_id": "M-46A",
+    "source_file": "corpus/m001_m099/m046.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P201",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P353",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-47A": {
+    "cisi_id": "M-47A",
+    "source_file": "corpus/m001_m099/m047.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          30,
+          1,
+          20,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-48A": {
+    "cisi_id": "M-48A",
+    "source_file": "corpus/m001_m099/m048.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P215",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          20,
+          1,
+          40,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-49A": {
+    "cisi_id": "M-49A",
+    "source_file": "corpus/m001_m099/m049.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          10
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          20,
+          1,
+          10,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          4,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P091",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P076",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          8
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-50A": {
+    "cisi_id": "M-50A",
+    "source_file": "corpus/m001_m099/m050.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          20,
+          1,
+          20,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P288",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P127",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          10
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-51A": {
+    "cisi_id": "M-51A",
+    "source_file": "corpus/m001_m099/m051.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          20,
+          1,
+          20,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          20,
+          1,
+          10,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P215",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P091",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          30,
+          1,
+          20,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-52A": {
+    "cisi_id": "M-52A",
+    "source_file": "corpus/m001_m099/m052.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          20,
+          1,
+          20,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P172",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P092",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P211",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P320",
+        "features": [
+          30,
+          1,
+          10,
+          3
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-53A": {
+    "cisi_id": "M-53A",
+    "source_file": "corpus/m001_m099/m053.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          10,
+          1,
+          30
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P126",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          4,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P076",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          8
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-54A": {
+    "cisi_id": "M-54A",
+    "source_file": "corpus/m001_m099/m054.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P051",
+        "features": [
+          30,
+          1,
+          20
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          20,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          20,
+          1,
+          10,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-55A": {
+    "cisi_id": "M-55A",
+    "source_file": "corpus/m001_m099/m055.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          10
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          20,
+          1,
+          50,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P215",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P275",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-56A": {
+    "cisi_id": "M-56A",
+    "source_file": "corpus/m001_m099/m056.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          40,
+          1,
+          30,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P382",
+        "features": [
+          10,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          50,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P281",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-57A": {
+    "cisi_id": "M-57A",
+    "source_file": "corpus/m001_m099/m057.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P051",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          20,
+          1,
+          40,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P258",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-58A": {
+    "cisi_id": "M-58A",
+    "source_file": "corpus/m001_m099/m058.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P215",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P210",
+        "features": [
+          0,
+          1,
+          0,
+          7
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-59A": {
+    "cisi_id": "M-59A",
+    "source_file": "corpus/m001_m099/m059.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P326",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P160",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-60A": {
+    "cisi_id": "M-60A",
+    "source_file": "corpus/m001_m099/m060.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P001",
+        "features": [
+          20,
+          1,
+          70,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          40
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-61A": {
+    "cisi_id": "M-61A",
+    "source_file": "corpus/m001_m099/m061.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          30,
+          1,
+          20,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P251",
+        "features": [
+          30,
+          1,
+          90,
+          1
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P221",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "sign": "P246",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-62A": {
+    "cisi_id": "M-62A",
+    "source_file": "corpus/m001_m099/m062.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P051",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P310",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P234",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-63A": {
+    "cisi_id": "M-63A",
+    "source_file": "corpus/m001_m099/m063.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P301",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-64A": {
+    "cisi_id": "M-64A",
+    "source_file": "corpus/m001_m099/m064.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P124",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-65A": {
+    "cisi_id": "M-65A",
+    "source_file": "corpus/m001_m099/m065.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P144",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P289",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-66A": {
+    "cisi_id": "M-66A",
+    "source_file": "corpus/m001_m099/m066.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P276",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P103",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P206",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P091",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-67A": {
+    "cisi_id": "M-67A",
+    "source_file": "corpus/m001_m099/m067.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P342",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P040",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P289",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P223",
+        "features": [
+          0,
+          2,
+          0,
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-68A": {
+    "cisi_id": "M-68A",
+    "source_file": "corpus/m001_m099/m068.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P194",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P326",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P160",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P260",
+        "features": [
+          0,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P047",
+        "features": [
+          0,
+          2,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-69A": {
+    "cisi_id": "M-69A",
+    "source_file": "corpus/m001_m099/m069.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          20,
+          1,
+          0,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-70A": {
+    "cisi_id": "M-70A",
+    "source_file": "corpus/m001_m099/m070.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P051",
+        "features": [
+          20,
+          1,
+          40
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          60,
+          1,
+          30,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-71A": {
+    "cisi_id": "M-71A",
+    "source_file": "corpus/m001_m099/m071.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P001",
+        "features": [
+          20,
+          1,
+          40,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P108",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P031",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P023",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-72A": {
+    "cisi_id": "M-72A",
+    "source_file": "corpus/m001_m099/m072.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P073",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P125",
+        "features": [
+          20,
+          1,
+          40,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-73A": {
+    "cisi_id": "M-73A",
+    "source_file": "corpus/m001_m099/m073.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P098",
+        "features": [
+          0,
+          1,
+          0,
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P181",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          20
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-74A": {
+    "cisi_id": "M-74A",
+    "source_file": "corpus/m001_m099/m074.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P280",
+        "features": [
+          30,
+          1,
+          10,
+          3
+        ]
+      },
+      {
+        "sign": "P289",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-75A": {
+    "cisi_id": "M-75A",
+    "source_file": "corpus/m001_m099/m075.json",
+    "description": "unicorn III seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P124",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-77A": {
+    "cisi_id": "M-77A",
+    "source_file": "corpus/m001_m099/m077.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P366",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-78A": {
+    "cisi_id": "M-78A",
+    "source_file": "corpus/m001_m099/m078.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P043",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P226",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-79A": {
+    "cisi_id": "M-79A",
+    "source_file": "corpus/m001_m099/m079.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          30,
+          1,
+          30,
+          1,
+          0,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "sign": "P012",
+        "features": [
+          10,
+          1,
+          20,
+          1
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          10,
+          1,
+          10,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P247",
+        "features": [
+          0,
+          2,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-80A": {
+    "cisi_id": "M-80A",
+    "source_file": "corpus/m001_m099/m080.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P004",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-81A": {
+    "cisi_id": "M-81A",
+    "source_file": "corpus/m001_m099/m081.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P301",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-82A": {
+    "cisi_id": "M-82A",
+    "source_file": "corpus/m001_m099/m082.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P053",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P082",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-83A": {
+    "cisi_id": "M-83A",
+    "source_file": "corpus/m001_m099/m083.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P128",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P180",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-84A": {
+    "cisi_id": "M-84A",
+    "source_file": "corpus/m001_m099/m084.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P335",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          40,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-85A": {
+    "cisi_id": "M-85A",
+    "source_file": "corpus/m001_m099/m085.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P251",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P070",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-86A": {
+    "cisi_id": "M-86A",
+    "source_file": "corpus/m001_m099/m086.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P310",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-87A": {
+    "cisi_id": "M-87A",
+    "source_file": "corpus/m001_m099/m087.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P098",
+        "features": [
+          0,
+          1,
+          0,
+          5,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P178",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P020",
+        "features": [
+          20,
+          1,
+          20
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-88A": {
+    "cisi_id": "M-88A",
+    "source_file": "corpus/m001_m099/m088.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P301",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P110",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          20,
+          1,
+          20,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-89A": {
+    "cisi_id": "M-89A",
+    "source_file": "corpus/m001_m099/m089.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P358",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P313",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-90A": {
+    "cisi_id": "M-90A",
+    "source_file": "corpus/m001_m099/m090.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P139",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P144",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-91A": {
+    "cisi_id": "M-91A",
+    "source_file": "corpus/m001_m099/m091.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P009",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P073",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P095",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-92A": {
+    "cisi_id": "M-92A",
+    "source_file": "corpus/m001_m099/m092.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P075",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P215",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P091",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P369",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P253",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-93A": {
+    "cisi_id": "M-93A",
+    "source_file": "corpus/m001_m099/m093.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P004",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P043",
+        "features": [
+          0,
+          1,
+          0,
+          7
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-94A": {
+    "cisi_id": "M-94A",
+    "source_file": "corpus/m001_m099/m094.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P276",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-95A": {
+    "cisi_id": "M-95A",
+    "source_file": "corpus/m001_m099/m095.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P040",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P342",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-96A": {
+    "cisi_id": "M-96A",
+    "source_file": "corpus/m001_m099/m096.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P004",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P124",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-97A": {
+    "cisi_id": "M-97A",
+    "source_file": "corpus/m001_m099/m097.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P004",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P188",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P073",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-98A": {
+    "cisi_id": "M-98A",
+    "source_file": "corpus/m001_m099/m098.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P288",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P127",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-99A": {
+    "cisi_id": "M-99A",
+    "source_file": "corpus/m001_m099/m099.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P353",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P038",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-100A": {
+    "cisi_id": "M-100A",
+    "source_file": "corpus/m100_m199/m100.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P073",
+        "features": [
+          50,
+          1,
+          20,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-101A": {
+    "cisi_id": "M-101A",
+    "source_file": "corpus/m100_m199/m101.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P210",
+        "features": [
+          0,
+          1,
+          0,
+          6
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P003",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-102A": {
+    "cisi_id": "M-102A",
+    "source_file": "corpus/m100_m199/m102.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P004",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P226",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-103A": {
+    "cisi_id": "M-103A",
+    "source_file": "corpus/m100_m199/m103.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P124",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-104A": {
+    "cisi_id": "M-104A",
+    "source_file": "corpus/m100_m199/m104.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P359",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-105A": {
+    "cisi_id": "M-105A",
+    "source_file": "corpus/m100_m199/m105.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          80,
+          1,
+          90,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          40,
+          1,
+          80,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          10,
+          1,
+          10,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P326",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-106A": {
+    "cisi_id": "M-106A",
+    "source_file": "corpus/m100_m199/m106.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          30,
+          1,
+          50,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          10,
+          1,
+          10,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          70
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-107A": {
+    "cisi_id": "M-107A",
+    "source_file": "corpus/m100_m199/m107.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P238",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P054",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P071",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-108A": {
+    "cisi_id": "M-108A",
+    "source_file": "corpus/m100_m199/m108.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P099",
+        "features": [
+          0,
+          1,
+          0,
+          5,
+          1
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P201",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P075",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-109A": {
+    "cisi_id": "M-109A",
+    "source_file": "corpus/m100_m199/m109.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P381",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          20,
+          1,
+          40
+        ]
+      },
+      {
+        "sign": "P092",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P084",
+        "features": [
+          0,
+          1,
+          0,
+          4,
+          3
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-110A": {
+    "cisi_id": "M-110A",
+    "source_file": "corpus/m100_m199/m110.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          50
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-111A": {
+    "cisi_id": "M-111A",
+    "source_file": "corpus/m100_m199/m111.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          40,
+          1,
+          70,
+          1,
+          0,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "sign": "P160",
+        "features": [
+          20,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P303",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-112A": {
+    "cisi_id": "M-112A",
+    "source_file": "corpus/m100_m199/m112.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P056",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P126",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P111",
+        "features": [
+          10,
+          1,
+          10,
+          1
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P285",
+        "features": [
+          20,
+          1,
+          60
+        ]
+      },
+      {
+        "sign": "P254",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-113A": {
+    "cisi_id": "M-113A",
+    "source_file": "corpus/m100_m199/m113.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P156",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-114A": {
+    "cisi_id": "M-114A",
+    "source_file": "corpus/m100_m199/m114.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P283",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          4,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P095",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-115A": {
+    "cisi_id": "M-115A",
+    "source_file": "corpus/m100_m199/m115.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P352",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P194",
+        "features": [
+          0,
+          1,
+          0,
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          4,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "sign": "P076",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          8
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-116A": {
+    "cisi_id": "M-116A",
+    "source_file": "corpus/m100_m199/m116.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          20,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P009",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P194",
+        "features": [
+          0,
+          1,
+          0,
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P139",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-117A": {
+    "cisi_id": "M-117A",
+    "source_file": "corpus/m100_m199/m117.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          30,
+          1,
+          50,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "sign": "P142",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-118A": {
+    "cisi_id": "M-118A",
+    "source_file": "corpus/m100_m199/m118.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          20,
+          1,
+          20,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P096",
+        "features": [
+          0,
+          1,
+          0,
+          5,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-119A": {
+    "cisi_id": "M-119A",
+    "source_file": "corpus/m100_m199/m119.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P001",
+        "features": [
+          10,
+          1,
+          40,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P309",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P195",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P035",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P270",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-120A": {
+    "cisi_id": "M-120A",
+    "source_file": "corpus/m100_m199/m120.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P009",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P288",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P044",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-121A": {
+    "cisi_id": "M-121A",
+    "source_file": "corpus/m100_m199/m121.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P355",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P075",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-122A": {
+    "cisi_id": "M-122A",
+    "source_file": "corpus/m100_m199/m122.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-123A": {
+    "cisi_id": "M-123A",
+    "source_file": "corpus/m100_m199/m123.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P098",
+        "features": [
+          0,
+          1,
+          0,
+          5,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P014",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P202",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P114",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-124A": {
+    "cisi_id": "M-124A",
+    "source_file": "corpus/m100_m199/m124.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P175",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-125A": {
+    "cisi_id": "M-125A",
+    "source_file": "corpus/m100_m199/m125.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          30
+        ]
+      },
+      {
+        "sign": "P144",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P108",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-126A": {
+    "cisi_id": "M-126A",
+    "source_file": "corpus/m100_m199/m126.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          10
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P234",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-127A": {
+    "cisi_id": "M-127A",
+    "source_file": "corpus/m100_m199/m127.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P238",
+        "features": [
+          10,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          20,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P194",
+        "features": [
+          30,
+          1,
+          20,
+          4,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-128A": {
+    "cisi_id": "M-128A",
+    "source_file": "corpus/m100_m199/m128.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P175",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P208",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-129A": {
+    "cisi_id": "M-129A",
+    "source_file": "corpus/m100_m199/m129.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P060",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P293",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-130A": {
+    "cisi_id": "M-130A",
+    "source_file": "corpus/m100_m199/m130.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P003",
+        "features": [
+          0,
+          1,
+          0,
+          4,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P032",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-131A": {
+    "cisi_id": "M-131A",
+    "source_file": "corpus/m100_m199/m131.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P276",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P355",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-132A": {
+    "cisi_id": "M-132A",
+    "source_file": "corpus/m100_m199/m132.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P004",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P226",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-133A": {
+    "cisi_id": "M-133A",
+    "source_file": "corpus/m100_m199/m133.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P301",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          30,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P073",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P369",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P174",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P110",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-134A": {
+    "cisi_id": "M-134A",
+    "source_file": "corpus/m100_m199/m134.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P390",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-135A": {
+    "cisi_id": "M-135A",
+    "source_file": "corpus/m100_m199/m135.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P316",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P144",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-136A": {
+    "cisi_id": "M-136A",
+    "source_file": "corpus/m100_m199/m136.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          10,
+          1,
+          20
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P126",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P144",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P177",
+        "features": [
+          0,
+          1,
+          0,
+          5,
+          1
+        ]
+      },
+      {
+        "sign": "P226",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-137A": {
+    "cisi_id": "M-137A",
+    "source_file": "corpus/m100_m199/m137.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P379",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-138A": {
+    "cisi_id": "M-138A",
+    "source_file": "corpus/m100_m199/m138.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P125",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-139A": {
+    "cisi_id": "M-139A",
+    "source_file": "corpus/m100_m199/m139.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P147",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P368",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P061",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P294",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-140A": {
+    "cisi_id": "M-140A",
+    "source_file": "corpus/m100_m199/m140.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P309",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P201",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P283",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P221",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-141A": {
+    "cisi_id": "M-141A",
+    "source_file": "corpus/m100_m199/m141.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          40
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          10
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-142A": {
+    "cisi_id": "M-142A",
+    "source_file": "corpus/m100_m199/m142.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P022",
+        "features": [
+          0,
+          1,
+          0,
+          6
+        ]
+      },
+      {
+        "sign": "P011",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-143A": {
+    "cisi_id": "M-143A",
+    "source_file": "corpus/m100_m199/m143.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P082",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P170",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-144A": {
+    "cisi_id": "M-144A",
+    "source_file": "corpus/m100_m199/m144.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P009",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P092",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-145A": {
+    "cisi_id": "M-145A",
+    "source_file": "corpus/m100_m199/m145.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P098",
+        "features": [
+          0,
+          1,
+          0,
+          8,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P031",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P384",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-146A": {
+    "cisi_id": "M-146A",
+    "source_file": "corpus/m100_m199/m146.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P073",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P160",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-147A": {
+    "cisi_id": "M-147A",
+    "source_file": "corpus/m100_m199/m147.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P051",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P221",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-148A": {
+    "cisi_id": "M-148A",
+    "source_file": "corpus/m100_m199/m148.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P231",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-149A": {
+    "cisi_id": "M-149A",
+    "source_file": "corpus/m100_m199/m149.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          10,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P283",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-150A": {
+    "cisi_id": "M-150A",
+    "source_file": "corpus/m100_m199/m150.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P368",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-151A": {
+    "cisi_id": "M-151A",
+    "source_file": "corpus/m100_m199/m151.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P201",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P393",
+        "features": [
+          0,
+          1,
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-152A": {
+    "cisi_id": "M-152A",
+    "source_file": "corpus/m100_m199/m152.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P096",
+        "features": [
+          0,
+          1,
+          0,
+          5,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-153A": {
+    "cisi_id": "M-153A",
+    "source_file": "corpus/m100_m199/m153.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P067",
+        "features": [
+          20,
+          1,
+          10,
+          0,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P026",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "sign": "P076",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          8
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-154A": {
+    "cisi_id": "M-154A",
+    "source_file": "corpus/m100_m199/m154.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          10,
+          1,
+          10,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P092",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P300",
+        "features": [
+          10,
+          1,
+          50
+        ]
+      },
+      {
+        "sign": "P182",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P265",
+        "features": [
+          0,
+          2,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-155A": {
+    "cisi_id": "M-155A",
+    "source_file": "corpus/m100_m199/m155.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          10,
+          1,
+          20,
+          1,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sign": "P194",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P144",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-157A": {
+    "cisi_id": "M-157A",
+    "source_file": "corpus/m100_m199/m157.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P154",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P355",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P075",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-158A": {
+    "cisi_id": "M-158A",
+    "source_file": "corpus/m100_m199/m158.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P126",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-159A": {
+    "cisi_id": "M-159A",
+    "source_file": "corpus/m100_m199/m159.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P136",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P166",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P290",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-160A": {
+    "cisi_id": "M-160A",
+    "source_file": "corpus/m100_m199/m160.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P001",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P048",
+        "features": [
+          0,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "sign": "P144",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-161A": {
+    "cisi_id": "M-161A",
+    "source_file": "corpus/m100_m199/m161.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "sign": "P268",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "sign": "P037",
+        "features": [
+          10,
+          1,
+          20
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-162A": {
+    "cisi_id": "M-162A",
+    "source_file": "corpus/m100_m199/m162.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P230",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P234",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-163A": {
+    "cisi_id": "M-163A",
+    "source_file": "corpus/m100_m199/m163.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          20
+        ]
+      },
+      {
+        "sign": "P092",
+        "features": [
+          0,
+          1,
+          0,
+          6
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-164A": {
+    "cisi_id": "M-164A",
+    "source_file": "corpus/m100_m199/m164.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P031",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P204",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-165A": {
+    "cisi_id": "M-165A",
+    "source_file": "corpus/m100_m199/m165.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P332",
+        "features": [
+          10,
+          1,
+          10,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P076",
+        "features": [
+          0,
+          2,
+          0,
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-166A": {
+    "cisi_id": "M-166A",
+    "source_file": "corpus/m100_m199/m166.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P349",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P062",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          10,
+          1,
+          50,
+          3,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-167A": {
+    "cisi_id": "M-167A",
+    "source_file": "corpus/m100_m199/m167.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          50,
+          1,
+          80,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          60
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          30,
+          1,
+          30,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-169A": {
+    "cisi_id": "M-169A",
+    "source_file": "corpus/m100_m199/m169.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P289",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P127",
+        "features": [
+          10,
+          1,
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          20
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-170A": {
+    "cisi_id": "M-170A",
+    "source_file": "corpus/m100_m199/m170.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P175",
+        "features": [
+          30,
+          1,
+          10
+        ]
+      },
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P204",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P114",
+        "features": [
+          0,
+          1,
+          20,
+          1
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P325",
+        "features": [
+          10,
+          1,
+          20,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          30,
+          1,
+          20,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-171A": {
+    "cisi_id": "M-171A",
+    "source_file": "corpus/m100_m199/m171.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P204",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P175",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          20,
+          1,
+          20,
+          1
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P256",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-172A": {
+    "cisi_id": "M-172A",
+    "source_file": "corpus/m100_m199/m172.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "sign": "P128",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P121",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P117",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P355",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-173A": {
+    "cisi_id": "M-173A",
+    "source_file": "corpus/m100_m199/m173.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P110",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P160",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P303",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P364",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-174A": {
+    "cisi_id": "M-174A",
+    "source_file": "corpus/m100_m199/m174.json",
+    "description": "unicorn IV seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          20,
+          1,
+          20,
+          1,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P175",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P050",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P145",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P378",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-175A": {
+    "cisi_id": "M-175A",
+    "source_file": "corpus/m100_m199/m175.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          70
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          50,
+          1,
+          80,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-176A": {
+    "cisi_id": "M-176A",
+    "source_file": "corpus/m100_m199/m176.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P000",
+        "features": [
+          0,
+          1,
+          0,
+          40
+        ]
+      },
+      {
+        "sign": "P255",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-177A": {
+    "cisi_id": "M-177A",
+    "source_file": "corpus/m100_m199/m177.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P385",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-178A": {
+    "cisi_id": "M-178A",
+    "source_file": "corpus/m100_m199/m178.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P126",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-179A": {
+    "cisi_id": "M-179A",
+    "source_file": "corpus/m100_m199/m179.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P086",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P123",
+        "features": [
+          0,
+          1,
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-180A": {
+    "cisi_id": "M-180A",
+    "source_file": "corpus/m100_m199/m180.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          110,
+          1,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P265",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-181A": {
+    "cisi_id": "M-181A",
+    "source_file": "corpus/m100_m199/m181.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P193",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P122",
+        "features": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P207",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-182A": {
+    "cisi_id": "M-182A",
+    "source_file": "corpus/m100_m199/m182.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P095",
+        "features": [
+          0,
+          1,
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-183A": {
+    "cisi_id": "M-183A",
+    "source_file": "corpus/m100_m199/m183.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P217",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P058",
+        "features": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "sign": "P120",
+        "features": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "sign": "P205",
+        "features": [
+          0,
+          1,
+          0,
+          3,
+          4,
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "MAYIG:M-184A": {
+    "cisi_id": "M-184A",
+    "source_file": "corpus/m100_m199/m184.json",
+    "description": "unicorn V seal",
+    "graphemes": [
+      {
+        "sign": "P013",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P324",
+        "features": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "sign": "P010",
+        "features": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sign": "P359",
+        "features": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  }
+}

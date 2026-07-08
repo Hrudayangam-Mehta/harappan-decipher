@@ -1,0 +1,20 @@
+parsed table DECIPHERMENT         rows=6 cols=['USERNAME', 'SEALID', 'TRANSLITERATION']
+parsed table FEATURE              rows=25 cols=['QUALITYID', 'QUALITY']
+parsed table GLYPH                rows=700 cols=['GLYPHID', 'UNICODE']
+parsed table GLYPHSEQUENCE        rows=11280 cols=['SEALID', 'GLYPHID', 'IDX']
+parsed table GLYPHSIMILARITY      rows=69 cols=['GLYPHID1', 'GLYPHID2']
+parsed table ICONOGRAPHY          rows=1622 cols=['SEALID', 'DESCRIPTION']
+parsed table ICONOGRAPHYFEATURES  rows=2543 cols=['SEALID', 'QUALITYID']
+parsed table INSCRIPTION          rows=2543 cols=['SEALID', 'ISCOMPLETE', 'DIRECTION']
+parsed table SEAL                 rows=2543 cols=['SEALID', 'SITEID', 'MATERIAL', 'CISI', 'MUSEUM', 'WIDTH', 'HEIGHT', 'THICKNESS']
+parsed table SITE                 rows=52 cols=['SITEID', 'NAME']
+parsed table SURVEY               rows=10 cols=['SURVID', 'NAME']
+parsed table USER                 rows=10 cols=['USERNAME', 'PASSWORD', 'EMAIL', 'BODY', 'HEADER', 'USERTYPE']
+parsed table WORKSON              rows=7 cols=['USERNAME', 'SURVID', 'SEALID']
+lipi verification: 2453/2543 seals match exactly (rate=0.9646)
+records=2543 records_with_text=2543 unique_signs(non-zero)=591
+similarity_pairs=69 iconography_rows=2543 concordance_rows=2375
+ANOMALY: SITE "Unknown" (SI22) mapped to empty Find_Spot for 12 seals
+ANOMALY: motif codes without legend mapping (kept as other:<code>): {'Bull1': 170, 'Bull1:J': 168, 'Bull1:II': 14, 'Goat:1': 1, 'Bull1:O': 3, 'Goat:4': 4, 'Goat:3': 3, 'Bull1:W': 323, 'Bull1:V': 12, 'Bull1:I': 107, 'Bull1:S': 139, 'Bull1:L': 41, 'Bull1:U': 26, 'Bull1:X': 11, 'Goat:2': 2, 'Bull1:T': 5, 'Goat:6': 2, 'Goat:8': 4, 'Goat:7': 1}
+ANOMALY: GLYPHID 0 ('<br>' in GLYPH) conflates lipi's '/' line separator and '000' illegible marker; emitted uniformly as G000 marker token
+ANOMALY: Gavi mapped to rhinoceros per the website's own legend (usefulMaps.js); note Gavi usually denotes gharial in Wells-style codes

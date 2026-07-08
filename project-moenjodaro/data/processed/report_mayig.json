@@ -1,0 +1,34 @@
+{
+  "source": "mayig",
+  "records": 179,
+  "records_with_text": 179,
+  "unique_signs": 182,
+  "fields_populated": {
+    "Artifact_ID": 179,
+    "Corpus_Source": 179,
+    "Find_Spot": 179,
+    "Site_Region": 0,
+    "Object_Type": 179,
+    "Material": 0,
+    "Image_URL": 0,
+    "Image_License": 0,
+    "Sign_Sequence_Original": 179,
+    "Sign_Sequence_Normalized": 179,
+    "Canonical_Sign_Sequence": 0,
+    "Sign_System": 179,
+    "Reading_Direction": 179,
+    "Motif_Class": 179,
+    "Stroke_Mark_Count": 179,
+    "Date_BCE_Start": 0,
+    "Date_BCE_End": 0,
+    "Damage_Level": 0,
+    "Inscription_Length": 179,
+    "Duplicate_Of": 0,
+    "Record_Confidence": 179
+  },
+  "anomalies": [
+    "corpus/m001_m099/m004.json:M-4A: grapheme P205 damage feature 1410 > 100 (likely typo); preserved verbatim in features sidecar",
+    "corpus/m100_m199/m180.json:M-180A: grapheme P324 damage feature 110 > 100 (likely typo); preserved verbatim in features sidecar"
+  ],
+  "access_blocked": []
+}

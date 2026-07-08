@@ -1,0 +1,79 @@
+agent_ssc.log — SSC corpus parse (2026-07-08)
+================================================
+
+SOURCE
+  data/raw/SSC/inscriptions/: 15 extracted_script_<a>-<b>.csv segments,
+  valid.csv (3,086 rows), Scrape.ipynb, "Combine and extract.ipynb".
+
+PROVENANCE (from notebook code cells)
+  Scrape.ipynb POSTs to https://www.indus.epigraphica.de/icitview.php with
+  data={idicit: <n>} for n in 1..5000, behind HTTP basic auth (icit/seal123),
+  and parses the second HTML table with pandas.read_html. This is the ICIT
+  database (Interactive Corpus of Indus Texts, Wells & Fuls). The idicit loop
+  variable was NOT saved: the unnamed first column in the segment CSVs is only
+  the row index inside each scraped HTML table (odd values 1,3,5,...), so no
+  source-native artifact ID survives. Artifact_ID therefore assigned
+  positionally: SSC:<segment>:<rownum> (1-based within each segment file).
+  "Combine and extract.ipynb" concatenates the segments and writes valid.csv
+  as the filter complete=='Y' AND direction in {R/L, L/R}. Recomputing that
+  filter over the segments yields exactly 3,086 rows == valid.csv, confirming
+  valid.csv is derived; the segment files were parsed as the authoritative raw
+  data (5,319 rows total).
+
+PARSER
+  scripts/parse_ssc.py  (venv python, pandas + stdlib)
+
+OUTPUTS
+  data/processed/source_ssc.csv          5,319 records, 21 canonical columns
+  data/processed/sidecar_ssc_signs.csv   702 sign inventory rows (G codes)
+  data/processed/report_ssc.json         parser report
+
+MAPPING DECISIONS
+  - class -> Object_Type verbatim (SS, SC, MS, UC, PP, ??, ...): ICIT class codes.
+  - text -> Sign_Sequence_Original verbatim (incl. +, [, ] edge markers).
+  - Normalized: 3-digit tokens -> G### (G000 kept per schema); marker 999
+    (excluded from source's own 'signs' count; 6 rows) -> '?' token; line
+    separator '/' -> ' / ' join per schema; edge markers +/[/] stripped from
+    normalized only.
+  - Sign_System = G (ICIT numeric glyph codes).
+  - direction -> Reading_Direction as stated: R/L, L/R kept; 'R/l' (2 rows)
+    case-normalized to R/L; blank (969) -> unknown; T/B (16) and BUS (10)
+    kept verbatim as stated by source (outside schema enum; flagged).
+  - complete (Y/N/?) has no object-condition vocabulary -> Damage_Level empty;
+    Record_Confidence = 0.5*c + 0.3*0.5 + 0.2*0 with c: Y=1, N=0, ?=0.5
+    -> 0.65 (3,552 rows), 0.15 (1,200), 0.40 (567).
+  - images column empty for ALL rows -> Image_URL empty (no image URLs exist).
+  - alignment / 'sign height' columns: no canonical column, not carried over.
+  - Find_Spot, Site_Region, Material, Motif_Class, dates, Duplicate_Of: not in
+    source -> empty (nothing invented).
+
+VERIFICATION
+  - Output reloads: 5,319 rows x 21 columns, column names/order match
+    CANONICAL_SCHEMA.md exactly.
+  - Inscription_Length recomputed from normalized column: 0 mismatches.
+  - Source 'signs' count vs token count: 6 mismatches, all rows containing
+    the 999 marker (source excludes it; we keep it as '?', length +1).
+  - Multi-line: 116 rows (111 with lines=2, 5 with lines=3) — '/' count in
+    text matches lines-1 exactly; joined with ' / '.
+  - Sign sidecar total frequency 19,006 = 19,012 3-digit tokens - 6 markers.
+
+LIPI COMPARISON (same corpus?)
+  lipi (data/raw/lipi/src/assets/data/inscriptions.csv, 5,679 rows) uses the
+  identical ICIT text encoding (+410-017+) and class codes. Verbatim text
+  set intersection: 3,362 / 3,537 unique SSC texts (95.1%) appear in lipi's
+  text column; at row level 5,135 / 5,319 SSC rows (96.5%). lipi has 3,746
+  unique texts, 384 of which are absent from SSC. Conclusion: SSC is an
+  independent (partial, metadata-poor) scrape of the same ICIT corpus that
+  lipi already contains at a richer processing stage (lipi adds site, region,
+  material, condition, CISI ids). SSC adds essentially no new canonical
+  information; treat as a duplicate corpus for merge purposes.
+
+ANOMALIES
+  - No source-native IDs (idicit not persisted by scraper).
+  - 1,252 rows with broken-edge markers [ / ] in text.
+  - T/B and BUS direction values outside schema enum (kept verbatim).
+  - extracted_script_4500-5000.csv has only 7 data rows (ICIT ids sparse there).
+
+ACCESS
+  Original source requires HTTP basic auth (credentials icit/seal123 embedded
+  in Scrape.ipynb). Data already scraped locally, so nothing blocked.

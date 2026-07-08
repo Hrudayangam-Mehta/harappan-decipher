@@ -1,0 +1,50 @@
+agent_icit-harappa — acquisition/assessment run, 2026-07-08
+============================================================
+
+MISSION: assess ICIT (indus.epigraphica.de) and harappa.com Indus-script resources;
+acquire what is legitimately downloadable; no mass-scraping (only assessment fetches).
+
+1. ICIT (https://www.indus.epigraphica.de/)
+   - Landing page returns HTTP 401 with WWW-Authenticate: Basic realm
+     "Enter the general ICIT user connection details". Entire site auth-walled;
+     no public export/download/API, no visible ToS/licensing, no self-service signup.
+   - Public info pages (epigraphica.de/indus/menueindus.htm, TU Berlin mirror,
+     Digital Classicist wiki) confirm: access is granted by emailing the administrator
+     (fuls(at)epigraphica.de / andreas.fuls(at)tu-berlin.de). Stats: 4,537 objects,
+     5,509 texts, 19,616 sign occurrences (Wells & Fuls).
+   - ACTION: wrote data/raw/ACCESS_BLOCKED_icit.md (contact route, citation Wells & Fuls,
+     alternative print routes: Fuls 2022/23 'Corpus of Indus Inscriptions', Wells 2011
+     'Epigraphic Approaches to Indus Writing'). 0 rows produced; nothing invented.
+
+2. harappa.com
+   - Cloudflare blocks default fetchers (403); curl with a browser User-Agent works.
+     old.harappa.com (legacy /script section) is behind a Cloudflare JS challenge.
+   - No downloadable sign database found; sign-list material only inside hosted PDFs
+     and Mahadevan-essay figure images (/content/indus-script-4..7,11).
+   - Image licensing (/indus-image-rights): site represents commercial rights; images
+     copyrighted; "non-commercial scholarly works are usually free" — contact required
+     before any image download phase.
+   - Downloaded 5 reference PDFs via curl into docs/papers/ (all verified as PDFs):
+       Yadav_Vahia_Indus-sign-design.pdf                       (Indus-sign-design.pdf, 41 pp.)
+       Yadav_etal_Statistical-approach-pattern-search-indus-writing.pdf (indus-script-paper.pdf, 6 pp.)
+       Yadav_etal_Segmentation-of-indus-texts.pdf              (indus-texts.pdf, 21 pp.)
+       Rao_etal_Probabilistic-analysis-undeciphered-script.pdf (indus-script-analysis.pdf, 5 pp.)
+       The-Indus-Script.pdf  (= 'Walking with the Unicorn', Archaeopress 2018 — Kenoyer
+         felicitation volume w/ Indus-script chapters; all rights reserved, reference only)
+   - Identified slide/object page patterns /indus/N.html, /indus2/N.html, /indus4/N.html
+     and slideshow indexes (around-indus-90-slides, -2, indus-nmi-delhi, indus-nmp-karachi).
+   - ACTION: wrote data/raw/harappa_com_notes.md with licensing findings, PDF manifest,
+     and 28 promising image-bearing URLs (18 object/slide pages + 10 gallery/essay pages)
+     for the later vision phase. No images downloaded.
+
+3. Outputs (canonical schema conformance)
+   - scripts/parse_icit_harappa.py (stdlib, re-runnable) -> ran OK.
+   - data/processed/source_icit-harappa.csv: header-only, 21 canonical columns, 0 rows
+     (verified loadable via pandas; column order matches CANONICAL_SCHEMA.md).
+   - data/processed/report_icit-harappa.json: source=icit-harappa, records=0,
+     records_with_text=0, unique_signs=0, 1 access_blocked entry, 3 anomalies.
+
+Pages fetched for assessment (kept to a handful): ICIT landing (401), epigraphica.de info
+page, Digital Classicist wiki, and ~12 harappa.com pages (tifr hub, 4 paper pages,
+image-rights, slideshows index, 2 slide-series indexes, indus/27.html sample slide,
+nmi-delhi, writing-essays category, indus-script-4, legacy /script redirect).

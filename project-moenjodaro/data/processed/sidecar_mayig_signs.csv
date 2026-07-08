@@ -1,0 +1,183 @@
+Sign_ID,Sign_System,Description,Unicode_Or_Image,Frequency
+P000,P,Represents a section of significant damage or lost material,,19
+P001,P,"Person carrying two burdens, ",,4
+P003,P,"Person carrying two burdens, triangle or diamond for a head",,2
+P004,P,"Person carrying two burdens, jar handles for a head",,6
+P007,P,Person with flag for a head,,1
+P009,P,Person with three heads,,5
+P010,P,"Person with three heads, bracketed by right parentheses",,1
+P011,P,Person with round breasts and one raised arm,,10
+P012,P,Person with an extra raised arm,,1
+P013,P,"Person with two arms and two legs, ",,9
+P014,P,"Person with two arms and two legs, small vertical stroke between legs",,1
+P020,P,Person with a half-height caret coming off the right foot,,1
+P022,P,Person with pitchfork head across waist,,1
+P023,P,Person with short stick,,1
+P026,P,Person with pitchfork,,2
+P031,P,Person with staff,,3
+P032,P,"Person with staff, caged by four small vertical strokes",,1
+P035,P,Person with bow and arrow,,4
+P037,P,Person with triangular 'pincer',,1
+P038,P,Person with diamond connected to the right,,1
+P040,P,Person with U,,2
+P041,P,"Person with U with vertical stroke inserted, stroke has a small dot at the bottom",,1
+P043,P,Deer facing to the right (see also P303),,2
+P044,P,Deer facing to the left,,1
+P047,P,"Vertical line with rounded and hatched decoration at the middle, capped by a caret hat",,1
+P048,P,"Fish with no arms, caret hat, diagonal hatching throughout",,1
+P050,P,Fish with no other decoration,,32
+P051,P,Fish with four small vertical strokes around the four corners,,5
+P053,P,"Simple fish inside parentheses, with a small tooth coming off the top right or the right paren",,1
+P054,P,Simple fish and bird inside parentheses,,1
+P056,P,Fish with a small vertical stroke in the body,,9
+P058,P,Fish with a horizontal line through body,,15
+P060,P,Fish with a caret shaped hat,,20
+P061,P,"Fish with a caret shaped hat, caged by four small vertical strokes",,1
+P062,P,Fish with extra whiskers on cheeks,,21
+P065,P,Fish with bird wings and a three feather tail,,1
+P067,P,Large left and right parentheses surrounding an upward-pointing bird with no wings,,3
+P070,P,Upward-pointing bird with wings,,1
+P071,P,Leftward-pointing bird with vertical tail,,1
+P073,P,Unknown asymmetric animal? Perhaps a fish with asymmetric fins and legs?,,8
+P075,P,"Leaf with 'pincers' coming off the right, possibly with small stroke legs off top and bottom of leaf",,4
+P076,P,"Squashed spider, with right two legs slightly more away from the body",,6
+P082,P,"Two stacked leaves, two inverted caret legs on each leaf, and wings pointing away from each other on each leaf",,2
+P083,P,"Two stacked leaves, with lines coming away on the right of each leaf",,1
+P084,P,"Oval with several short strokes coming off the bottom, and a very small tree-like shape at the top.",,1
+P086,P,Simple tree with branches at the top,,35
+P089,P,Three pronged tree with caret hat,,1
+P091,P,"Horizontal line with multiple lines out the top, lines or U out the bottom",,5
+P092,P,Pitchfork with tines,,6
+P094,P,"Pitckfork with two vertical tines on ends, one triangular tine in the middle",,1
+P095,P,Pitckfork with two stacked heads,,4
+P096,P,"U where one arm has a double headed pitchfork, the other is a tree symbol",,3
+P098,P,Vertical line with small horizontal lines coming off one side across the entire height,,4
+P099,P,Vertical line with small horizontal lines crossing it across the entire height,,1
+P103,P,"Plant curving left, small leaf at top, larger leaf at middle forming two leaves on either side of stem",,3
+P108,P,"The 'garlic' motif. Vertical stroke, broken by a circle with a dot in it",,5
+P110,P,"Upside-down heart symbol with horizontal hatching, with vertical stroke coming from bottom of heart. Heart has two small decorations coming off the top center",,3
+P111,P,"Upside-down heart symbol, with vertical stroke coming from bottom of heart",,2
+P114,P,"A single vertical line, with two person arms; head may be circle or continuation of line",,3
+P117,P,Flowering plant with three stems that meet at the bottom,,2
+P120,P,"A single small vertical line, then another vertical line with the bottom half slanting under the first line (like a Japanese 'ri' character).",,22
+P121,P,"Simple, half-height vertical stroke",,10
+P122,P,Two adjacent half-height simple vertical strokes,,76
+P123,P,Three adjacent half-height simple vertical strokes,,13
+P124,P,Four adjacent half-height simple vertical strokes,,4
+P125,P,Five simple vertical strokes,,4
+P126,P,Six short vertical strokes,,6
+P127,P,Seven short vertical strokes,,4
+P128,P,Eight short vertical strokes,,2
+P136,P,"Seven short vertical strokes, bracketed by parentheses",,1
+P139,P,Two small vertical strokes over one small vertical stroke,,4
+P142,P,"Four small vertical strokes above the same, above the same",,4
+P144,P,One full-height vertical stroke,,8
+P145,P,Two adjacent full-height vertical strokes,,27
+P147,P,Three adjacent full-height vertical strokes,,14
+P151,P,Five adjacent simple tall vertical strokes,,2
+P154,P,Right parenthesis (perhaps with a backward curve at the bottom),,14
+P156,P,"Right parenthesis with small, slightly inward-and-downward horizontal line from middle",,1
+P160,P,Right parenthesis with small leaf at middle,,6
+P166,P,"Left parenthesis with small semicircle against the very middle, diagonal line extending past the paren from the bottom of the semicircle",,1
+P170,P,"Left parenthesis with small semicircle against the very middle, caret extending from top of semicircle",,1
+P172,P,Two slightly nested right parentheses,,2
+P174,P,Right parenthesis next to left parenthesis,,3
+P175,P,Right parenthesis drawn in outline,,7
+P177,P,Many slightly nested right parentheses,,1
+P178,P,"Right facing bow, i.e. a vertical stroke with a right-parenthesis fully attached on the right",,1
+P180,P,"Leaf, small perpendicular strokes radiating from the top. Surrounded by a capital Gamma",,1
+P181,P,"Lyre, or a left parenthesis with multiple vertical lines inside",,1
+P182,P,Bow and arrow,,2
+P186,P,"A with right leg only partially formed, possibly with pitchfork foot on right",,2
+P188,P,"Vertical line with diagonal going down from top right, diagonal going up from bottom left",,2
+P193,P,"Person sitting with bent knees, no small tangent lines coming off the back",,1
+P194,P,"Person sitting with bent knees, four small tangent lines coming off the back",,8
+P195,P,"Tall caret drawn in outline, with hatching throughout",,1
+P197,P,"Tall caret drawn in outline, with diamond inscribed at the point",,1
+P201,P,Vertical stroke with a small slightly downward horizontal stroke at the left middle,,5
+P202,P,Vertical stroke with a triangular wing attached near the middle,,11
+P204,P,"Simple lambda but reversed horizontally, and the leg may not be quite connected to the long stem",,4
+P205,P,"Prismed light rays, with opposite slanting on top vs bottom, more rays on bottom",,10
+P206,P,"Prismed lines like P205, but with a decoration on top. Possibly with an up and down caret attached at top right",,1
+P207,P,"Tall triangle with no decoration, either isocolese or more horn-shaped",,1
+P208,P,"Tall triangle with vertical divider, either isocolese or more horn-shaped",,1
+P210,P,Tall isoceles triangle with horizontal stripes,,5
+P211,P,"Horizontally striped isocolese triange, with serifed T on top",,1
+P215,P,"Three tall, thin isoceles triangles",,6
+P217,P,Isocolese triangle on top of vertical line (arrow? spear?),,18
+P221,P,"Three triangles, one large isocoles pointing right on left, two small on right, all linked at the point of the left triangle",,5
+P223,P,"Three triangles, one large isocoles pointing right on left, two small on right, all linked at the point of the left triangle, with a small tree growing from the lower right",,1
+P226,P,"Bowtie with another left-pointing triangle attached on the right, hatching throughout",,4
+P228,P,"X with left points connected by vertical line, with another such X underneath, and a vertical bar connecting the cross-point of the two X's",,1
+P230,P,"The 'pincer' motif. Right-pointing isocoles triangle on left, left-pointing isosceles triangle on right, with small part of right line removed in middle",,23
+P231,P,"The 'pincer' motif, with vertical stroke through the middle point",,1
+P232,P,"Right-pointing isocoles triangle on left, left-pointing isosceles triangle on right, with small part of right line removed in middle. Two leaves coming out of the connecting point.",,1
+P234,P,"Left-pointing isocoles triangle on right, right-pointing isosceles triangle on left, with small part of left line removed in middle.",,3
+P237,P,"X with vertical connection on left two tips, right tips both have a slight vertical line toward each other, and three lines off the tip away from each other",,1
+P238,P,"X with vertical connection on left two tips, right tips both have a slight vertical line toward each other, and three lines off the tip away from each other. Line with three downward lines coming off left",,3
+P246,P,"X with two vertical strokes through it, caged by 4 short pairs of vertical lines",,1
+P247,P,"X with two vertical strokes through it, caged by inverted parentheses",,1
+P251,P,"An X on top of a vertical stroke, with a decorated triangle hanging off the upper right",,2
+P253,P,"An X near the top of a vertical stroke, with a caret hat",,1
+P254,P,Two or more crossed lines (line an X or *) with small perpendicular decorations (ovals? lines) at each tip,,1
+P255,P,"Two nested greater-than symbols, touching two nested less-than symbols",,1
+P256,P,An X but drawn in outline,,12
+P258,P,"An X but drawn in outline, with tree stemming from bottom right corner",,1
+P260,P,"An octothorpe, possibly rotated 45 degrees (see similarity with P359)",,1
+P265,P,"Tall rectangle with vertical full height bar inside, and a horizontal bar across the left or right area",,2
+P268,P,A grid of x by y cells,,11
+P270,P,"Rectangle, taller than wide, with vertical strokes for teeth inside on top and bottom",,5
+P272,P,Trapezoid with inner rectangle,,1
+P275,P,"Square in middle, possibly with horizontal lines across, and lines coming from top and bottom",,3
+P276,P,Square at bottom with vertical bar coming off top middle,,6
+P280,P,"Box with vertical stroke off top center, horizontal striping",,1
+P281,P,Vertical line with two small boxes attached to the top,,1
+P283,P,"Rectangle, but with bottom line missing, and bottom-half of left line missing (like backward greek capital gamma with a prominent serif)",,3
+P285,P,"Trapezoid with no bottom line, bird-foot in bottom",,1
+P288,P,"Trapezoid with no bottom line, two short outward perpendiculars off bottom left and right and from top center, bird-foot in bottom",,3
+P289,P,"Trapezoid with no bottom line, small box resting on the top middle",,4
+P290,P,"Tall table. Underside has a horizontal line enclosing the top part of the underside, with vertical hatches inside. Small box on top of the table.",,1
+P293,P,"Large 'H', possibly with top points connected by horizontal bar",,1
+P294,P,"Large 'H', possibly with top points connected by horizontal bar. Table for a hat.",,1
+P296,P,"Two long vertical strokes, connected by multiple horizontal lines",,1
+P300,P,"Two narrow vertical lines, three diagonals connecting them. Tail coming horizontally off top, right edge has a thin triangle sharing part of the edge",,1
+P301,P,"Small box with horizontal hatching, vertical lines coming from top left and bottom right corners",,6
+P303,P,"H with two horizontal bars across the middle, with vertical lines dropping down from the crossbar",,3
+P307,P,"Box with open top, diagonal line coming off top right and outward. Bottom has a small rect with vertical lines",,1
+P309,P,"M with the bottom of the legs connected by horizontal lines, and vertical line decoration",,3
+P310,P,Simple U with no other decoration,,2
+P311,P,U with two small vertical strokes inside the top,,1
+P313,P,U with several small strokes off the bottom,,1
+P316,P,U with a long vertical stroke inserted into the gap of U,,19
+P320,P,"A cat's paw perhaps, two vertical strokes on each side, and four fingers, with fingers on one side a little shorter than the other",,2
+P324,P,Classic jar symbol with two horizontal handles at the top of each arm pointed outward,,99
+P325,P,"Classic jar symbol with two horizontal handles at the top of each arm pointed outward, single small vertical stroke inside mouth of jar",,14
+P326,P,"Classic jar symbol with two horizontal handles at the top of each arm pointed outward, two small vertical strokes inside mouth of jar",,3
+P327,P,"Classic jar symbol with two horizontal handles at the top of each arm pointed outward, three small vertical strokes in mouth",,1
+P332,P,U with decorated branching at top,,11
+P335,P,"U with trifurcations at the tips, with full height vertical stroke on left, connected together with horizontal stroke",,1
+P341,P,"Four rounded lines going upward, curving into each other at top, with a caret hat above all, and two diagonal strokes across the four lines",,1
+P342,P,"A left and right paren connected only at the top, with the left paren swooping upward into the center from the bottom",,2
+P346,P,Capital 'T' with a small leaf oriented vertically attached to both sides of the top bar,,1
+P349,P,"Two vertical leaves, slightly overlapping",,10
+P350,P,"Two overlapping leaves, bracketed by two small stacked vertical lines on each side",,1
+P352,P,"Two overlapping leaves with diagonal hatches across the three midsections, possibly with a cage of small vertical strokes",,2
+P353,P,"Three stacked leaves, possibly with vertical stroke through the center",,2
+P355,P,"Simple leaf or diamond, possibly rotated 45 degrees",,4
+P358,P,Leaf with small strokes coming out diagonally on all four diagonals,,2
+P359,P,Diamond with two perpendiculars coming off each edge (see similarity with P260),,2
+P360,P,"Leaf on vertical line, with sun rays coming out from the top",,1
+P364,P,Leaf with tree at bottom,,17
+P366,P,Leaf with small vertical stroke inside,,1
+P368,P,Leaf with small dot inside,,2
+P369,P,Leaf with small square hatched decoration inside,,3
+P372,P,Leaf with diagonal-stroke central decoration,,1
+P378,P,Wheel with 6 spokes with even angles,,17
+P379,P,"Wheel with 6 spokes with even angles, two tall vertical strokes on left, all caged by four small vertical strokes",,1
+P381,P,"Diamond with gridding, each grid cell has a small stroke in it",,1
+P382,P,Diamond with four small diamonds at each vertex,,1
+P384,P,"Diamond with four small diamonds at each vertex, and a wagon wheel in the center",,2
+P385,P,Diamond or leaf shape with a small diamond attached to the top,,35
+P386,P,"Diamond or leaf shape directly above another, with small diamonds inside each at the center",,1
+P390,P,"Diamond with small diamond at top (and maybe even smaller diamond on right), small diamond at top has decoration off the bottom",,2
+P393,P,"Diamond with small diamond in top vertex, multiple trees off top right edge",,1
