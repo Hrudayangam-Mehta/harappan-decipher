@@ -1,5 +1,24 @@
 # RESEARCH LOG — Project Moenjodaro
 
+## 2026-07-08 — Session 2: Phase 5 + decipherments + Phase 6 launch
+
+### Phase 5a (analysis_phase5.py → phase5_patterns.json)
+- Decomposition: numerals = 21.9% of all tokens; [num][fish] +28% after DC-1 decomposition.
+- Register algebra: 215 adjacent composites, (2,2)×70 modal; S→L order 77% adjacent vs 65% separated (H2 ✓).
+- Doublets: 10 near-duplicate pairs differ ONLY in quantity (3↔4, 1↔2, 2↔3, 2↔crescent) — receipts.
+- H1 additive-numerals: composite 8/9 spellings (20) > single-sign (14) ✓ weak.
+- H3 office-mark site exclusivity: NEGATIVE — headers are universal categories w/ regional taste; A8 downgraded.
+- H4: G400 comb = tablet-specific closer (20.5% vs 2.7% seals, 7.6×); jar universal ✓.
+- H5: duplicates concentrate in tablets ✓. MDL: 8.1% bigram compression gain over shuffle.
+
+### decipherments/ (NEW — user-requested)
+- generate_decipherments.py: functional readings for all 3,593 working texts, 78.4% mean
+  token coverage, 86-gloss lexicon, ZERO phonetic assumptions, A1–A12 manifest with falsifiers.
+- Showcase: accounting tablets (`2₂ 1₁ TWENTY? 1₂ RECEIVED`), ledger lines (`2 FISH 2 FISH 2`),
+  cross-site same-template office-headed entitlements. Tier: EXPERIMENTAL throughout.
+
+### Phase 6 workflow launched (wf_90dad1f3-561): website + Mahadevan integration + rebus test.
+
 ## 2026-07-08 — Session 1 (continued): Phases 2–3
 
 ### Phase 3 battery (reports/structural_analysis.md)

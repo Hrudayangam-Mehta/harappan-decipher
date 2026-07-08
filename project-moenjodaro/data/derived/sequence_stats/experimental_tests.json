@@ -1,0 +1,189 @@
+{
+ "H1_additive": {
+  "single_sign_8_G018": 7,
+  "single_sign_9_G019": 7,
+  "composite_2+6s": 13,
+  "composite_2+7s": 7,
+  "verdict": "SUPPORTED"
+ },
+ "H2_order_rigidity": {
+  "adjacent": {
+   "S->L": 101,
+   "L->S": 31
+  },
+  "separated": {
+   "S->L": 125,
+   "L->S": 67
+  },
+  "S_before_L_share_adjacent": 0.765,
+  "S_before_L_share_separated": 0.651,
+  "verdict": "SUPPORTED"
+ },
+ "H3_site_exclusivity": {
+  "G817": {
+   "per_mille_by_site": {
+    "Mohenjo-daro": 12.61,
+    "Harappa": 12.64,
+    "Dholavira": 14.95,
+    "Lothal": 8.04,
+    "Kalibangan": 13.03,
+    "Chanhu-daro": 30.3
+   },
+   "chi2": 7.1,
+   "p": 0.213
+  },
+  "G820": {
+   "per_mille_by_site": {
+    "Mohenjo-daro": 17.89,
+    "Harappa": 13.34,
+    "Dholavira": 25.82,
+    "Lothal": 21.45,
+    "Kalibangan": 22.8,
+    "Chanhu-daro": 3.79
+   },
+   "chi2": 9.7,
+   "p": 0.0833
+  },
+  "G861": {
+   "per_mille_by_site": {
+    "Mohenjo-daro": 16.88,
+    "Harappa": 10.18,
+    "Dholavira": 19.02,
+    "Lothal": 26.81,
+    "Kalibangan": 19.54,
+    "Chanhu-daro": 7.58
+   },
+   "chi2": 11.2,
+   "p": 0.0481
+  },
+  "G920": {
+   "per_mille_by_site": {
+    "Mohenjo-daro": 11.79,
+    "Harappa": 8.78,
+    "Dholavira": 6.79,
+    "Lothal": 8.04,
+    "Kalibangan": 3.26,
+    "Chanhu-daro": 22.73
+   },
+   "chi2": 8.2,
+   "p": 0.144
+  },
+  "G550": {
+   "per_mille_by_site": {
+    "Mohenjo-daro": 7.32,
+    "Harappa": 7.72,
+    "Dholavira": 8.15,
+    "Lothal": 13.4,
+    "Kalibangan": 13.03,
+    "Chanhu-daro": 0.0
+   },
+   "chi2": 4.9,
+   "p": 0.432
+  },
+  "G503": {
+   "per_mille_by_site": {
+    "Mohenjo-daro": 5.49,
+    "Harappa": 4.21,
+    "Dholavira": 0.0,
+    "Lothal": 2.68,
+    "Kalibangan": 0.0,
+    "Chanhu-daro": 0.0
+   },
+   "chi2": 7.6,
+   "p": 0.179
+  },
+  "G692": {
+   "per_mille_by_site": {
+    "Mohenjo-daro": 5.9,
+    "Harappa": 7.37,
+    "Dholavira": 0.0,
+    "Lothal": 5.36,
+    "Kalibangan": 0.0,
+    "Chanhu-daro": 3.79
+   },
+   "chi2": 7.7,
+   "p": 0.173
+  }
+ },
+ "H4_genre_terminals": {
+  "TAG": {
+   "G740": 29,
+   "G400": 1,
+   "n": 109,
+   "jar_share": 0.266,
+   "comb_share": 0.009
+  },
+  "SEAL": {
+   "G740": 507,
+   "G400": 41,
+   "n": 1517,
+   "jar_share": 0.334,
+   "comb_share": 0.027
+  },
+  "POT": {
+   "G740": 35,
+   "G400": 11,
+   "n": 192,
+   "jar_share": 0.182,
+   "comb_share": 0.057
+  },
+  "TAB": {
+   "G740": 121,
+   "G400": 91,
+   "n": 443,
+   "jar_share": 0.273,
+   "comb_share": 0.205
+  },
+  "UC": {
+   "G740": 75,
+   "G400": 26,
+   "n": 377,
+   "jar_share": 0.199,
+   "comb_share": 0.069
+  },
+  "??": {
+   "G740": 17,
+   "G400": 1,
+   "n": 55,
+   "jar_share": 0.309,
+   "comb_share": 0.018
+  },
+  "PP": {
+   "G740": 23,
+   "G400": 3,
+   "n": 50,
+   "jar_share": 0.46,
+   "comb_share": 0.06
+  }
+ },
+ "H5_duplicate_geography": {
+  "by_site_type_top": [
+   "unknown|UC:14",
+   "Mohenjo-daro|TAB:12",
+   "Harappa|TAB:8",
+   "Harappa|SEAL:6",
+   "Mohenjo-daro|SEAL:5",
+   "unknown|SC:3",
+   "unknown|??:2",
+   "unknown|SS:2",
+   "unknown|PP:2",
+   "Allahdino|SEAL:1"
+  ],
+  "by_object_type": {
+   "TAB": 20,
+   "UC": 14,
+   "SEAL": 12,
+   "TAG": 3,
+   "SC": 3,
+   "??": 2,
+   "SS": 2,
+   "PP": 2,
+   "POT": 1
+  }
+ },
+ "MDL": {
+  "real_bits_per_token": 7.027,
+  "null_bits_per_token_mean": 7.645,
+  "compression_gain_pct": 8.1
+ }
+}
