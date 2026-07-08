@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-ink text-parchment font-body antialiased;
+  background-image: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(139, 58, 42, 0.14), transparent),
+    radial-gradient(ellipse 60% 40% at 90% 0%, rgba(42, 123, 140, 0.08), transparent);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(139, 58, 42, 0.55);
+  color: #f5edd8;
+}
+
+.prose-museum h2 {
+  @apply font-display text-2xl md:text-3xl text-parchment mt-12 mb-4 font-semibold tracking-tight;
+}
+.prose-museum h3 {
+  @apply font-display text-xl md:text-2xl text-parchment-dim mt-8 mb-3 font-medium;
+}
+.prose-museum p {
+  @apply text-parchment-dim leading-relaxed mb-4;
+}
+.prose-museum strong {
+  @apply text-parchment font-semibold;
+}
+.prose-museum em {
+  @apply text-parchment italic;
+}
+.prose-museum ul,
+.prose-museum ol {
+  @apply text-parchment-dim leading-relaxed mb-4 pl-6 space-y-2;
+}
+.prose-museum ul {
+  @apply list-disc;
+}
+.prose-museum ol {
+  @apply list-decimal;
+}
+.prose-museum code {
+  @apply text-oxide-soft bg-ink-800 px-1.5 py-0.5 rounded text-[0.85em] font-mono;
+}
+.prose-museum a {
+  @apply text-oxide-bright underline underline-offset-4 decoration-oxide/40 hover:decoration-oxide-bright transition-colors;
+}
+
+.table-museum {
+  @apply w-full text-sm border-collapse;
+}
+.table-museum th {
+  @apply text-left font-body text-xs uppercase tracking-widest text-parchment-faint border-b border-ink-600 px-3 py-2.5 whitespace-nowrap;
+}
+.table-museum td {
+  @apply px-3 py-2.5 border-b border-ink-700 text-parchment-dim align-top;
+}
+.table-museum tbody tr:hover {
+  @apply bg-ink-800/60;
+}
+
+.card {
+  @apply rounded-lg border border-ink-600 bg-ink-800/70 backdrop-blur-sm;
+}
+
+.scroll-x {
+  @apply overflow-x-auto;
+  scrollbar-width: thin;
+  scrollbar-color: #4c4637 transparent;
+}

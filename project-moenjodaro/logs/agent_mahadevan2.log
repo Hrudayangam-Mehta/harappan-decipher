@@ -1,0 +1,114 @@
+=== AGENT mahadevan2 AUDIT 2026-07-08T15:14:41Z ===
+======================================================================
+AUDIT 1: holdatllc/indus_corpus_2.csv
+======================================================================
+token rows: 7002
+distinct seals (form): 1670
+unique signs: 390
+sign code range: 1..416; codes outside M77 1..417: []
+top 12 signs: [('M342', 584), ('M267', 400), ('M099', 389), ('M176', 356), ('M211', 249), ('M328', 234), ('M293', 232), ('M059', 222), ('M162', 205), ('M391', 193), ('M367', 190), ('M089', 171)]
+M342 (jar) freq = 584 = 8.3% of tokens (real M77: ~10.4%, rank #1)
+positions contiguous 0..n-1 within every seal: True
+length distribution (len:count): {2: 269, 3: 330, 4: 415, 5: 330, 6: 164, 7: 116, 8: 46}
+mean length: 4.19 (real M77 mean ~4.6)
+M342 position: total=584, at final position=70 (12.0%), at initial=12 (2.1%)
+site distribution: [('Mohenjo-daro', 606), ('Harappa', 492), ('Lothal', 124), ('Kalibangan', 110), ('Dholavira', 106), ('Chanhu-daro', 78), ('Surkotada', 61), ('Banawali', 60), ('Rakhigarhi', 33)]
+iconography distribution: [('unicorn', 514), ('zebu bull', 347), ('elephant', 200), ('rhinoceros', 170), ('script only', 138), ('geometric', 93), ('tiger', 72), ('buffalo', 72), ('gharial', 64)]
+cisi prefix vs site: [(('M', 'Mohenjo-daro'), 606), (('H', 'Harappa'), 492), (('L', 'Lothal'), 124), (('K', 'Kalibangan'), 110), (('DK', 'Dholavira'), 106), (('C', 'Chanhu-daro'), 78), (('SK', 'Surkotada'), 61), (('BN', 'Banawali'), 60), (('RGR', 'Rakhigarhi'), 33)]
+cisi numbers strictly sequential 1..N in file order per prefix: {'H': True, 'M': True, 'DK': True, 'K': True, 'BN': True, 'L': True, 'C': True, 'RGR': True, 'SK': True}
+cisi max per prefix: {p: max(v) for p,v in per_pref_nums.items()} = {'H': 492, 'M': 606, 'DK': 106, 'K': 110, 'BN': 60, 'L': 124, 'C': 78, 'RGR': 33, 'SK': 61}
+duplicate full sequences: 19 clusters (real M77 has many duplicate texts)
+
+======================================================================
+AUDIT 2: holdatllc corpus vs lipi G-corpus (CISI concordance length check)
+======================================================================
+lipi CISI-concordance entries: 4075; lipi records: 5680
+lipi CISI ids: 1745 M-*, 1733 H-* (examples: ['M-1', 'M-3', 'M-4', 'M-5', 'M-6'])
+holdatllc seals joinable to lipi via CISI id: 1203
+length agreement: 164/1203 = 13.6%
+
+10 well-known artifacts (CISI id | holdatllc len | lipi len | lipi site | holdatllc site):
+  M-1: holdatllc=5 lipi=5 AGREE | lipi site=Mohenjo-daro | holdatllc site=Mohenjo-daro
+  M-2: not joinable (in lipi concordance: False; in holdatllc: True)
+  M-3: holdatllc=3 lipi=3 AGREE | lipi site=Mohenjo-daro | holdatllc site=Mohenjo-daro
+  M-4: holdatllc=3 lipi=9 DISAGREE | lipi site=Mohenjo-daro | holdatllc site=Mohenjo-daro
+  M-5: holdatllc=7 lipi=6 DISAGREE | lipi site=Mohenjo-daro | holdatllc site=Mohenjo-daro
+  H-1: holdatllc=4 lipi=4 AGREE | lipi site=Harappa | holdatllc site=Harappa
+  H-2: holdatllc=2 lipi=6 DISAGREE | lipi site=Harappa | holdatllc site=Harappa
+  H-3: holdatllc=2 lipi=7 DISAGREE | lipi site=Harappa | holdatllc site=Harappa
+  K-1: holdatllc=4 lipi=4 AGREE | lipi site=Kalibangan | holdatllc site=Kalibangan
+  L-1: holdatllc=4 lipi=6 DISAGREE | lipi site=Lothal | holdatllc site=Lothal
+random-pairing baseline agreement: 15.1%
+
+======================================================================
+AUDIT 3: div3_ivs_corpus.csv vs source_lipi (duplication check)
+======================================================================
+div3 rows: 5679; columns: ['id', 'cisi', 'region', 'site', 'area-section', 'block-house', 'room-grid', 'excavation-idno', 'time', 'period', 'phase', 'depth']...
+div3 ids also in source_lipi: 5679/5679
+identical verbatim text field (first 2000 rows): 2000/2000
+div3 sign code space: 714 codes, max 999 -> ICIT/G-style numbering, NOT Mahadevan M77 (max 417)
+div3_cleaned rows: 5679; rows differing from div3: 5679
+
+======================================================================
+AUDIT 4: glossa-lab mahadevan_corpus_flat.txt (OCR-derived)
+======================================================================
+inscriptions: 1669, tokens: 5361, unique codes: 64
+tokens with code > 417 (invalid M77): 3225 = 60.2% of all tokens
+top 8 codes: [('047', 541), ('740', 432), ('700', 355), ('874', 219), ('400', 211), ('520', 196), ('481', 179), ('692', 171)]  <-- '820' is not a valid M77 sign
+
+======================================================================
+AUDIT 5: mahadevan_parpola_crosswalk_v2.json
+======================================================================
+declared total_entries: 179; actual entries: 179
+declared by_confidence sums to: 38
+identity mappings (M-num == P-num): 175; non-identity: 4
+contradictions between v2 crosswalk and glossa data_quality_report confirmed list:
+  P073: report says M066, v2 says M073
+  P086: report says M077, v2 says M086
+  P094: report says M086, v2 says M094
+  P108: report says M100, v2 says M108
+  P121: report says M339, v2 says M121
+  P122: report says M342, v2 says M122
+  P145: report says M140, v2 says M145
+total contradictions: 7/13
+
+======================================================================
+AUDIT 6: fuls_mahadevan_crosswalk.txt
+======================================================================
+parsed rows: 34; by source tag: {'lit': 11, 'big': 23}
+('lit' = literature-derived with description; 'big' = unexplained, no description, all 'Unknown')
+M77-side codes all within 1..417: True
+duplicate Fuls ids: {}; duplicate M77 ids: {'282': 2, '190': 2}
+
+======================================================================
+FINAL DECISIONS (agent_mahadevan2)
+======================================================================
+1. holdatllc/indus_corpus_2.csv       -> REJECT (fabricated/synthetic):
+   - anachronistic sites for 1977: Dholavira 106 seals, Rakhigarhi 33
+   - cisi_number ids synthetic (sequential 1..N per prefix; 'DK'=Dholavira)
+   - CISI-join length agreement vs lipi: 13.6% over 1,203 seals, BELOW
+     random-pairing baseline 15.1%
+   - jar sign M342 final-position 12.0% / initial 2.1% -> neither reading
+     nor reversed order; real M77 jar sign is predominantly text-final
+   - length range 2..8 (real M77 1..17+); only 19 duplicate clusters
+   - sign frequency marginals mimic real M77 (M342 top) -> generated data
+2. div3_ivs_corpus(.cleaned).csv      -> REJECT for this source: verbatim
+   duplicate of Yajnadevam/lipi corpus (5679/5679 id+text matches with
+   source_lipi.csv); ICIT/G sign codes (max 999), not M77.
+3. glossa-lab/mahadevan_corpus_flat   -> REJECT: OCR-derived, 60.2% of
+   tokens are invalid M77 codes (>417). Advisory honored.
+4. Crosswalks -> REJECT both; NO sidecar_mahadevan_concordance.csv:
+   - mahadevan_parpola_crosswalk_v2.json: 175/179 identity mappings
+     (self-admitted inference), stats block inconsistent (179 vs 38),
+     7/13 contradictions vs data_quality_report.md confirmed list
+   - fuls_mahadevan_crosswalk.txt: 23/34 rows evidence-free ('big'),
+     'lit' descriptions contradict real M77 sign list (M342 as stroke)
+5. Emitted: data/processed/source_mahadevan.csv (HEADER ONLY, 0 rows) +
+   data/processed/report_mahadevan.json (full audit findings) via
+   scripts/parse_mahadevan.py. Stub: data/raw/ACCESS_BLOCKED_mahadevan.md.
+6. Reading direction: M77 convention = READING order, L/R normalized;
+   documented in parser docstring + report for future authentic ingest.
+7. Cross-check (task 4), 10 well-known artifacts M-1..M-5,H-1..H-3,K-1,L-1:
+   9 joinable (M-2 absent from lipi concordance), 4/9 length agreement
+   (M-1, M-3, H-1, K-1); corpus-wide 164/1203 = 13.6% ~ chance.
+8. build_master.py NOT run (held-out set frozen), per instructions.

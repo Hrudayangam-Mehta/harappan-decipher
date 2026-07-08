@@ -1,0 +1,4 @@
+[agent_website] 2026-07-08 start
+- Read all reports (decipherment_analysis, hypothesis_scorecard, structural_analysis, sign_function_catalog, corpus_coverage, vision_analysis, research_frontiers), decipherments/{README,ASSUMPTIONS,showcase}.md, derived JSON artifacts.
+- Node.js not on PATH; downloaded portable node-v20.19.4-win-x64 into session scratchpad; verified v20.19.4.
+- Plan: hand-write Next.js 14 app-router scaffold in web/, generate web/public/data JSON via node script, build all 9 routes, npm install + npm run build.

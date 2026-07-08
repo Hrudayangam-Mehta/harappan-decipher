@@ -1,0 +1,29 @@
+{
+ "intent_distribution": {
+  "UNCLASSIFIED": 1087,
+  "CLOSED_RECORD": 714,
+  "EMBLEM_SHORT": 710,
+  "RECEIPT": 311,
+  "ENTITLEMENT": 208,
+  "TABLET_RECORD": 205,
+  "ENTITLEMENT_NO_QTY": 93,
+  "LEDGER_MULTI": 46,
+  "ALLOTMENT": 45,
+  "~LEDGER_MULTI": 43,
+  "~CLOSED_RECORD": 32,
+  "~ENTITLEMENT": 28,
+  "RECEIPT_PURE": 21,
+  "GATE_FORMULA": 17,
+  "~ENTITLEMENT_NO_QTY": 15,
+  "~RECEIPT": 11,
+  "~GATE_FORMULA": 3,
+  "~TABLET_RECORD": 2,
+  "~RECEIPT_PURE": 1,
+  "~ALLOTMENT": 1
+ },
+ "family_propagated": 136,
+ "induced_glosses": 99,
+ "coverage_round1_mean": 0.784,
+ "coverage_round2_mean": 0.883,
+ "full_coverage_len4_round2": 930
+}

@@ -1,0 +1,90 @@
+{
+  "source": "mahadevan",
+  "records": 0,
+  "records_with_text": 0,
+  "unique_signs": 0,
+  "fields_populated": {},
+  "anomalies": [
+    "NO dataset in data/raw/mahadevan/ passed the authenticity audit; source_mahadevan.csv intentionally emitted with 0 rows.",
+    "anachronistic sites for a 1977 corpus: {'Dholavira': 106, 'Rakhigarhi': 33}",
+    "cisi_number values are synthetic (strictly sequential 1..N per prefix in file order; 'DK' used as a Dholavira prefix)",
+    "jar sign M342 final-position rate 12.0% (real M77: predominantly final); initial 2.1% -> matches neither reading nor reversed order",
+    "CISI-joined length agreement vs lipi 13.6% (~random-pairing baseline 15%)",
+    "length range 2..8 (real M77: 1..17+)",
+    "5679/5679 ids and 5679 verbatim text fields match source_lipi.csv -> duplicate of the Yajnadevam/lipi corpus, not Mahadevan data",
+    "sign codes are ICIT/G-style (max 999 > 417), Sign_System would be G not M",
+    "60.2% of tokens are codes > 417 (impossible in M77): product of ABBYY OCR + 'sign-rank-correlation glyph mapping' (see glossa-lab/indus_m77.py, m77_raw_glyphs_signs.txt) — OCR garbage per the glossa-lab advisory",
+    "v2: 175/179 entries are inferred identity mappings; 7/13 contradict the sibling data_quality_report.md 'confirmed' crosswalk; stats block self-inconsistent",
+    "fuls: 23/34 rows carry no evidence ('big' tag, class '?', 'Unknown'); 'lit' descriptions partly contradict the real M77 sign list (M342 described as a stroke; it is the jar sign)",
+    "No sidecar_mahadevan_concordance.csv emitted: both crosswalk candidates failed credibility audit.",
+    "Reading-direction convention for any future authentic M77 ingest: M77 texts are published in READING order normalized left-to-right; store source order unreversed with Reading_Direction='L/R' and verify with the terminal jar-sign (M342) diagnostic."
+  ],
+  "access_blocked": [
+    "Authentic Mahadevan 1977 concordance exists only as an image scan (archive.org item TheIndusScript.TextConcordanceAndTablesIravathanMahadevan, ABBYY OCR unusable for sign codes). See data/raw/ACCESS_BLOCKED_mahadevan.md for acquisition paths."
+  ],
+  "audit_findings": {
+    "holdatllc_indus_corpus_2": {
+      "file": "data\\raw\\mahadevan\\holdatllc\\indus_corpus_2.csv",
+      "seals": 1670,
+      "tokens": 7002,
+      "anachronistic_site_seals": {
+        "Dholavira": 106,
+        "Rakhigarhi": 33
+      },
+      "cisi_ids_sequential_per_prefix": true,
+      "m342_final_pct": 12.0,
+      "m342_initial_pct": 2.1,
+      "cisi_join_matched": 1203,
+      "cisi_join_length_agreement_pct": 13.6,
+      "length_min": 2,
+      "length_max": 8,
+      "verdict": "REJECT",
+      "reasons": [
+        "anachronistic sites for a 1977 corpus: {'Dholavira': 106, 'Rakhigarhi': 33}",
+        "cisi_number values are synthetic (strictly sequential 1..N per prefix in file order; 'DK' used as a Dholavira prefix)",
+        "jar sign M342 final-position rate 12.0% (real M77: predominantly final); initial 2.1% -> matches neither reading nor reversed order",
+        "CISI-joined length agreement vs lipi 13.6% (~random-pairing baseline 15%)",
+        "length range 2..8 (real M77: 1..17+)"
+      ]
+    },
+    "div3_ivs_corpus": {
+      "file": "data\\raw\\mahadevan\\div3_ivs_corpus.csv",
+      "rows": 5679,
+      "ids_shared_with_source_lipi": 5679,
+      "verbatim_text_matches": 5679,
+      "max_sign_code": 999,
+      "verdict": "REJECT",
+      "reasons": [
+        "5679/5679 ids and 5679 verbatim text fields match source_lipi.csv -> duplicate of the Yajnadevam/lipi corpus, not Mahadevan data",
+        "sign codes are ICIT/G-style (max 999 > 417), Sign_System would be G not M"
+      ]
+    },
+    "glossa_mahadevan_corpus_flat": {
+      "file": "data\\raw\\mahadevan\\glossa-lab\\mahadevan_corpus_flat.txt",
+      "tokens": 5361,
+      "invalid_code_pct": 60.2,
+      "verdict": "REJECT",
+      "reasons": [
+        "60.2% of tokens are codes > 417 (impossible in M77): product of ABBYY OCR + 'sign-rank-correlation glyph mapping' (see glossa-lab/indus_m77.py, m77_raw_glyphs_signs.txt) — OCR garbage per the glossa-lab advisory"
+      ]
+    },
+    "crosswalks": {
+      "mahadevan_parpola_crosswalk_v2.json": {
+        "entries": 179,
+        "identity_mappings": 175,
+        "contradictions_vs_data_quality_report": "7/13",
+        "stats_block_selfconsistent": false,
+        "verdict": "REJECT"
+      },
+      "fuls_mahadevan_crosswalk.txt": {
+        "rows": 34,
+        "unexplained_'big'_rows": 23,
+        "verdict": "REJECT"
+      },
+      "reasons": [
+        "v2: 175/179 entries are inferred identity mappings; 7/13 contradict the sibling data_quality_report.md 'confirmed' crosswalk; stats block self-inconsistent",
+        "fuls: 23/34 rows carry no evidence ('big' tag, class '?', 'Unknown'); 'lit' descriptions partly contradict the real M77 sign list (M342 described as a stroke; it is the jar sign)"
+      ]
+    }
+  }
+}

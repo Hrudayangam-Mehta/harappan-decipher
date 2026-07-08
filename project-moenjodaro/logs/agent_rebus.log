@@ -1,0 +1,48 @@
+2026-07-08 11:19:20,026 INFO corpus: 3593 G-texts, 12643 tokens (reading order)
+2026-07-08 11:19:20,051 INFO === TEST 1: numeral-fish inventory ===
+2026-07-08 11:19:20,934 INFO [T1:original] fish-ctx numerals n=274 | 6/7 share 0.044 vs baseline 0.057 | binom p=0.8598 | 6 alone enrich=1.6 p=0.077 | 7 pre-fish=0 (exp 8.1, depletion p=0.00027)
+2026-07-08 11:19:21,888 INFO [T1:decomposed] fish-ctx numerals n=360 | 6/7 share 0.033 vs baseline 0.054 | binom p=0.9749 | 6 alone enrich=1.27 p=0.241 | 7 pre-fish=0 (exp 10.0, depletion p=0.00004)
+2026-07-08 11:19:21,967 INFO === TEST 2: header-class vs counted-commodity profile ===
+2026-07-08 11:19:21,989 INFO commodity reference class (n>=25, qty-prev>=0.25, non-terminal/initial): ['G061', 'G070', 'G142', 'G165', 'G350', 'G415', 'G585', 'G590', 'G803', 'G806', 'G832']
+2026-07-08 11:19:21,989 INFO [T2] fish centroid dist: header=4.76 commodity=1.04 -> closer to commodity
+2026-07-08 11:19:21,989 INFO === TEST 3: 6-fish / 7-fish / 2-fish downstream-context consistency ===
+2026-07-08 11:19:45,136 INFO corpus: 3593 G-texts, 12643 tokens (reading order)
+2026-07-08 11:19:45,160 INFO === TEST 1: numeral-fish inventory ===
+2026-07-08 11:19:45,995 INFO [T1:original] fish-ctx numerals n=274 | 6/7 share 0.044 vs baseline 0.057 | binom p=0.8598 | 6 alone enrich=1.6 p=0.077 | 7 pre-fish=0 (exp 8.1, depletion p=0.00027)
+2026-07-08 11:19:46,926 INFO [T1:decomposed] fish-ctx numerals n=360 | 6/7 share 0.033 vs baseline 0.054 | binom p=0.9749 | 6 alone enrich=1.27 p=0.241 | 7 pre-fish=0 (exp 10.0, depletion p=0.00004)
+2026-07-08 11:19:47,005 INFO === TEST 2: header-class vs counted-commodity profile ===
+2026-07-08 11:19:47,026 INFO commodity reference class (n>=25, qty-prev>=0.25, non-terminal/initial): ['G061', 'G070', 'G142', 'G165', 'G350', 'G415', 'G585', 'G590', 'G803', 'G806', 'G832']
+2026-07-08 11:19:47,026 INFO [T2] fish centroid dist: header=4.76 commodity=1.04 -> closer to commodity
+2026-07-08 11:19:47,026 INFO === TEST 3: 6-fish / 7-fish / 2-fish downstream-context consistency ===
+2026-07-08 11:19:47,463 INFO [T3] group sizes: {'1-fish': 34, '2-fish': 201, '3-fish': 21, '6-fish': 12, '7-fish': 0, '7-post-fish': 7}
+2026-07-08 11:19:47,463 INFO [T3] cos(6,7-post-fish)=0.519 cos(6,2)=0.632 cos(7,2)=0.721 perm p=0.869
+2026-07-08 11:19:47,463 INFO === TEST 4: rebus logic on G255 bird / G388 pipal / G090 man ===
+2026-07-08 11:19:47,489 INFO [T4] G090 after fish: 0 obs vs 10.5 expected (avoidance p=0.00003)
+2026-07-08 11:19:47,489 INFO VERDICT prediction_1_67_enriched: FAIL
+2026-07-08 11:19:47,489 INFO VERDICT prediction_1a_six_fish: WEAK PASS
+2026-07-08 11:19:47,489 INFO VERDICT prediction_1b_seven_fish: FAIL (significant depletion)
+2026-07-08 11:19:47,489 INFO VERDICT prediction_2_name_like: FAIL
+2026-07-08 11:19:47,489 INFO VERDICT prediction_3_context_consistency: NOT RUNNABLE AS SPECIFIED / NEGATIVE AS APPROXIMATED
+2026-07-08 11:19:47,489 INFO wrote C:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\derived\sequence_stats\rebus_stress_test.json
+2026-07-08 11:19:47,493 INFO wrote C:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\reports\experimental_results.md
+2026-07-08 11:19:47,493 INFO P5 rebus stress test complete.
+2026-07-08 11:20:47,664 INFO corpus: 3593 G-texts, 12643 tokens (reading order)
+2026-07-08 11:20:47,690 INFO === TEST 1: numeral-fish inventory ===
+2026-07-08 11:20:48,519 INFO [T1:original] fish-ctx numerals n=274 | 6/7 share 0.044 vs baseline 0.057 | binom p=0.8598 | 6 alone enrich=1.6 p=0.077 | 7 pre-fish=0 (exp 8.1, depletion p=0.00027)
+2026-07-08 11:20:49,485 INFO [T1:decomposed] fish-ctx numerals n=360 | 6/7 share 0.033 vs baseline 0.054 | binom p=0.9749 | 6 alone enrich=1.27 p=0.241 | 7 pre-fish=0 (exp 10.0, depletion p=0.00004)
+2026-07-08 11:20:49,593 INFO === TEST 2: header-class vs counted-commodity profile ===
+2026-07-08 11:20:49,616 INFO commodity reference class (n>=25, qty-prev>=0.25, non-terminal/initial): ['G061', 'G070', 'G142', 'G165', 'G350', 'G415', 'G585', 'G590', 'G803', 'G806', 'G832']
+2026-07-08 11:20:49,617 INFO [T2] fish centroid dist: header=4.76 commodity=1.04 -> closer to commodity
+2026-07-08 11:20:49,617 INFO === TEST 3: 6-fish / 7-fish / 2-fish downstream-context consistency ===
+2026-07-08 11:20:50,107 INFO [T3] group sizes: {'1-fish': 34, '2-fish': 201, '3-fish': 21, '6-fish': 12, '7-fish': 0, '7-post-fish': 7}
+2026-07-08 11:20:50,108 INFO [T3] cos(6,7-post-fish)=0.519 cos(6,2)=0.632 cos(7,2)=0.721 perm p=0.869
+2026-07-08 11:20:50,108 INFO === TEST 4: rebus logic on G255 bird / G388 pipal / G090 man ===
+2026-07-08 11:20:50,131 INFO [T4] G090 after fish: 0 obs vs 10.5 expected (avoidance p=0.00003)
+2026-07-08 11:20:50,131 INFO VERDICT prediction_1_67_enriched: FAIL
+2026-07-08 11:20:50,131 INFO VERDICT prediction_1a_six_fish: WEAK PASS
+2026-07-08 11:20:50,131 INFO VERDICT prediction_1b_seven_fish: FAIL (significant depletion)
+2026-07-08 11:20:50,131 INFO VERDICT prediction_2_name_like: FAIL
+2026-07-08 11:20:50,131 INFO VERDICT prediction_3_context_consistency: NOT RUNNABLE AS SPECIFIED / NEGATIVE AS APPROXIMATED
+2026-07-08 11:20:50,133 INFO wrote C:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\data\derived\sequence_stats\rebus_stress_test.json
+2026-07-08 11:20:50,135 INFO wrote C:\Users\mehta\OneDrive\Documents\github\2026\harappan-decipher\project-moenjodaro\reports\experimental_results.md
+2026-07-08 11:20:50,135 INFO P5 rebus stress test complete.
