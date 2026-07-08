@@ -1,0 +1,54 @@
+{
+ "C1": {
+  "g740_final_share": 0.251,
+  "pass": true
+ },
+ "C2": {
+  "lens_initial_share": 0.158,
+  "lens_final_share": 0.0195,
+  "pass": true
+ },
+ "C3": {
+  "num_then_fish": 51,
+  "fish_then_num": 10,
+  "pass": true
+ },
+ "C4": {
+  "crescent_then_jar": 20,
+  "jar_then_crescent": 1,
+  "pass": true
+ },
+ "C5": {
+  "H_initial": 6.512,
+  "H_medial": 6.5,
+  "H_final": 5.311,
+  "pass": true
+ },
+ "C6": {
+  "non_repetition": 0.9532,
+  "pass": true
+ },
+ "C7": {
+  "value_dist": {
+   "1": 68,
+   "2": 174,
+   "3": 77,
+   "4": 11,
+   "5": 7,
+   "6": 4
+  },
+  "share_2": 0.51,
+  "modal": 2,
+  "pass": true
+ },
+ "_n_heldout_texts": 618,
+ "_verdict": {
+  "C1": "VERIFIED",
+  "C2": "VERIFIED",
+  "C3": "VERIFIED",
+  "C4": "VERIFIED",
+  "C5": "VERIFIED",
+  "C6": "VERIFIED",
+  "C7": "VERIFIED"
+ }
+}
