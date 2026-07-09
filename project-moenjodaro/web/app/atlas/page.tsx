@@ -16,7 +16,7 @@ export type AtlasRecord = {
   gloss: string;
   assumption: string;
   confidence: number;
-  status: "READ" | "PARTIAL" | "EXTRAPOLATED" | "FAMILY-ONLY" | "UNDECIPHERED";
+  status: "READ" | "PARTIAL" | "NEW-PROPOSAL" | "UNDECIPHERED";
   shape: string;
 };
 
@@ -30,8 +30,7 @@ export default function AtlasPage() {
     total: records.length,
     read: records.filter((r) => r.status === "READ").length,
     partial: records.filter((r) => r.status === "PARTIAL").length,
-    ext: records.filter((r) => r.status === "EXTRAPOLATED").length,
-    fam: records.filter((r) => r.status === "FAMILY-ONLY").length,
+    ext: records.filter((r) => r.status === "NEW-PROPOSAL").length,
     und: records.filter((r) => r.status === "UNDECIPHERED").length,
   };
 
@@ -40,7 +39,7 @@ export default function AtlasPage() {
       <PageHeader
         eyebrow="Complete inventory"
         title="Sign Atlas"
-        lede={`All ${counts.total} font-attested signs with glyph images: ${counts.read} READ (functional gloss, conf ≥45), ${counts.partial} PARTIAL (weak/slot-induced), ${counts.ext} EXTRAPOLATED (A15: family × behavioral-role gloss, hypothesis tier), ${counts.fam} FAMILY-ONLY (rare signs, shape family only)${counts.und ? `, ${counts.und} UNDECIPHERED` : ""}. With the A15 layer, 99.8% of corpus tokens carry a functional gloss — every gloss a falsifiable positional prediction, never a phonetic value (manifest A1–A15).`}
+        lede={`All ${counts.total} font-attested signs with glyph images: ${counts.read} READ (functional gloss, conf ≥45) · ${counts.partial} PARTIAL (weak/slot-induced) · ${counts.ext} NEW-PROPOSAL (previously undeciphered — filled by THIS project: A15 behavioral-role or A16 paradigm-class gloss, hypothesis tier) · ${counts.und} UNDECIPHERED (rare signs, shape family only — statistically unreadable). Every proposal is a falsifiable positional prediction; no phonetic values anywhere (manifest A1–A16).`}
       />
       <AtlasBrowser records={records} />
     </main>

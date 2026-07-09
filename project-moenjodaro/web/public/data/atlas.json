@@ -536,7 +536,7 @@
 "gloss": "POLE_BOX·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "lined box on pole"
 },
 {
@@ -617,7 +617,7 @@
 "gloss": "FISH_FLANK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "fish flanked by stroke pairs"
 },
 {
@@ -653,7 +653,7 @@
 "gloss": "BOWTIE_TRI·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "triangle bowtie right"
 },
 {
@@ -707,7 +707,7 @@
 "gloss": "CHEVRON·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "plain gable"
 },
 {
@@ -743,7 +743,7 @@
 "gloss": "LOOP·GOOD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "open loop w/ hook"
 },
 {
@@ -824,7 +824,7 @@
 "gloss": "HOOK·HEAD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "bent hook"
 },
 {
@@ -887,7 +887,7 @@
 "gloss": "FISH_ROOF·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "fish under caret + flanks"
 },
 {
@@ -905,7 +905,7 @@
 "gloss": "STEM_DOT·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -932,7 +932,7 @@
 "gloss": "COMPOSITE·GOOD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "man + chevron legs"
 },
 {
@@ -941,7 +941,7 @@
 "gloss": "TABLE·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "x-legged table"
 },
 {
@@ -1004,7 +1004,7 @@
 "gloss": "LENS_CURVE·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "small lens on curve"
 },
 {
@@ -1013,7 +1013,7 @@
 "gloss": "CLAW·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "3-prong bent claw"
 },
 {
@@ -1031,7 +1031,7 @@
 "gloss": "LENS_SLASH·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "lens w/ 3 slashes"
 },
 {
@@ -1040,7 +1040,7 @@
 "gloss": "LENS_STEM·GOOD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "lens w/ stem down"
 },
 {
@@ -1139,7 +1139,7 @@
 "gloss": "COMPOSITE·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "hatched bent band + fork"
 },
 {
@@ -1148,7 +1148,7 @@
 "gloss": "COMPOSITE·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1157,7 +1157,7 @@
 "gloss": "PERSON·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "stick figure with round head"
 },
 {
@@ -1166,7 +1166,7 @@
 "gloss": "LOOP_POLE·HEAD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "pole with two loops"
 },
 {
@@ -1175,7 +1175,7 @@
 "gloss": "RAYED·HEAD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "circle with radiating legs"
 },
 {
@@ -1184,7 +1184,7 @@
 "gloss": "INSECT_TRIDENT·HEAD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "variant"
 },
 {
@@ -1193,7 +1193,7 @@
 "gloss": "POLE_BOX·HEAD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1211,7 +1211,7 @@
 "gloss": "BIRD·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1220,7 +1220,7 @@
 "gloss": "H_SIGN·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "H shape"
 },
 {
@@ -1238,7 +1238,7 @@
 "gloss": "BOWTIE·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "bowtie + wave"
 },
 {
@@ -1247,7 +1247,7 @@
 "gloss": "U_CUP·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "U w/ 4 teeth"
 },
 {
@@ -1256,7 +1256,7 @@
 "gloss": "JAR_FLANK·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "jar + hatch slashes"
 },
 {
@@ -1265,7 +1265,7 @@
 "gloss": "LENS_X·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "lens w/ X flanks"
 },
 {
@@ -1283,7 +1283,7 @@
 "gloss": "PERSON·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "man inside post frame"
 },
 {
@@ -1310,7 +1310,7 @@
 "gloss": "BOWTIE·HEAD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "plain bowtie"
 },
 {
@@ -1337,7 +1337,7 @@
 "gloss": "PERSON_OBJ·ITEM?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "man + U vessel"
 },
 {
@@ -1346,7 +1346,7 @@
 "gloss": "FISH_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "fish in brackets"
 },
 {
@@ -1355,7 +1355,7 @@
 "gloss": "BIRD_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "hatched bird in brackets"
 },
 {
@@ -1364,7 +1364,7 @@
 "gloss": "BRANCH_Y·GOOD?",
 "assumption": "A15",
 "confidence": 40,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "Y w/ caret"
 },
 {
@@ -1418,7 +1418,7 @@
 "gloss": "INSECT·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "double-circle insect"
 },
 {
@@ -1427,7 +1427,7 @@
 "gloss": "FISH_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "crossed fish + flanks"
 },
 {
@@ -1454,7 +1454,7 @@
 "gloss": "TRESTLE·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "cone under T"
 },
 {
@@ -1472,7 +1472,7 @@
 "gloss": "BOX_SPLIT·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "box quartered dotted"
 },
 {
@@ -1517,7 +1517,7 @@
 "gloss": "COMPOSITE·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1535,7 +1535,7 @@
 "gloss": "ZIGZAG_FIG·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1589,7 +1589,7 @@
 "gloss": "T_SIGN·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "T hammer"
 },
 {
@@ -1598,7 +1598,7 @@
 "gloss": "LENS_DOT·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "oval w/ center hole"
 },
 {
@@ -1625,7 +1625,7 @@
 "gloss": "NUM_DIAG·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "diagonal chevron strokes <<<"
 },
 {
@@ -1661,7 +1661,7 @@
 "gloss": "BIRD_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "bird in brackets"
 },
 {
@@ -1670,7 +1670,7 @@
 "gloss": "CLAW·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1751,7 +1751,7 @@
 "gloss": "U_CUP·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "U + interior fork"
 },
 {
@@ -1805,7 +1805,7 @@
 "gloss": "ARC_HATCH·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "ribbed arc"
 },
 {
@@ -1823,7 +1823,7 @@
 "gloss": "NUM_ENCLOSED·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "dots row in ( )"
 },
 {
@@ -1832,7 +1832,7 @@
 "gloss": "PERSON·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "man variant"
 },
 {
@@ -1841,7 +1841,7 @@
 "gloss": "ROBED_FIG·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1859,7 +1859,7 @@
 "gloss": "FISH_FLANK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "fish + flanking strokes"
 },
 {
@@ -1868,7 +1868,7 @@
 "gloss": "ZIGZAG_FIG·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "angular figure"
 },
 {
@@ -1886,7 +1886,7 @@
 "gloss": "TABLE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1967,7 +1967,7 @@
 "gloss": "POLE_BOX·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -1976,7 +1976,7 @@
 "gloss": "POD·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "triple-bud pod tall"
 },
 {
@@ -1985,7 +1985,7 @@
 "gloss": "LEAF_VEIN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -2012,7 +2012,7 @@
 "gloss": "LENS_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "lens pair dotted flanks"
 },
 {
@@ -2093,7 +2093,7 @@
 "gloss": "COMPOSITE·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2111,7 +2111,7 @@
 "gloss": "ROBED_FIG·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2138,7 +2138,7 @@
 "gloss": "FISH_FLANK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "fish + side strokes"
 },
 {
@@ -2183,7 +2183,7 @@
 "gloss": "CLAW·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2192,7 +2192,7 @@
 "gloss": "CLAW·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2210,7 +2210,7 @@
 "gloss": "BRANCH_Y·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "slim fork"
 },
 {
@@ -2219,7 +2219,7 @@
 "gloss": "CROP·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2246,7 +2246,7 @@
 "gloss": "POLE_BOX·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2255,7 +2255,7 @@
 "gloss": "TRIDENT_POLE·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "trident pole on stand"
 },
 {
@@ -2264,16 +2264,16 @@
 "gloss": "BOWTIE·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "bowtie + comb slashes"
 },
 {
 "sign": "G592",
 "freq": 5,
-"gloss": "POLE_BOX·ITEM?",
-"assumption": "A15",
-"confidence": 30,
-"status": "EXTRAPOLATED",
+"gloss": "~class-of[2₁] (P1)",
+"assumption": "A16",
+"confidence": 44,
+"status": "NEW-PROPOSAL",
 "shape": "dotted box pole"
 },
 {
@@ -2300,7 +2300,7 @@
 "gloss": "U_CUP·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "U + X band"
 },
 {
@@ -2345,7 +2345,7 @@
 "gloss": "NUM_ENCLOSED·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "3 short strokes in ( )"
 },
 {
@@ -2354,7 +2354,7 @@
 "gloss": "COMPOSITE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "figure between brackets"
 },
 {
@@ -2363,7 +2363,7 @@
 "gloss": "PERSON_OBJ·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2372,7 +2372,7 @@
 "gloss": "ROBED_FIG·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2381,7 +2381,7 @@
 "gloss": "LOOP·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2390,7 +2390,7 @@
 "gloss": "RAYED·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2399,7 +2399,7 @@
 "gloss": "FIG8·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2417,7 +2417,7 @@
 "gloss": "BIRD_ENC·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2426,7 +2426,7 @@
 "gloss": "COMPOSITE·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2435,7 +2435,7 @@
 "gloss": "CLAW·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2444,7 +2444,7 @@
 "gloss": "TABLE·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "table with 5 legs"
 },
 {
@@ -2453,7 +2453,7 @@
 "gloss": "TABLE·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2462,7 +2462,7 @@
 "gloss": "UNKNOWN-FORM·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2471,7 +2471,7 @@
 "gloss": "ANIMAL·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "dog/goat on legs"
 },
 {
@@ -2480,7 +2480,7 @@
 "gloss": "FLAG·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2489,7 +2489,7 @@
 "gloss": "HOOK·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "open bent stroke"
 },
 {
@@ -2498,7 +2498,7 @@
 "gloss": "SICKLE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "banded sickle"
 },
 {
@@ -2507,7 +2507,7 @@
 "gloss": "SICKLE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2516,7 +2516,7 @@
 "gloss": "CONE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2525,7 +2525,7 @@
 "gloss": "ARROW·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2534,7 +2534,7 @@
 "gloss": "BOWTIE·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "bowtie filled"
 },
 {
@@ -2543,7 +2543,7 @@
 "gloss": "BOWTIE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2552,7 +2552,7 @@
 "gloss": "POLE_BOX·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "banded box pole"
 },
 {
@@ -2561,7 +2561,7 @@
 "gloss": "BOX_SPLIT·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2570,7 +2570,7 @@
 "gloss": "BOX_HATCH·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2579,7 +2579,7 @@
 "gloss": "SPROUT_ARROW·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "arrowhead sprouting"
 },
 {
@@ -2588,7 +2588,7 @@
 "gloss": "HORN_SLASH·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2597,7 +2597,7 @@
 "gloss": "CIRCLE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "circle"
 },
 {
@@ -2606,7 +2606,7 @@
 "gloss": "LEAF_VEIN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -2615,7 +2615,7 @@
 "gloss": "BERRY·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "berry w/ lashes"
 },
 {
@@ -2624,7 +2624,7 @@
 "gloss": "LENS_STROKE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2633,7 +2633,7 @@
 "gloss": "UNKNOWN-FORM·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2642,7 +2642,7 @@
 "gloss": "LENS_CURVE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2651,7 +2651,7 @@
 "gloss": "S_CURVE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2660,7 +2660,7 @@
 "gloss": "NUM_STACKED·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2669,7 +2669,7 @@
 "gloss": "NUM_DIAG·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2678,7 +2678,7 @@
 "gloss": "NUM_DIAG·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2696,7 +2696,7 @@
 "gloss": "X_SIGN·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "X saltire"
 },
 {
@@ -2705,7 +2705,7 @@
 "gloss": "X_SIGN·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2714,7 +2714,7 @@
 "gloss": "PERSON·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "man in frame"
 },
 {
@@ -2723,7 +2723,7 @@
 "gloss": "PERSON·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2732,7 +2732,7 @@
 "gloss": "COMPOSITE·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2741,7 +2741,7 @@
 "gloss": "PERSON·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "man variant"
 },
 {
@@ -2750,7 +2750,7 @@
 "gloss": "PERSON_OBJ·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2759,7 +2759,7 @@
 "gloss": "PERSON_OBJ·MOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2768,7 +2768,7 @@
 "gloss": "PERSON_OBJ·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2777,7 +2777,7 @@
 "gloss": "PERSON_OBJ·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2786,7 +2786,7 @@
 "gloss": "PERSON_OBJ·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2795,7 +2795,7 @@
 "gloss": "RAYED·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2804,7 +2804,7 @@
 "gloss": "FIG8·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2813,7 +2813,7 @@
 "gloss": "BEADS·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "4 stacked circles"
 },
 {
@@ -2822,7 +2822,7 @@
 "gloss": "FISH·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2831,7 +2831,7 @@
 "gloss": "FISH_FLANK·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2840,7 +2840,7 @@
 "gloss": "BIRD_ENC·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2849,7 +2849,7 @@
 "gloss": "COMPOSITE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "strokes + hatched pod"
 },
 {
@@ -2858,7 +2858,7 @@
 "gloss": "COMPOSITE·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2867,7 +2867,7 @@
 "gloss": "CLAW·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2876,7 +2876,7 @@
 "gloss": "CLAW·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2885,7 +2885,7 @@
 "gloss": "CLAW·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2894,7 +2894,7 @@
 "gloss": "CLAW·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2903,7 +2903,7 @@
 "gloss": "INSECT_TRIDENT·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "variant"
 },
 {
@@ -2912,7 +2912,7 @@
 "gloss": "FRAME·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2921,7 +2921,7 @@
 "gloss": "FRAME·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2930,7 +2930,7 @@
 "gloss": "LEAF·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2939,7 +2939,7 @@
 "gloss": "CROP·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "fenced crop row"
 },
 {
@@ -2948,7 +2948,7 @@
 "gloss": "CROP·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2957,7 +2957,7 @@
 "gloss": "WATER·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2966,7 +2966,7 @@
 "gloss": "CONE·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "triangle w/ bar"
 },
 {
@@ -2975,7 +2975,7 @@
 "gloss": "BOWTIE_X·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2984,7 +2984,7 @@
 "gloss": "BOWTIE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -2993,7 +2993,7 @@
 "gloss": "BOWTIE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "double bowtie"
 },
 {
@@ -3002,7 +3002,7 @@
 "gloss": "BOWTIE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3011,7 +3011,7 @@
 "gloss": "BOWTIE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3020,7 +3020,7 @@
 "gloss": "POLE_BOX·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3029,7 +3029,7 @@
 "gloss": "ROD·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3038,7 +3038,7 @@
 "gloss": "BOX_HATCH·MOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3047,7 +3047,7 @@
 "gloss": "X_SIGN·CLOSE?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3056,7 +3056,7 @@
 "gloss": "U_CUP·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "U w/ dot-stroke"
 },
 {
@@ -3065,7 +3065,7 @@
 "gloss": "U_CUP·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "U + curl"
 },
 {
@@ -3074,7 +3074,7 @@
 "gloss": "JAR_HATCH·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3083,7 +3083,7 @@
 "gloss": "JAR_PRONG·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3092,7 +3092,7 @@
 "gloss": "PLANT·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": "3-leaf sprig"
 },
 {
@@ -3101,7 +3101,7 @@
 "gloss": "CRESCENT_PAIR·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3110,7 +3110,7 @@
 "gloss": "LEAF_VEIN·GOOD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3119,7 +3119,7 @@
 "gloss": "LENS_SPOKE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3128,7 +3128,7 @@
 "gloss": "DIAMOND·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3146,7 +3146,7 @@
 "gloss": "SEMICIRCLE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3155,7 +3155,7 @@
 "gloss": "CRESCENT_PAIR·ITEM?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3164,7 +3164,7 @@
 "gloss": "CRESCENT_STACK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3173,7 +3173,7 @@
 "gloss": "S_CURVE·HEAD?",
 "assumption": "A15",
 "confidence": 30,
-"status": "EXTRAPOLATED",
+"status": "NEW-PROPOSAL",
 "shape": ""
 },
 {
@@ -3182,7 +3182,7 @@
 "gloss": "NUM_DIAG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "4 diagonal strokes"
 },
 {
@@ -3200,7 +3200,7 @@
 "gloss": "COMPOSITE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "strokes + bracket + curve"
 },
 {
@@ -3209,7 +3209,7 @@
 "gloss": "NUM_DIAG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "3 hatched diagonals"
 },
 {
@@ -3218,7 +3218,7 @@
 "gloss": "PERSON_FORK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "Y-fork"
 },
 {
@@ -3227,7 +3227,7 @@
 "gloss": "COMPOSITE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3236,7 +3236,7 @@
 "gloss": "COMPOSITE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "trident-headed pole"
 },
 {
@@ -3245,7 +3245,7 @@
 "gloss": "PERSON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "naturalistic person"
 },
 {
@@ -3254,7 +3254,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3263,7 +3263,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3272,7 +3272,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "man + oval"
 },
 {
@@ -3281,7 +3281,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "man + two wheels"
 },
 {
@@ -3290,7 +3290,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3299,7 +3299,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3308,7 +3308,7 @@
 "gloss": "COMPOSITE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3317,7 +3317,7 @@
 "gloss": "ROBED_FIG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3326,7 +3326,7 @@
 "gloss": "FIG8·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "figure-eight"
 },
 {
@@ -3335,7 +3335,7 @@
 "gloss": "INSECT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "scorpion"
 },
 {
@@ -3344,7 +3344,7 @@
 "gloss": "BEADS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3353,7 +3353,7 @@
 "gloss": "FISH_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3362,7 +3362,7 @@
 "gloss": "FISH_MOD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3371,7 +3371,7 @@
 "gloss": "ZIGZAG_FIG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3380,7 +3380,7 @@
 "gloss": "COMPOSITE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3389,7 +3389,7 @@
 "gloss": "COMPOSITE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3398,7 +3398,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3407,7 +3407,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "claw variant"
 },
 {
@@ -3416,7 +3416,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3425,7 +3425,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3434,7 +3434,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3443,7 +3443,7 @@
 "gloss": "H_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3452,7 +3452,7 @@
 "gloss": "TABLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "table slashed"
 },
 {
@@ -3461,7 +3461,7 @@
 "gloss": "TABLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3470,7 +3470,7 @@
 "gloss": "TABLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3479,7 +3479,7 @@
 "gloss": "ANIMAL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3488,7 +3488,7 @@
 "gloss": "ANIMAL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3497,7 +3497,7 @@
 "gloss": "ANIMAL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "horned ram"
 },
 {
@@ -3506,7 +3506,7 @@
 "gloss": "ANIMAL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3515,7 +3515,7 @@
 "gloss": "INSECT_TRIDENT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3524,7 +3524,7 @@
 "gloss": "STEM_DOT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3533,7 +3533,7 @@
 "gloss": "COMB_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "crossed comb"
 },
 {
@@ -3542,7 +3542,7 @@
 "gloss": "COMB_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3551,7 +3551,7 @@
 "gloss": "CROP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "crop w/ hooks"
 },
 {
@@ -3560,7 +3560,7 @@
 "gloss": "HOOK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3569,7 +3569,7 @@
 "gloss": "HOOK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3578,7 +3578,7 @@
 "gloss": "HOOK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3587,7 +3587,7 @@
 "gloss": "WATER·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "zigzag wave"
 },
 {
@@ -3596,7 +3596,7 @@
 "gloss": "BOWTIE_TRI·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3605,7 +3605,7 @@
 "gloss": "A_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "A + comb"
 },
 {
@@ -3614,7 +3614,7 @@
 "gloss": "CHEVRON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3623,7 +3623,7 @@
 "gloss": "POLE_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3632,7 +3632,7 @@
 "gloss": "FLAG_E·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "post + double-E"
 },
 {
@@ -3641,7 +3641,7 @@
 "gloss": "BOWTIE_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3650,7 +3650,7 @@
 "gloss": "BOWTIE_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "bowtie + slash rays"
 },
 {
@@ -3659,7 +3659,7 @@
 "gloss": "BOWTIE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3668,7 +3668,7 @@
 "gloss": "COMPOSITE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3677,7 +3677,7 @@
 "gloss": "POLE_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3686,7 +3686,7 @@
 "gloss": "ROD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3695,7 +3695,7 @@
 "gloss": "T_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3704,7 +3704,7 @@
 "gloss": "BOX_SPLIT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3713,7 +3713,7 @@
 "gloss": "BOX_HATCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3722,7 +3722,7 @@
 "gloss": "BOX_HATCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3731,7 +3731,7 @@
 "gloss": "X_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3740,7 +3740,7 @@
 "gloss": "DUMBBELL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "X w/ oval ends"
 },
 {
@@ -3749,7 +3749,7 @@
 "gloss": "DUMBBELL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3758,7 +3758,7 @@
 "gloss": "X_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3767,7 +3767,7 @@
 "gloss": "U_CUP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3776,7 +3776,7 @@
 "gloss": "HORN_SLASH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3785,7 +3785,7 @@
 "gloss": "HORN_SLASH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3794,7 +3794,7 @@
 "gloss": "HORN_SLASH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3803,7 +3803,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3812,7 +3812,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3821,7 +3821,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3830,7 +3830,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3839,7 +3839,7 @@
 "gloss": "JAR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3848,7 +3848,7 @@
 "gloss": "JAR_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "jar + insect legs + lens"
 },
 {
@@ -3857,7 +3857,7 @@
 "gloss": "JAR_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3866,7 +3866,7 @@
 "gloss": "JAR_PRONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3875,7 +3875,7 @@
 "gloss": "JAR_PRONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "pronged jar tilted pair"
 },
 {
@@ -3884,7 +3884,7 @@
 "gloss": "PLANT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "3-bud stem comb"
 },
 {
@@ -3893,7 +3893,7 @@
 "gloss": "LENS_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3902,7 +3902,7 @@
 "gloss": "LENS_LENS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3911,7 +3911,7 @@
 "gloss": "LENS_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3920,7 +3920,7 @@
 "gloss": "LENS_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3929,7 +3929,7 @@
 "gloss": "LENS_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3938,7 +3938,7 @@
 "gloss": "LENS_STEM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3947,7 +3947,7 @@
 "gloss": "LENS_STEM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3956,7 +3956,7 @@
 "gloss": "LENS_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3965,7 +3965,7 @@
 "gloss": "DIAMOND·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3974,7 +3974,7 @@
 "gloss": "DIAMOND_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3983,7 +3983,7 @@
 "gloss": "DIAMOND_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -3992,7 +3992,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4001,7 +4001,7 @@
 "gloss": "DIAMOND_CROSS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4019,7 +4019,7 @@
 "gloss": "SEMICIRCLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4028,7 +4028,7 @@
 "gloss": "CRESCENT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4037,7 +4037,7 @@
 "gloss": "CRESCENT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4064,7 +4064,7 @@
 "gloss": "FISH_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "two fish + curl in brackets"
 },
 {
@@ -4073,7 +4073,7 @@
 "gloss": "PERSON_HEAD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4082,7 +4082,7 @@
 "gloss": "BIRD_EGG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4091,7 +4091,7 @@
 "gloss": "NUM_DIAG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "diagonal stroke group"
 },
 {
@@ -4100,7 +4100,7 @@
 "gloss": "NUM_DIAG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "diagonal dots"
 },
 {
@@ -4109,7 +4109,7 @@
 "gloss": "NUM_DIAG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "5 scattered short strokes"
 },
 {
@@ -4118,7 +4118,7 @@
 "gloss": "NUM_LONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "3 long strokes variant"
 },
 {
@@ -4127,7 +4127,7 @@
 "gloss": "NUM_ENCLOSED·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4136,7 +4136,7 @@
 "gloss": "NUM_ENCLOSED·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "6 long strokes in ( )"
 },
 {
@@ -4145,7 +4145,7 @@
 "gloss": "STROKE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "1 long stroke variant"
 },
 {
@@ -4154,7 +4154,7 @@
 "gloss": "BRANCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "3-branch pole"
 },
 {
@@ -4163,7 +4163,7 @@
 "gloss": "BRANCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "cross-branch pole"
 },
 {
@@ -4172,7 +4172,7 @@
 "gloss": "X_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4181,7 +4181,7 @@
 "gloss": "X_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4190,7 +4190,7 @@
 "gloss": "X_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4199,7 +4199,7 @@
 "gloss": "X_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4208,7 +4208,7 @@
 "gloss": "PERSON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4217,7 +4217,7 @@
 "gloss": "PERSON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4226,7 +4226,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4235,7 +4235,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4244,7 +4244,7 @@
 "gloss": "PERSON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4253,7 +4253,7 @@
 "gloss": "PERSON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4262,7 +4262,7 @@
 "gloss": "PERSON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4271,7 +4271,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4280,7 +4280,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4289,7 +4289,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4298,7 +4298,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4307,7 +4307,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4316,7 +4316,7 @@
 "gloss": "ROBED_FIG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4325,7 +4325,7 @@
 "gloss": "LOOP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4334,7 +4334,7 @@
 "gloss": "LOOP_POLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4343,7 +4343,7 @@
 "gloss": "LOOP_POLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4352,7 +4352,7 @@
 "gloss": "LOOP_POLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4361,7 +4361,7 @@
 "gloss": "LOOP_DOUBLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4370,7 +4370,7 @@
 "gloss": "RAYED·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4379,7 +4379,7 @@
 "gloss": "RAYED·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4388,7 +4388,7 @@
 "gloss": "RAYED·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4397,7 +4397,7 @@
 "gloss": "INSECT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4406,7 +4406,7 @@
 "gloss": "INSECT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4415,7 +4415,7 @@
 "gloss": "INSECT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4424,7 +4424,7 @@
 "gloss": "INSECT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4433,7 +4433,7 @@
 "gloss": "FISH_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4442,7 +4442,7 @@
 "gloss": "FISH_FLANK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4451,7 +4451,7 @@
 "gloss": "FISH_FLANK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4460,7 +4460,7 @@
 "gloss": "FISH_MOD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4469,7 +4469,7 @@
 "gloss": "BIRD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4478,7 +4478,7 @@
 "gloss": "BIRD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4487,7 +4487,7 @@
 "gloss": "BIRD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4496,7 +4496,7 @@
 "gloss": "BIRD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4505,7 +4505,7 @@
 "gloss": "BIRD_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4514,7 +4514,7 @@
 "gloss": "BIRD_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4523,7 +4523,7 @@
 "gloss": "BIRD_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "walking bird in brackets"
 },
 {
@@ -4532,7 +4532,7 @@
 "gloss": "BIRD_ENC·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4541,7 +4541,7 @@
 "gloss": "INSECT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4550,7 +4550,7 @@
 "gloss": "COMPOSITE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4559,7 +4559,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4568,7 +4568,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4577,7 +4577,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4586,7 +4586,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4595,7 +4595,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4604,7 +4604,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "claw + hook"
 },
 {
@@ -4613,7 +4613,7 @@
 "gloss": "TABLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4622,7 +4622,7 @@
 "gloss": "CROWN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4631,7 +4631,7 @@
 "gloss": "CROWN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4640,7 +4640,7 @@
 "gloss": "ANIMAL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4649,7 +4649,7 @@
 "gloss": "ANIMAL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4658,7 +4658,7 @@
 "gloss": "FLAG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4667,7 +4667,7 @@
 "gloss": "STEM_DOT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4676,7 +4676,7 @@
 "gloss": "STEM_DOT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4685,7 +4685,7 @@
 "gloss": "LEAF·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4694,7 +4694,7 @@
 "gloss": "LEAF·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4703,7 +4703,7 @@
 "gloss": "BRANCH_Y·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "Y 3-twig"
 },
 {
@@ -4712,7 +4712,7 @@
 "gloss": "BRANCH_Y·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4721,7 +4721,7 @@
 "gloss": "BRANCH_Y·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4730,7 +4730,7 @@
 "gloss": "BRANCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "flag-twig"
 },
 {
@@ -4739,7 +4739,7 @@
 "gloss": "BRANCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "twig slashes"
 },
 {
@@ -4748,7 +4748,7 @@
 "gloss": "BRANCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4757,7 +4757,7 @@
 "gloss": "CROP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4766,7 +4766,7 @@
 "gloss": "CROP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4775,7 +4775,7 @@
 "gloss": "CROP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4784,7 +4784,7 @@
 "gloss": "BOWTIE_TRI·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4793,7 +4793,7 @@
 "gloss": "MOUNTAIN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4802,7 +4802,7 @@
 "gloss": "A_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "A shape"
 },
 {
@@ -4811,7 +4811,7 @@
 "gloss": "A_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4820,7 +4820,7 @@
 "gloss": "A_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "A + strokes"
 },
 {
@@ -4829,7 +4829,7 @@
 "gloss": "A_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4838,7 +4838,7 @@
 "gloss": "A_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4847,7 +4847,7 @@
 "gloss": "CHEVRON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4856,7 +4856,7 @@
 "gloss": "CHEVRON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4865,7 +4865,7 @@
 "gloss": "SICKLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4874,7 +4874,7 @@
 "gloss": "HORN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4883,7 +4883,7 @@
 "gloss": "TRESTLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "cone under bar-frame"
 },
 {
@@ -4892,7 +4892,7 @@
 "gloss": "POLE_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4901,7 +4901,7 @@
 "gloss": "FLAG_E·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "post + E flag"
 },
 {
@@ -4910,7 +4910,7 @@
 "gloss": "SQUARE_L·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "L-square + bar"
 },
 {
@@ -4919,7 +4919,7 @@
 "gloss": "BOWTIE_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4928,7 +4928,7 @@
 "gloss": "BOWTIE_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "bowtie + hook"
 },
 {
@@ -4937,7 +4937,7 @@
 "gloss": "BOWTIE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "bowtie w/ stroke"
 },
 {
@@ -4946,7 +4946,7 @@
 "gloss": "BOWTIE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4955,7 +4955,7 @@
 "gloss": "BOWTIE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4964,7 +4964,7 @@
 "gloss": "BOWTIE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "narrow bowtie framed"
 },
 {
@@ -4973,7 +4973,7 @@
 "gloss": "GATE_ARROW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4982,7 +4982,7 @@
 "gloss": "GATE_ARROW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -4991,7 +4991,7 @@
 "gloss": "GATE_ARROW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5000,7 +5000,7 @@
 "gloss": "GATE_ARROW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5009,7 +5009,7 @@
 "gloss": "GATE_ARROW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5018,7 +5018,7 @@
 "gloss": "POLE_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5027,7 +5027,7 @@
 "gloss": "POLE_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5036,7 +5036,7 @@
 "gloss": "POLE_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5045,7 +5045,7 @@
 "gloss": "ROD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5054,7 +5054,7 @@
 "gloss": "BOX_SPLIT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5063,7 +5063,7 @@
 "gloss": "BOX_U·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "box w/ U inside"
 },
 {
@@ -5072,7 +5072,7 @@
 "gloss": "BOX_HATCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "box combed"
 },
 {
@@ -5081,7 +5081,7 @@
 "gloss": "BOX_HATCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5090,7 +5090,7 @@
 "gloss": "BOX_HATCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5099,7 +5099,7 @@
 "gloss": "BOX_HATCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5108,7 +5108,7 @@
 "gloss": "BOX_HATCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5117,7 +5117,7 @@
 "gloss": "STAR_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5126,7 +5126,7 @@
 "gloss": "STAR_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5135,7 +5135,7 @@
 "gloss": "STAR_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5144,7 +5144,7 @@
 "gloss": "X_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5153,7 +5153,7 @@
 "gloss": "SPROUT_ARROW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5162,7 +5162,7 @@
 "gloss": "DUMBBELL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5171,7 +5171,7 @@
 "gloss": "DUMBBELL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5180,7 +5180,7 @@
 "gloss": "X_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5189,7 +5189,7 @@
 "gloss": "X_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5198,7 +5198,7 @@
 "gloss": "U_CUP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5207,7 +5207,7 @@
 "gloss": "U_CUP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5216,7 +5216,7 @@
 "gloss": "U_CUP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5225,7 +5225,7 @@
 "gloss": "HORN_SLASH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5234,7 +5234,7 @@
 "gloss": "HORN_SLASH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5243,7 +5243,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5252,7 +5252,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5261,7 +5261,7 @@
 "gloss": "JAR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5270,7 +5270,7 @@
 "gloss": "JAR_MOD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5279,7 +5279,7 @@
 "gloss": "JAR_PRONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5288,7 +5288,7 @@
 "gloss": "JAR_PRONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5297,7 +5297,7 @@
 "gloss": "JAR_PRONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5306,7 +5306,7 @@
 "gloss": "JAR_PRONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "pronged jar + interior strokes"
 },
 {
@@ -5315,7 +5315,7 @@
 "gloss": "JAR_PRONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5324,7 +5324,7 @@
 "gloss": "JAR_COMB·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5333,7 +5333,7 @@
 "gloss": "POD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "triple-bud pod"
 },
 {
@@ -5342,7 +5342,7 @@
 "gloss": "HORN_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "horns + lens arrows"
 },
 {
@@ -5351,7 +5351,7 @@
 "gloss": "HORN_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "plain paired horns"
 },
 {
@@ -5360,7 +5360,7 @@
 "gloss": "HORN_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5369,7 +5369,7 @@
 "gloss": "HORN_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5378,7 +5378,7 @@
 "gloss": "LENS_DOT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5387,7 +5387,7 @@
 "gloss": "LENS_X·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5396,7 +5396,7 @@
 "gloss": "LEAF_VEIN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5405,7 +5405,7 @@
 "gloss": "LENS_LENS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5414,7 +5414,7 @@
 "gloss": "LENS_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5423,7 +5423,7 @@
 "gloss": "LENS_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5432,7 +5432,7 @@
 "gloss": "LENS_SPOKE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5441,7 +5441,7 @@
 "gloss": "LENS_SLASH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5450,7 +5450,7 @@
 "gloss": "LENS_STROKE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5459,7 +5459,7 @@
 "gloss": "LENS_STEM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5468,7 +5468,7 @@
 "gloss": "LENS_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5477,7 +5477,7 @@
 "gloss": "DIAMOND·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5486,7 +5486,7 @@
 "gloss": "DIAMOND_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5495,7 +5495,7 @@
 "gloss": "DIAMOND_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5504,7 +5504,7 @@
 "gloss": "DIAMOND_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5513,7 +5513,7 @@
 "gloss": "DIAMOND_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5522,7 +5522,7 @@
 "gloss": "DIAMOND_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5531,7 +5531,7 @@
 "gloss": "DIAMOND_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5540,7 +5540,7 @@
 "gloss": "DIAMOND_CROSS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5549,7 +5549,7 @@
 "gloss": "DIAMOND_CROSS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5558,7 +5558,7 @@
 "gloss": "DIAMOND_CROSS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5567,7 +5567,7 @@
 "gloss": "SEMICIRCLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5576,7 +5576,7 @@
 "gloss": "SEMICIRCLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5585,7 +5585,7 @@
 "gloss": "SEMICIRCLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "ribbed half-moon"
 },
 {
@@ -5594,7 +5594,7 @@
 "gloss": "SEMICIRCLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "banded half-moon"
 },
 {
@@ -5603,7 +5603,7 @@
 "gloss": "CRESCENT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5612,7 +5612,7 @@
 "gloss": "CRESCENT_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5621,7 +5621,7 @@
 "gloss": "CRESCENT_STACK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5630,7 +5630,7 @@
 "gloss": "CRESCENT_STACK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5639,7 +5639,7 @@
 "gloss": "LENS_CURVE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5648,7 +5648,7 @@
 "gloss": "ARC_HATCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5657,7 +5657,7 @@
 "gloss": "S_CURVE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5666,7 +5666,7 @@
 "gloss": "S_CURVE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5675,7 +5675,7 @@
 "gloss": "FISH_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5684,7 +5684,7 @@
 "gloss": "FISH_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "fish + table + strokes"
 },
 {
@@ -5693,7 +5693,7 @@
 "gloss": "FISH_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5702,7 +5702,7 @@
 "gloss": "FISH_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5711,7 +5711,7 @@
 "gloss": "FISH_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5720,7 +5720,7 @@
 "gloss": "BIRD_EGG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "bird in egg"
 },
 {
@@ -5729,7 +5729,7 @@
 "gloss": "BIRD_EGG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5738,7 +5738,7 @@
 "gloss": "BIRD_EGG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5747,7 +5747,7 @@
 "gloss": "NUM_LONG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "5 long strokes"
 },
 {
@@ -5756,7 +5756,7 @@
 "gloss": "NUM_ENCLOSED·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "strokes under box lid"
 },
 {
@@ -5765,7 +5765,7 @@
 "gloss": "NUM_GRID·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "grid in brackets"
 },
 {
@@ -5774,7 +5774,7 @@
 "gloss": "STROKE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5783,7 +5783,7 @@
 "gloss": "PERSON·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5792,7 +5792,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5801,7 +5801,7 @@
 "gloss": "PERSON_OBJ·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5810,7 +5810,7 @@
 "gloss": "ROBED_FIG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5819,7 +5819,7 @@
 "gloss": "ROBED_FIG·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5828,7 +5828,7 @@
 "gloss": "LOOP_POLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5837,7 +5837,7 @@
 "gloss": "LOOP_DOUBLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5846,7 +5846,7 @@
 "gloss": "LOOP_DOUBLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5855,7 +5855,7 @@
 "gloss": "LOOP_DOUBLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5864,7 +5864,7 @@
 "gloss": "INSECT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5873,7 +5873,7 @@
 "gloss": "FISH_ROOF·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5882,7 +5882,7 @@
 "gloss": "INSECT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5891,7 +5891,7 @@
 "gloss": "CLAW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5900,7 +5900,7 @@
 "gloss": "TABLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5909,7 +5909,7 @@
 "gloss": "CROWN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5918,7 +5918,7 @@
 "gloss": "ANIMAL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "hatched quadruped (goat)"
 },
 {
@@ -5927,7 +5927,7 @@
 "gloss": "STEM_DOT·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5936,7 +5936,7 @@
 "gloss": "LEAF·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5945,7 +5945,7 @@
 "gloss": "LEAF·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5954,7 +5954,7 @@
 "gloss": "COMB·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5963,7 +5963,7 @@
 "gloss": "RAKE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5972,7 +5972,7 @@
 "gloss": "CROP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5981,7 +5981,7 @@
 "gloss": "CROP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5990,7 +5990,7 @@
 "gloss": "WATER·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -5999,7 +5999,7 @@
 "gloss": "BOWTIE_TRI·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6008,7 +6008,7 @@
 "gloss": "MOUNTAIN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6017,7 +6017,7 @@
 "gloss": "A_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6026,7 +6026,7 @@
 "gloss": "A_FRAME·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6035,7 +6035,7 @@
 "gloss": "TRESTLE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6044,7 +6044,7 @@
 "gloss": "ARROW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6053,7 +6053,7 @@
 "gloss": "GATE_ARROW·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6062,7 +6062,7 @@
 "gloss": "POLE_BOX·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6071,7 +6071,7 @@
 "gloss": "X_SIGN·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6080,7 +6080,7 @@
 "gloss": "U_CUP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6089,7 +6089,7 @@
 "gloss": "U_CUP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6098,7 +6098,7 @@
 "gloss": "HORN_SLASH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6107,7 +6107,7 @@
 "gloss": "UNKNOWN-FORM·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6116,7 +6116,7 @@
 "gloss": "JAR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6125,7 +6125,7 @@
 "gloss": "JAR_WHEEL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6134,7 +6134,7 @@
 "gloss": "JAR_WHEEL·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6143,7 +6143,7 @@
 "gloss": "HORN_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "paired horns w/ curl"
 },
 {
@@ -6152,7 +6152,7 @@
 "gloss": "HORN_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "horns variant"
 },
 {
@@ -6161,7 +6161,7 @@
 "gloss": "HORN_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "horns + 3 buds"
 },
 {
@@ -6170,7 +6170,7 @@
 "gloss": "CRESCENT_PAIR·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6179,7 +6179,7 @@
 "gloss": "LENS_NOTCH·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6188,7 +6188,7 @@
 "gloss": "NET_CONE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6197,7 +6197,7 @@
 "gloss": "BERRY·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6206,7 +6206,7 @@
 "gloss": "BERRY·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6215,7 +6215,7 @@
 "gloss": "LENS_STROKE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6224,7 +6224,7 @@
 "gloss": "DIAMOND_CROSS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6233,7 +6233,7 @@
 "gloss": "DIAMOND_CROSS·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6242,7 +6242,7 @@
 "gloss": "CRESCENT_STACK·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6251,7 +6251,7 @@
 "gloss": "LENS_CURVE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6260,7 +6260,7 @@
 "gloss": "S_CURVE·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6269,7 +6269,7 @@
 "gloss": "FISH_COMP·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": ""
 },
 {
@@ -6278,7 +6278,7 @@
 "gloss": "PERSON_HEAD·RARE?",
 "assumption": "A15",
 "confidence": 20,
-"status": "FAMILY-ONLY",
+"status": "UNDECIPHERED",
 "shape": "figure w/ headdress"
 }
 ]

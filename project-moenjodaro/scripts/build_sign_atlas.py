@@ -34,6 +34,17 @@ try:
     lex3_map = {r["sign"]: r for _, r in lex3.iterrows()}
 except FileNotFoundError:
     lex3_map = {}
+# A16 paradigm-class glosses (round 7 Kober grid): weak signs in a class with a strong anchor
+a16_map = {}
+try:
+    pc = pd.read_csv(os.path.join(ROOT, "decipherments", "paradigm_classes.csv"), dtype=str).fillna("")
+    for _, r in pc.iterrows():
+        for g in str(r["members"]).split():
+            strong = g in LEX and LEX[g][2] >= 45
+            if not strong and r["anchor_gloss"] and r["anchor_gloss"] != "?":
+                a16_map[g] = f"~class-of[{r['anchor_gloss']}] ({r['class']})"
+except FileNotFoundError:
+    pass
 
 # corpus frequencies from the working set (reading-order independent)
 work = pd.read_csv(os.path.join(ROOT, "data", "processed", "harappan_corpus_working.csv"), dtype=str).fillna("")
@@ -72,10 +83,13 @@ for _, r in signs.iterrows():
     elif g in ind_map:
         gloss, aid, conf = ind_map[g]["induced_gloss"], "A13", int(float(ind_map[g]["confidence"] or 0))
         status = "PARTIAL"
+    elif g in a16_map:
+        gloss, aid, conf = a16_map[g], "A16", 44
+        status = "NEW-PROPOSAL"
     elif g in lex3_map:
         r3 = lex3_map[g]
         gloss, aid, conf = r3["gloss"], "A15", int(float(r3["confidence"] or 0))
-        status = "FAMILY-ONLY" if r3["role"] == "RARE" else "EXTRAPOLATED"
+        status = "UNDECIPHERED" if r3["role"] == "RARE" else "NEW-PROPOSAL"
     shape = tax_map.get(g, {}).get("Shape_Description", "") if g in tax_map else ""
     records.append({"sign": g, "freq": n, "gloss": gloss, "assumption": aid,
                     "confidence": conf, "status": status, "shape": shape})
@@ -102,12 +116,19 @@ with open(os.path.join(ROOT, "decipherments", "sign_status_table.md"), "w", enco
     f.write(hdr + table(records, "../data/derived/sign_atlas") + "\n")
 
 und = [x for x in records if x["status"] == "UNDECIPHERED"]
-u_hdr = ("# Undeciphered Signs\n\nEvery sign with NO assigned functional gloss after round 2, "
-         "with its glyph image, corpus frequency, and vision shape-note where available. "
-         f"Sorted by frequency — the top of this list is the research frontier.\n\n**{len(und)} undeciphered signs "
-         f"({sum(x['freq'] for x in und)} tokens, {round(sum(x['freq'] for x in und)/max(1,sum(x['freq'] for x in records))*100,1)}% of corpus tokens)**\n\n")
+newp = [x for x in records if x["status"] == "NEW-PROPOSAL"]
+u_hdr = ("# Undeciphered & Newly-Proposed Signs\n\n"
+         "Two lists. **Part 1 — STILL UNDECIPHERED**: no functional proposal beyond a shape family "
+         "(rare signs, statistically unreadable). **Part 2 — PREVIOUSLY UNDECIPHERED, NOW FILLED BY THIS "
+         "PROJECT**: signs that had no reading in any prior catalog work here, carrying OUR proposals "
+         "(A15 behavioral-role extrapolation; A16 paradigm-class from the Kober grid) — all HYPOTHESIS-tier, "
+         "each a falsifiable positional prediction.\n\n"
+         f"**Part 1: {len(und)} still undeciphered ({sum(x['freq'] for x in und)} tokens) · "
+         f"Part 2: {len(newp)} newly proposed ({sum(x['freq'] for x in newp)} tokens)**\n\n## Part 1 — Still undeciphered\n\n")
 with open(os.path.join(ROOT, "decipherments", "undeciphered_signs.md"), "w", encoding="utf8") as f:
-    f.write(u_hdr + table(und, "../data/derived/sign_atlas") + "\n")
+    f.write(u_hdr + table(und, "../data/derived/sign_atlas") +
+            "\n\n## Part 2 — Previously undeciphered, now filled by this project (A15/A16)\n\n" +
+            table(newp, "../data/derived/sign_atlas") + "\n")
 
 print(json.dumps({"total": len(records), **counts,
                   "undeciphered_tokens": sum(x['freq'] for x in und),
