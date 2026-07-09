@@ -1,0 +1,169 @@
+{
+"rule_usage": {
+"R12": 2209,
+"R11": 2038,
+"R10": 1465,
+"R3": 1077,
+"R7": 1048,
+"R10b": 838,
+"R9": 567,
+"R8": 383,
+"R4": 381,
+"R8b": 371,
+"R6": 356,
+"R2d": 317,
+"R5": 262,
+"R2a": 100,
+"R2b": 43,
+"R2c": 36,
+"R2e": 6
+},
+"n_texts": 3593,
+"fully_rule_translated": 1384,
+"examples": [
+{
+"Artifact_ID": "IWDB:158",
+"Site": "Gola Dhoro (Bagasra)",
+"Sequence": "G861 G893 G140 G002 G235 G002",
+"Rule_Translation": "HOUSE[diamond]: CRESC[C1] PERSON[whisk-bearer] 2A\u00d7fish\u00b7roofed 2A (open-record)",
+"Rules_Fired": "R11+R3+R4+R6+R8+R9",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "IWDB:4237",
+"Site": "Dholavira",
+"Sequence": "G705 G390 G002 G388 G032 G151",
+"Rule_Translation": "\u00abvessel\u00b7a\u00bb close[T4]\u00b7medial 2A\u00d7pipal 2B PERSON[elder\u00b71] (open-record)",
+"Rules_Fired": "R10b+R11+R3+R4+R7+R9",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:70.1",
+"Site": "Chanhu-daro",
+"Sequence": "G235 G240 G740 G151 G031 G032",
+"Rule_Translation": "\u00abfish\u00b7roofed\u00bb \u00abfish\u00b7crossed\u00bb close[T1]\u00b7medial PERSON[elder\u00b71] 1B 2B (open-record)",
+"Rules_Fired": "R10b+R11+R3+R7+R9",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:71.1",
+"Site": "Chanhu-daro",
+"Sequence": "G861 G002 G235 G220 G740 G031 G032",
+"Rule_Translation": "EMBLEM[diamond-2] \u00abfish\u00b7roofed\u00bb \u00abfish\u00bb close[T1]\u00b7medial 1B 2B (open-record)",
+"Rules_Fired": "R10b+R11+R2d+R3+R7",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:95.1",
+"Site": "Chanhu-daro",
+"Sequence": "G002 G798 G240 G705 G033 G520",
+"Rule_Translation": "2A CRESC[C2p] \u00abfish\u00b7crossed\u00bb vessel\u00b7a:3B(enum) \u2014CLOSE[T3\u00b7noun-class]",
+"Rules_Fired": "R10+R3+R5+R6+R7",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:97.1",
+"Site": "Chanhu-daro",
+"Sequence": "G240 G705 G033 G803 G233 G151",
+"Rule_Translation": "\u00abfish\u00b7crossed\u00bb vessel\u00b7a:3B(enum) \u00ableaf\u00b7Y\u00bb \u00abfish\u00b7scored\u00bb PERSON[elder\u00b71] (open-record)",
+"Rules_Fired": "R11+R5+R7+R9",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:98.1",
+"Site": "Chanhu-daro",
+"Sequence": "G817 G002 G032 G220 G231 G740",
+"Rule_Translation": "EMBLEM[oval-2] 2B\u00d7fish \u00abfish\u00b7dotted\u00bb \u2014CLOSE[T1]",
+"Rules_Fired": "R10+R2d+R4+R7",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:158.1",
+"Site": "Gola Dhoro (Bagasra)",
+"Sequence": "G861 G893 G140 G002 G235 G002",
+"Rule_Translation": "HOUSE[diamond]: CRESC[C1] PERSON[whisk-bearer] 2A\u00d7fish\u00b7roofed 2A (open-record)",
+"Rules_Fired": "R11+R3+R4+R6+R8+R9",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:199.1",
+"Site": "Harappa",
+"Sequence": "G692 G060 G798 G240 G220 G520",
+"Rule_Translation": "EMBLEM[X-heavy\u00b7linked] CRESC[C2p] \u00abfish\u00b7crossed\u00bb \u00abfish\u00bb \u2014CLOSE[T3\u00b7noun-class]",
+"Rules_Fired": "R10+R2c+R6+R7",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:322.1",
+"Site": "Harappa",
+"Sequence": "G803 G415 G231 G706 G033 G520",
+"Rule_Translation": "\u00ableaf\u00b7Y\u00bb \u00abrake\u00bb \u00abfish\u00b7dotted\u00bb vessel\u00b7b:3B(enum) \u2014CLOSE[T3\u00b7noun-class]",
+"Rules_Fired": "R10+R5+R7",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:939.1",
+"Site": "Harappa",
+"Sequence": "G692 G060 G798 G240 G231 G904 G740",
+"Rule_Translation": "EMBLEM[X-heavy\u00b7linked] CRESC[C2p] \u00abfish\u00b7crossed\u00bb \u00abfish\u00b7dotted\u00bb CRESC[C2] \u2014CLOSE[T1]",
+"Rules_Fired": "R10+R2c+R6+R7",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "LIPI:1060.1",
+"Site": "Harappa",
+"Sequence": "G817 G002 G235 G001 G803 G001",
+"Rule_Translation": "EMBLEM[oval-2] fish\u00b7roofed:1A(enum) leaf\u00b7Y:1A(enum) (open-record)",
+"Rules_Fired": "R11+R2d+R5",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "IWDB:5",
+"Site": "Allahdino",
+"Sequence": "G235 G740",
+"Rule_Translation": "\u00abfish\u00b7roofed\u00bb \u2014CLOSE[T1]",
+"Rules_Fired": "R10+R7",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "IWDB:16",
+"Site": "Altyn Depe",
+"Sequence": "G390 G415",
+"Rule_Translation": "close[T4]\u00b7medial \u00abrake\u00bb (open-record)",
+"Rules_Fired": "R10b+R11+R7",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "IWDB:26",
+"Site": "Banawali",
+"Sequence": "G001 G520",
+"Rule_Translation": "1A \u2014CLOSE[T3\u00b7noun-class]",
+"Rules_Fired": "R10+R3",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "IWDB:52",
+"Site": "Bhirrana",
+"Sequence": "G820 G002 G002 G235 G002",
+"Rule_Translation": "EMBLEM[wheel-2] 2A\u00d7fish\u00b7roofed 2A (open-record)",
+"Rules_Fired": "R11+R2d+R3+R4",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "IWDB:127",
+"Site": "Dholavira",
+"Sequence": "G032 G892 G151",
+"Rule_Translation": "2B CRESC[C1] PERSON[elder\u00b71] (open-record)",
+"Rules_Fired": "R11+R3+R6+R9",
+"Untranslated_Tokens": 0
+},
+{
+"Artifact_ID": "IWDB:128",
+"Site": "Dholavira",
+"Sequence": "G019 G156",
+"Rule_Translation": "9S PERSON[elder\u00b73] (open-record)",
+"Rules_Fired": "R11+R3+R9",
+"Untranslated_Tokens": 0
+}
+]
+}

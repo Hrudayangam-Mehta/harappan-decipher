@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/atlas", label: "Atlas" },
   { href: "/deciphered", label: "Texts Deciphered" },
   { href: "/astral", label: "Astral" },
+  { href: "/novelty", label: "Novelty" },
   { href: "/visualizations", label: "Visualizations" },
   { href: "/hypotheses", label: "Hypotheses" },
   { href: "/decipherment", label: "Decipherment" },
