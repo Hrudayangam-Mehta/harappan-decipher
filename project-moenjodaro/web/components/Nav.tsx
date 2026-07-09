@@ -10,6 +10,7 @@ const LINKS = [
   { href: "/signs", label: "Signs" },
   { href: "/atlas", label: "Atlas" },
   { href: "/deciphered", label: "Texts Deciphered" },
+  { href: "/astral", label: "Astral" },
   { href: "/visualizations", label: "Visualizations" },
   { href: "/hypotheses", label: "Hypotheses" },
   { href: "/decipherment", label: "Decipherment" },

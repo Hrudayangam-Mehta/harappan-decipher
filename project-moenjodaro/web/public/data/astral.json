@@ -1,0 +1,252 @@
+{
+"key_epochs_BCE": {
+"Alcyone (Pleiades / Krittika)": 2295,
+"Aldebaran (Rohini)": 2996,
+"Spica (Chitra)": 12592,
+"Regulus (Magha)": 8726,
+"Antares (Jyeshtha)": 15880
+},
+"drift": [
+{
+"year": -4000,
+"Alcyone": 336.2,
+"Aldebaran": 346.0,
+"Spica": 120.0,
+"Regulus": 66.0,
+"Antares": 165.9
+},
+{
+"year": -3750,
+"Alcyone": 339.7,
+"Aldebaran": 349.5,
+"Spica": 123.5,
+"Regulus": 69.5,
+"Antares": 169.4
+},
+{
+"year": -3500,
+"Alcyone": 343.2,
+"Aldebaran": 353.0,
+"Spica": 127.0,
+"Regulus": 73.0,
+"Antares": 172.9
+},
+{
+"year": -3250,
+"Alcyone": 346.7,
+"Aldebaran": 356.5,
+"Spica": 130.5,
+"Regulus": 76.5,
+"Antares": 176.4
+},
+{
+"year": -3000,
+"Alcyone": 350.2,
+"Aldebaran": 359.9,
+"Spica": 134.0,
+"Regulus": 80.0,
+"Antares": 179.9
+},
+{
+"year": -2750,
+"Alcyone": 353.6,
+"Aldebaran": 3.4,
+"Spica": 137.5,
+"Regulus": 83.5,
+"Antares": 183.4
+},
+{
+"year": -2500,
+"Alcyone": 357.1,
+"Aldebaran": 6.9,
+"Spica": 141.0,
+"Regulus": 87.0,
+"Antares": 186.9
+},
+{
+"year": -2250,
+"Alcyone": 0.6,
+"Aldebaran": 10.4,
+"Spica": 144.5,
+"Regulus": 90.5,
+"Antares": 190.4
+},
+{
+"year": -2000,
+"Alcyone": 4.1,
+"Aldebaran": 13.9,
+"Spica": 148.0,
+"Regulus": 94.0,
+"Antares": 193.9
+},
+{
+"year": -1750,
+"Alcyone": 7.6,
+"Aldebaran": 17.4,
+"Spica": 151.4,
+"Regulus": 97.4,
+"Antares": 197.4
+},
+{
+"year": -1500,
+"Alcyone": 11.1,
+"Aldebaran": 20.9,
+"Spica": 154.9,
+"Regulus": 100.9,
+"Antares": 200.9
+},
+{
+"year": -1250,
+"Alcyone": 14.6,
+"Aldebaran": 24.4,
+"Spica": 158.4,
+"Regulus": 104.4,
+"Antares": 204.4
+},
+{
+"year": -1000,
+"Alcyone": 18.1,
+"Aldebaran": 27.9,
+"Spica": 161.9,
+"Regulus": 107.9,
+"Antares": 207.9
+},
+{
+"year": -750,
+"Alcyone": 21.6,
+"Aldebaran": 31.4,
+"Spica": 165.4,
+"Regulus": 111.4,
+"Antares": 211.3
+},
+{
+"year": -500,
+"Alcyone": 25.1,
+"Aldebaran": 34.9,
+"Spica": 168.9,
+"Regulus": 114.9,
+"Antares": 214.8
+},
+{
+"year": -250,
+"Alcyone": 28.6,
+"Aldebaran": 38.4,
+"Spica": 172.4,
+"Regulus": 118.4,
+"Antares": 218.3
+},
+{
+"year": 0,
+"Alcyone": 32.1,
+"Aldebaran": 41.9,
+"Spica": 175.9,
+"Regulus": 121.9,
+"Antares": 221.8
+},
+{
+"year": 250,
+"Alcyone": 35.6,
+"Aldebaran": 45.3,
+"Spica": 179.4,
+"Regulus": 125.4,
+"Antares": 225.3
+},
+{
+"year": 500,
+"Alcyone": 39.0,
+"Aldebaran": 48.8,
+"Spica": 182.9,
+"Regulus": 128.9,
+"Antares": 228.8
+},
+{
+"year": 750,
+"Alcyone": 42.5,
+"Aldebaran": 52.3,
+"Spica": 186.4,
+"Regulus": 132.4,
+"Antares": 232.3
+},
+{
+"year": 1000,
+"Alcyone": 46.0,
+"Aldebaran": 55.8,
+"Spica": 189.9,
+"Regulus": 135.9,
+"Antares": 235.8
+},
+{
+"year": 1250,
+"Alcyone": 49.5,
+"Aldebaran": 59.3,
+"Spica": 193.4,
+"Regulus": 139.4,
+"Antares": 239.3
+},
+{
+"year": 1500,
+"Alcyone": 53.0,
+"Aldebaran": 62.8,
+"Spica": 196.8,
+"Regulus": 142.8,
+"Antares": 242.8
+},
+{
+"year": 1750,
+"Alcyone": 56.5,
+"Aldebaran": 66.3,
+"Spica": 200.3,
+"Regulus": 146.3,
+"Antares": 246.3
+},
+{
+"year": 2000,
+"Alcyone": 60.0,
+"Aldebaran": 69.8,
+"Spica": 203.8,
+"Regulus": 149.8,
+"Antares": 249.8
+}
+],
+"uma_note": "In 2500 BCE the celestial pole stood near Thuban (Draco); the Seven Sages (Ursa Major) rode far higher than today \u2014 Dubhe at declination ~+71\u00b0 was CIRCUMPOLAR from Mohenjo-daro (limit +62.7\u00b0 at 27.3\u00b0N): the 'Seven' never set. Today it dips below the horizon there. A never-setting Seven is exactly the sky a 3rd-millennium observer at Mohenjo-daro would canonize.",
+"corpus_tests": {
+"G016": {
+"name": "six (stacked)",
+"texts": 30,
+"with_fish": 14,
+"expected_if_independent": 7.7,
+"ratio": 1.81
+},
+"G017": {
+"name": "seven (stacked)",
+"texts": 51,
+"with_fish": 15,
+"expected_if_independent": 13.2,
+"ratio": 1.14
+},
+"G055": {
+"name": "twelve (grid)",
+"texts": 53,
+"with_fish": 15,
+"expected_if_independent": 13.7,
+"ratio": 1.1
+},
+"CRESCENT": {
+"name": "crescent family (lunar?)",
+"texts": 326,
+"with_fish": 113,
+"expected_if_independent": 84.1,
+"ratio": 1.34
+},
+"_verified": {
+"six_before_fish": 12,
+"seven_before_fish": 0,
+"seven_expected": 8.09,
+"note": "from rebus_stress_test.json: [6][FISH] exists (all G016+G220), [7][FISH] significantly avoided"
+}
+},
+"harappan_window": [
+-2600,
+-1900
+]
+}

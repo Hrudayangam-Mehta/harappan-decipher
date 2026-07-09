@@ -31,21 +31,31 @@ FISH = {"G219","G220","G231","G233","G235","G240","G242","G243"}
 JAR = {"G740","G741","G742","G760"}
 HEAD = {"G817","G820","G861","G920","G550","G692","G503","G790","G850"}
 
-CURATED = {  # flagship hand translations (operator voice / suffix voice)
- "LIPI:3633.1": ("Marked-fish [consignment]: three jar-measures; one leaf-good; one pipal-good — received/due.",
-                  "[Of] Marked-Fish: the three-jar-measure, one-leaf, one-pipal [allocation]-CLOSE."),
- "LIPI:3561.1": ("[Oval-office]: two — marked-fish and roofed-fish — three jar-measures — issued.",
-                  "[Oval]-2: fish4-fish3 of the three-jar-measure — [arrow-class close]."),
- "LIPI:3278.1": ("[Oval-office]: two — fish and dotted-fish — three jar-measures — issued.",
-                  "[Oval]-2: fish1-fish5 of the three-jar-measure — [arrow-class close]."),
- "LIPI:1020.1": ("[Office-curve, X-marked]: 2(A) 2(B) — fish, roofed-fish, leaf-goods — 3(A), ten(?), 2(B) — under the standard — closed — received.",
-                  "[Curve-office]-X: 2-2 fish roofed-fish leaf, 3-ten-2, standard-[rake close]-[CLOSE]."),
- "LIPI:228.1": ("Received/due: twenty(?), two(B), one(A), one(B) — a pure quantity docket.",
-                 "The twenty-two-one-one [holding]-CLOSE."),
- "LIPI:2768.1": ("[Office-oval]: 2 — [office-cone], peaks, [curve], pole — by authority — received/due.",
-                  "[Oval]-2 [title chain] -authority-CLOSE (honorific stack)."),
- "LIPI:2853.1": ("[Office-wheel]: one — leaf, crossed-fish, [A-frame], leaf — person — received/due.",
-                  "[Wheel]-1: leaf crossed-fish leaf [role]-CLOSE."),
+CURATED = {  # flagship sentences: (panel-synthesis voice / Dravidian-lens voice) — round 5
+ "LIPI:3633.1": ("Office of the marked-fish jar-store: the standard lot — three great measures, one small of veined leaf, one of pipal leaf — booked in. (duplicate proves an office title, not a person)",
+                  "Dravidian lens: three great vessels of scored fish and a measure of veined leaf — goods of the King's house (pipal+jar = aracan, SPECULATIVE) — sealed complete."),
+ "LIPI:3561.1": ("From the [Two-Oval] house: cured fish of two grades with three great jar-measures — certified by the bison corporation and released for dispatch. (HEADER+2 = fused emblem, bonding 100% fixity)",
+                  "Dravidian lens: from the notched-Oval house, two small measures each of scored and thatch-cured fish — three great vessels in all — and so the lot is delivered (neuter arrow close)."),
+ "LIPI:3278.1": ("From the [Two-Oval] house: fish of the plain and dotted grades with three great jar-measures — certified by the unicorn corporation and released for dispatch. (same form as M-1226, slots refilled)",
+                  "Dravidian lens: two small measures each of plain and spotted fish (pulli-min, SPECULATIVE) — three great vessels — delivered."),
+ "LIPI:1020.1": ("Lens-house consignment: two small and two great measures of fish, roofed-fish and leaf; three small at the crescent-term; two great of pole-crates — raked in, all received.",
+                  "Dravidian lens: the Boat-house account of the X-clan — received under the Ploughman's seal (uzhavan, SPECULATIVE)."),
+ "LIPI:228.1": ("Received: two great, one small; one great more at the double-crescent term — settled. (numbers-only chit; context supplied the commodity, as in Uruk numerical tablets)",
+                 "Dravidian lens: a bare tally — the total stands to his account."),
+ "LIPI:2768.1": ("The Oval house takes in two lots of striped-cone goods from the three-peaks country via the lens-house station, under the four-branch standard — jarred, pronged shut, and booked.",
+                  "Dravidian lens: down from the Mountain (malai, SPEC) — booked to the Jar-steward (kalam-an = pronged-jar+jar read as one agglutinated word, SPECULATIVE)."),
+ "LIPI:2853.1": ("Spoked-lens establishment: one leaf-lot of crossed fish, processed at the rake-frame and re-packed in leaf — certified by the dancer-official, booked in. (the LEAF repetition brackets two packing stages)",
+                  "Dravidian lens: the Wheel-house issues one leaf-wrapped bundle of split fish; the Leaf-man takes it as his own (SPECULATIVE)."),
+ "LIPI:2832.1": ("Spoked-lens establishment: two units — roofed, crossed and dotted fish grades — cleared for dispatch; the Y-jars pronged shut and booked; annex: three great measures attested by the lens-in-lens, the claw, and the Archer of the Y-branch, for the Oval house.",
+                  "Dravidian lens: three-clause booking — Wheel-house, Jar-steward, Bowman of the Branch (villavan, SPECULATIVE)."),
+ "LIPI:3077.1": ("The heavy-X linkman books the bird-and-hook goods, and likewise the veined leaf — he being the Archer of the Bud-Standard — one double-measure, one single (the frozen standard-issue stamp).",
+                  "Dravidian lens: two shares entered; the Bowman under the Bud-standard draws the standard issue."),
+ "LIPI:2551.1": ("Double-gable bureau standing order — one measure of roofed and plain fish, dispatched under the heavy-X hook and booked — sealed by the officer of the hatched-pennant, rayed-circle and notched-diamond emblems — one double-measure, one single, first grade.",
+                  "Dravidian lens: the individual counterfoil of one disbursement round (singular person, three-emblem signature)."),
+ "LIPI:2757.1": ("Double-gable bureau standing order — same issue as its twin — sealed by the Four of the bowtie-hook house — one double-measure, one single, first grade. (bureau formula outranks the clan animal)",
+                  "Dravidian lens: nalvar 'the Four' — the personal-collective numeral; singular-vs-collective is itself a Dravidian grammatical contrast (SPECULATIVE)."),
+ "LIPI:3150.1": ("Spoked-lens establishment, two units: two great of Y-leaf, two of fish, two small of roofed-fish — the whisk-bearer attending — one great lot to the diamond-house; ledger line left OPEN (no closing sign = running entry).",
+                  "Dravidian lens: an open ledger line, left without a closing suffix."),
 }
 
 df = pd.read_csv(os.path.join(ROOT, "data/processed/harappan_corpus_working.csv"), dtype=str).fillna("")
