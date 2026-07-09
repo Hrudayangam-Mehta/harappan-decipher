@@ -31,6 +31,33 @@ FISH = {"G219","G220","G231","G233","G235","G240","G242","G243"}
 JAR = {"G740","G741","G742","G760"}
 HEAD = {"G817","G820","G861","G920","G550","G692","G503","G790","G850"}
 
+CURATED_AUDITED = {  # POST-AUDIT canonical renderings (critical_translation_review.md): E+C only
+ "LIPI:3633.1": ("Fixed 8-sign formula: [«fish»? damaged zone] · [«vessel» 3(B) — binding uncertain, NOUN-NUM order] · [1(A) «leaf»] · [1(A) «pipal»] · [close T1]. Recurs verbatim on a second object; head slot paradigmatic. No commodity identity or transaction verb is licensed.",
+                  "Audit: 'Marked-fish consignment... received/due' RETRACTED — head sign in photo damage; leftward binding violation corrected."),
+ "LIPI:3561.1": ("One frame, two fillings: [G817+2 bonded emblem — the 2 is frame, not a count] · [«fish»-a «fish»-b, paradigmatic slots] · [«vessel» 3(B)] · [arrow-close, concord-selected]. What the fish diacritics distinguish is unknown.",
+                  "Audit: 'certified by the bison corporation and released for dispatch' RETRACTED — nothing ties the motif to certification; 'issued' is analogy only."),
+ "LIPI:3278.1": ("Twin of M-1226: identical frame, fish slots refilled («fish» + «dotted fish»). The frame is proven by replication; its meaning is not.",
+                  "Audit: corporation/dispatch prose RETRACTED as for its twin."),
+ "LIPI:1020.1": ("[G921 header (LEAP-2)] [G690] [2(A) 2(B)] [«fish» «roofed-fish» «leaf»] [3(A) CRESC? 2(B) — composite values unproven] [⟨G590⟩ unread] [rake-close][T1]. A multi-commodity, multi-register record shape.",
+                  "Audit: 'pole-crates', 'crescent-term' RETRACTED (G590 unread; no distributional support for calendar reading)."),
+ "LIPI:228.1": ("2(B) · 1(A) · CRESC-2 · 1(B) — T1-close. A pure quantity docket in three registers; if A4/A5 hold, one composite total. The commodity was carried by context, not written.",
+                 "Audit: 'settled at the double-crescent term' RETRACTED — the quantity reading is canonical, the calendar reading retired."),
+ "LIPI:2768.1": ("[G817+2 bonded emblem] [⟨G503⟩⟨G460⟩⟨G921⟩⟨G070⟩ — four unread medial signs] [G760+G740 bonded compound close]. No quantities, no counted nouns: the emblem/authority end of the genre. Its value: the compound close attaches to non-commodity texts — evidence FOR bound morphology.",
+                  "Audit: the entire import itinerary ('striped-cone goods from the three-peaks country...') RETRACTED IN FULL — the project's clearest overreach."),
+ "LIPI:2853.1": ("[G820 header] [1(A) «leaf»] [«fish-x»] [⟨G472⟩ unread] [«leaf»] [G100 person-class] [T1]. Honest news: the rare LEAF repetition against a 95% non-repetition baseline — real, unexplained structure.",
+                  "Audit: 'processed at the rake-frame, certified by the dancer-official' RETRACTED (G472 unread; G100 conf 45)."),
+ "LIPI:2832.1": ("13 of 17 signs read (audit reverted the silent 17/17 inflation): Block A [G820+2][«fish»×3][arrow][⟨G466⟩][«vessel₂»][G760+G740]; Block B [3(B)][⟨G809⟩⟨G308⟩][G125][branch-close][G817][⟨G953⟩].",
+                  "Audit: 'attested by the lens-in-lens, the claw and the Archer' RETRACTED — hapax + n≤5 signs cannot carry witness prose."),
+ "LIPI:3077.1": ("[G692+G060 bonded] [FROZEN-BLOCK (bird-hook-X): a closing formula, NOT goods] [T1] ‖ [G692+G060] [«leaf»] [T1] ‖ [G125] [⟨G374⟩] [1 «double-lens» 1 — frozen stamp, function unknown]. Two parallel closed clauses + annex.",
+                  "Audit: 'the heavy-X linkman books the bird-and-hook goods' RETRACTED — contradicted our own frozen-block discovery."),
+ "LIPI:2551.1": ("Shared 9-sign frame [G920 header][1(A)][«fish»×2][arrow][G692+G060][⟨G482⟩][T1] + divergent tail of rare signs ending in the [1 «double-lens» 1] stamp. The tails distinguish the two objects; what they encode is UNDETERMINED (party-reading rejected, p=0.458).",
+                  "Audit: 'sealed by the officer of the three emblems' RETRACTED — revived the rejected LEAP-1."),
+ "LIPI:2757.1": ("Twin of LIPI:2551.1: same frame, different rare-sign tail, same closing stamp. Tail meaning undetermined; G004 is the numeral four (conf 85), not 'the Four'.",
+                  "Audit: 'the Four of the bowtie-hook house' RETRACTED — a conf-85 numeral was read as a Sangam-era social title."),
+ "LIPI:3150.1": ("[G820+2 emblem] [«leaf» 2(B)] [«fish» 2(A)] [«roofed-fish» 2(A)] [G140 person-class] [⟨G850⟩] [1(B)] — NO terminal: an OPEN record. (The one round-5 insight that survived audit intact.)",
+                  "Audit: multi-party ledger prose trimmed to evidenced structure."),
+}
+
 CURATED = {  # flagship sentences: (panel-synthesis voice / Dravidian-lens voice) — round 5
  "LIPI:3633.1": ("Office of the marked-fish jar-store: the standard lot — three great measures, one small of veined leaf, one of pipal leaf — booked in. (duplicate proves an office title, not a person)",
                   "Dravidian lens: three great vessels of scored fish and a measure of veined leaf — goods of the King's house (pipal+jar = aracan, SPECULATIVE) — sealed complete."),
@@ -128,7 +155,7 @@ def add(row, gid, pinned=False):
         safe = re.sub(r"[^A-Za-z0-9._-]", "_", aid) + ".jpg"
         shutil.copyfile(os.path.join(ROOT, src), os.path.join(SEALS, safe))
         img = f"/seals/{safe}"
-    op, sx = CURATED.get(aid, ("", ""))
+    op, sx = CURATED_AUDITED.get(aid, CURATED.get(aid, ("", "")))
     records.append({
         "id": aid, "site": row["Find_Spot"], "motif": row["Motif_Class"],
         "object": row["Object_Type"], "group": gid, "pinned": pinned,

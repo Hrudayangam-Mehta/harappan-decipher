@@ -1,3 +1,5 @@
+﻿> [!] RETRACTION NOTICE (2026-07-08): This file contains renderings superseded or retracted by the critical translation audit. Canonical corrected translations: reports/critical_translation_review.md. Known defects in this file are enumerated there.
+
 # Round 6 — Sign Constellations, All Member Texts Deciphered
 **Child-eye, period-true voice (LEX4).** A constellation = three signs that recur together (order-free) in ≥8 texts. Every working-corpus text containing the full trio is read below/in `constellation_readings.csv`. Tier: EXPERIMENTAL.
 
@@ -101,3 +103,4 @@
 - **LIPI:3374.1** (Mohenjo-daro): [G371] · harrow on pole [close] · one stick · person with two staves · sown field plot [allotment]
 - **LIPI:3605.1** (Mohenjo-daro): [G747] · one stick · person with two staves · sown field plot [allotment]
 - …and 4 more in `constellation_readings.csv`
+

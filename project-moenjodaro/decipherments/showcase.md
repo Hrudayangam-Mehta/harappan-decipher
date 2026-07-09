@@ -1,3 +1,5 @@
+﻿> [!] RETRACTION NOTICE (2026-07-08): This file contains renderings superseded or retracted by the critical translation audit. Canonical corrected translations: reports/critical_translation_review.md. Known defects in this file are enumerated there.
+
 # Showcase Readings — EXPERIMENTAL
 Curated from `readings_all.csv` (highest coverage × confidence), with interpretation.
 Subscripts: ₁ short-stroke unit · ₂ long-stroke unit · ₛ stacked register. All caveats in `ASSUMPTIONS.md` apply. **No phonetic values are used anywhere.**
@@ -62,3 +64,4 @@ Gate/entry mark opening, double-jar authority close — plausibly a checkpoint o
 - If crescents turn out not to compose with strokes on the 176 co-occurrence texts → A4 falls, "TWENTY?" et al. become mere signs.
 - If G740-final and G400-final populations show no genre/economic difference → the operator semantics (A6) fall back to "terminal class marker".
 The tests are queued in `reports/research_frontiers.md`. The readings survive or die by them.
+

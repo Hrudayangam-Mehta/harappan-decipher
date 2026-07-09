@@ -16,8 +16,8 @@ Pure numeric records closed by the jar sign: quantities in one or more registers
 | 2₂ | 1₁ | TWENTY? | 1₂ | RECEIVED/DUE |
 | CONF | CONF | SUPP | CONF | CONF |
 
-**Operator voice:** Received: two great, one small; one great more at the double-crescent term — settled. (numbers-only chit; context supplied the commodity, as in Uruk numerical tablets)
-**Suffix voice:** Dravidian lens: a bare tally — the total stands to his account.
+**Operator voice:** 2(B) · 1(A) · CRESC-2 · 1(B) — T1-close. A pure quantity docket in three registers; if A4/A5 hold, one composite total. The commodity was carried by context, not written.
+**Suffix voice:** Audit: 'settled at the double-crescent term' RETRACTED — the quantity reading is canonical, the calendar reading retired.
 
 ### SSC:3500-4000:358 — unprovenanced · no motif · 2L [SUPPORTED]
 | ![G002](../web/public/signs/G002.png) | ![G741](../web/public/signs/G741.png) | ![G003](../web/public/signs/G003.png) | ![G900](../web/public/signs/G900.png) | ![G740](../web/public/signs/G740.png) |
@@ -186,8 +186,8 @@ Texts closed by the arrow after a [container][numeral] phrase — the [G705 3(B)
 | OFFICE-OVAL | 2₁ | FISH₄(marked) | FISH₃(roofed) | JAR-OF-X₁ | 3₂ | ISSUED? |
 | SUPP | CONF | SUPP | SUPP | HYPO | CONF | SUPP |
 
-**Operator voice:** From the [Two-Oval] house: cured fish of two grades with three great jar-measures — certified by the bison corporation and released for dispatch. (HEADER+2 = fused emblem, bonding 100% fixity)
-**Suffix voice:** Dravidian lens: from the notched-Oval house, two small measures each of scored and thatch-cured fish — three great vessels in all — and so the lot is delivered (neuter arrow close).
+**Operator voice:** One frame, two fillings: [G817+2 bonded emblem — the 2 is frame, not a count] · [«fish»-a «fish»-b, paradigmatic slots] · [«vessel» 3(B)] · [arrow-close, concord-selected]. What the fish diacritics distinguish is unknown.
+**Suffix voice:** Audit: 'certified by the bison corporation and released for dispatch' RETRACTED — nothing ties the motif to certification; 'issued' is analogy only.
 
 ### LIPI:3278.1 — Mohenjo-daro · unicorn · SEAL:S [HYPOTHETICAL]
 ![seal](../web/public/seals/LIPI_3278.1.jpg)
@@ -197,8 +197,8 @@ Texts closed by the arrow after a [container][numeral] phrase — the [G705 3(B)
 | OFFICE-OVAL | 2₁ | FISH₁ | FISH₅(dotted) | JAR-OF-X₁ | 3₂ | ISSUED? |
 | SUPP | CONF | SUPP | SUPP | HYPO | CONF | SUPP |
 
-**Operator voice:** From the [Two-Oval] house: fish of the plain and dotted grades with three great jar-measures — certified by the unicorn corporation and released for dispatch. (same form as M-1226, slots refilled)
-**Suffix voice:** Dravidian lens: two small measures each of plain and spotted fish (pulli-min, SPECULATIVE) — three great vessels — delivered.
+**Operator voice:** Twin of M-1226: identical frame, fish slots refilled («fish» + «dotted fish»). The frame is proven by replication; its meaning is not.
+**Suffix voice:** Audit: corporation/dispatch prose RETRACTED as for its twin.
 
 ### LIPI:1103.1 — Harappa · unicorn · SEAL:S [HYPOTHETICAL]
 ![seal](../web/public/seals/LIPI_1103.1.jpg)
@@ -290,8 +290,8 @@ Texts with counted fish-family commodities — the [numeral][fish] construction 
 | (unread) | MARK-X | 2₁ | 2₂ | FISH₁ | FISH₃(roofed) | LEAF₂ | 3₁ | TEN? | 2₂ | STANDARD | CLOSED?(rake) | RECEIVED/DUE |
 | UNRE | HYPO | CONF | CONF | SUPP | SUPP | HYPO | CONF | SUPP | CONF | HYPO | HYPO | CONF |
 
-**Operator voice:** Lens-house consignment: two small and two great measures of fish, roofed-fish and leaf; three small at the crescent-term; two great of pole-crates — raked in, all received.
-**Suffix voice:** Dravidian lens: the Boat-house account of the X-clan — received under the Ploughman's seal (uzhavan, SPECULATIVE).
+**Operator voice:** [G921 header (LEAP-2)] [G690] [2(A) 2(B)] [«fish» «roofed-fish» «leaf»] [3(A) CRESC? 2(B) — composite values unproven] [⟨G590⟩ unread] [rake-close][T1]. A multi-commodity, multi-register record shape.
+**Suffix voice:** Audit: 'pole-crates', 'crescent-term' RETRACTED (G590 unread; no distributional support for calendar reading).
 
 ### LIPI:99.1 — Chanhu-daro · unicorn · SEAL:S [HYPOTHETICAL]
 ![seal](../web/public/seals/LIPI_99.1.jpg)
@@ -384,8 +384,8 @@ Header-class opening (lens/diamond family, 8x initial enrichment) with payload a
 | FISH₄(marked) | JAR-OF-X₁ | 3₂ | 1₁ | LEAF₂ | 1₁ | PIPAL | RECEIVED/DUE |
 | SUPP | HYPO | CONF | CONF | HYPO | CONF | HYPO | CONF |
 
-**Operator voice:** Office of the marked-fish jar-store: the standard lot — three great measures, one small of veined leaf, one of pipal leaf — booked in. (duplicate proves an office title, not a person)
-**Suffix voice:** Dravidian lens: three great vessels of scored fish and a measure of veined leaf — goods of the King's house (pipal+jar = aracan, SPECULATIVE) — sealed complete.
+**Operator voice:** Fixed 8-sign formula: [«fish»? damaged zone] · [«vessel» 3(B) — binding uncertain, NOUN-NUM order] · [1(A) «leaf»] · [1(A) «pipal»] · [close T1]. Recurs verbatim on a second object; head slot paradigmatic. No commodity identity or transaction verb is licensed.
+**Suffix voice:** Audit: 'Marked-fish consignment... received/due' RETRACTED — head sign in photo damage; leftward binding violation corrected.
 
 ### LIPI:2853.1 — Mohenjo-daro · none · SEAL:R [UNREAD]
 ![seal](../web/public/seals/LIPI_2853.1.jpg)
@@ -395,8 +395,8 @@ Header-class opening (lens/diamond family, 8x initial enrichment) with payload a
 | OFFICE-WHEEL | 1₁ | LEAF₂ | FISH₂(crossed) | (unread) | LEAF₂ | PERSON₂ | RECEIVED/DUE |
 | SUPP | CONF | HYPO | SUPP | UNRE | HYPO | HYPO | CONF |
 
-**Operator voice:** Spoked-lens establishment: one leaf-lot of crossed fish, processed at the rake-frame and re-packed in leaf — certified by the dancer-official, booked in. (the LEAF repetition brackets two packing stages)
-**Suffix voice:** Dravidian lens: the Wheel-house issues one leaf-wrapped bundle of split fish; the Leaf-man takes it as his own (SPECULATIVE).
+**Operator voice:** [G820 header] [1(A) «leaf»] [«fish-x»] [⟨G472⟩ unread] [«leaf»] [G100 person-class] [T1]. Honest news: the rare LEAF repetition against a 95% non-repetition baseline — real, unexplained structure.
+**Suffix voice:** Audit: 'processed at the rake-frame, certified by the dancer-official' RETRACTED (G472 unread; G100 conf 45).
 
 ### LIPI:2768.1 — Mohenjo-daro · other:gaur · SEAL:S [UNREAD]
 ![seal](../web/public/seals/LIPI_2768.1.jpg)
@@ -406,8 +406,8 @@ Header-class opening (lens/diamond family, 8x initial enrichment) with payload a
 | OFFICE-OVAL | 2₁ | OFFICE-CONE | PEAKS | (unread) | POLE-4 | RECEIVED-BY-AUTHORITY? | RECEIVED/DUE |
 | SUPP | CONF | HYPO | HYPO | UNRE | HYPO | HYPO | CONF |
 
-**Operator voice:** The Oval house takes in two lots of striped-cone goods from the three-peaks country via the lens-house station, under the four-branch standard — jarred, pronged shut, and booked.
-**Suffix voice:** Dravidian lens: down from the Mountain (malai, SPEC) — booked to the Jar-steward (kalam-an = pronged-jar+jar read as one agglutinated word, SPECULATIVE).
+**Operator voice:** [G817+2 bonded emblem] [⟨G503⟩⟨G460⟩⟨G921⟩⟨G070⟩ — four unread medial signs] [G760+G740 bonded compound close]. No quantities, no counted nouns: the emblem/authority end of the genre. Its value: the compound close attaches to non-commodity texts — evidence FOR bound morphology.
+**Suffix voice:** Audit: the entire import itinerary ('striped-cone goods from the three-peaks country...') RETRACTED IN FULL — the project's clearest overreach.
 
 ### SSC:3500-4000:235 — unprovenanced · no motif · LP [HYPOTHETICAL]
 | ![G861](../web/public/signs/G861.png) | ![G002](../web/public/signs/G002.png) | ![G798](../web/public/signs/G798.png) | ![G415](../web/public/signs/G415.png) | ![G220](../web/public/signs/G220.png) | ![G033](../web/public/signs/G033.png) | ![G033](../web/public/signs/G033.png) | ![G760](../web/public/signs/G760.png) | ![G740](../web/public/signs/G740.png) |
@@ -500,8 +500,8 @@ The longest texts: multi-block documents with annex slots; includes signs still 
 | OFFICE-WHEEL | 2₁ | FISH₃(roofed) | FISH₂(crossed) | FISH₅(dotted) | ISSUED? | (unread) | JAR-OF-X₂ | RECEIVED-BY-AUTHORITY? | RECEIVED/DUE | 3₂ | (unread) | (unread) | ARCHER? | CLOSED? | OFFICE-OVAL | (unread) |
 | SUPP | CONF | SUPP | SUPP | SUPP | SUPP | UNRE | HYPO | HYPO | CONF | CONF | UNRE | UNRE | HYPO | HYPO | SUPP | UNRE |
 
-**Operator voice:** Spoked-lens establishment: two units — roofed, crossed and dotted fish grades — cleared for dispatch; the Y-jars pronged shut and booked; annex: three great measures attested by the lens-in-lens, the claw, and the Archer of the Y-branch, for the Oval house.
-**Suffix voice:** Dravidian lens: three-clause booking — Wheel-house, Jar-steward, Bowman of the Branch (villavan, SPECULATIVE).
+**Operator voice:** 13 of 17 signs read (audit reverted the silent 17/17 inflation): Block A [G820+2][«fish»×3][arrow][⟨G466⟩][«vessel₂»][G760+G740]; Block B [3(B)][⟨G809⟩⟨G308⟩][G125][branch-close][G817][⟨G953⟩].
+**Suffix voice:** Audit: 'attested by the lens-in-lens, the claw and the Archer' RETRACTED — hapax + n≤5 signs cannot carry witness prose.
 
 ### LIPI:3077.1 — Mohenjo-daro · unicorn · SEAL:S [UNREAD]
 ![seal](../web/public/seals/LIPI_3077.1.jpg)
@@ -511,8 +511,8 @@ The longest texts: multi-block documents with annex slots; includes signs still 
 | OFFICE-X | (link) | BIRD | (hook) | MARK-X | RECEIVED/DUE | OFFICE-X | (link) | LEAF₁ | RECEIVED/DUE | ARCHER? | (unread) | 1₁ | DOUBLE-LENS-GOOD? | 1₁ |
 | HYPO | HYPO | SUPP | HYPO | HYPO | CONF | HYPO | HYPO | HYPO | CONF | HYPO | UNRE | CONF | HYPO | CONF |
 
-**Operator voice:** The heavy-X linkman books the bird-and-hook goods, and likewise the veined leaf — he being the Archer of the Bud-Standard — one double-measure, one single (the frozen standard-issue stamp).
-**Suffix voice:** Dravidian lens: two shares entered; the Bowman under the Bud-standard draws the standard issue.
+**Operator voice:** [G692+G060 bonded] [FROZEN-BLOCK (bird-hook-X): a closing formula, NOT goods] [T1] ‖ [G692+G060] [«leaf»] [T1] ‖ [G125] [⟨G374⟩] [1 «double-lens» 1 — frozen stamp, function unknown]. Two parallel closed clauses + annex.
+**Suffix voice:** Audit: 'the heavy-X linkman books the bird-and-hook goods' RETRACTED — contradicted our own frozen-block discovery.
 
 ### LIPI:2551.1 — Mohenjo-daro · unicorn · SEAL:S [UNREAD]
 ![seal](../web/public/seals/LIPI_2551.1.jpg)
@@ -522,8 +522,8 @@ The longest texts: multi-block documents with annex slots; includes signs still 
 | OFFICE-CURVE | 1₁ | FISH₃(roofed) | FISH₁ | ISSUED? | OFFICE-X | (link) | (gable) | RECEIVED/DUE | BANNER | (unread) | (unread) | 1₁ | DOUBLE-LENS-GOOD? | 1₁ |
 | HYPO | CONF | SUPP | SUPP | SUPP | HYPO | HYPO | HYPO | CONF | HYPO | UNRE | UNRE | CONF | HYPO | CONF |
 
-**Operator voice:** Double-gable bureau standing order — one measure of roofed and plain fish, dispatched under the heavy-X hook and booked — sealed by the officer of the hatched-pennant, rayed-circle and notched-diamond emblems — one double-measure, one single, first grade.
-**Suffix voice:** Dravidian lens: the individual counterfoil of one disbursement round (singular person, three-emblem signature).
+**Operator voice:** Shared 9-sign frame [G920 header][1(A)][«fish»×2][arrow][G692+G060][⟨G482⟩][T1] + divergent tail of rare signs ending in the [1 «double-lens» 1] stamp. The tails distinguish the two objects; what they encode is UNDETERMINED (party-reading rejected, p=0.458).
+**Suffix voice:** Audit: 'sealed by the officer of the three emblems' RETRACTED — revived the rejected LEAP-1.
 
 ### LIPI:2757.1 — Mohenjo-daro · other:gaur · SEAL:S [UNREAD]
 ![seal](../web/public/seals/LIPI_2757.1.jpg)
@@ -533,8 +533,8 @@ The longest texts: multi-block documents with annex slots; includes signs still 
 | OFFICE-CURVE | 1₁ | FISH₃(roofed) | FISH₁ | ISSUED? | OFFICE-X | (link) | (gable) | RECEIVED/DUE | 4₁ | (unread) | (unread) | 1₁ | DOUBLE-LENS-GOOD? | 1₁ |
 | HYPO | CONF | SUPP | SUPP | SUPP | HYPO | HYPO | HYPO | CONF | CONF | UNRE | UNRE | CONF | HYPO | CONF |
 
-**Operator voice:** Double-gable bureau standing order — same issue as its twin — sealed by the Four of the bowtie-hook house — one double-measure, one single, first grade. (bureau formula outranks the clan animal)
-**Suffix voice:** Dravidian lens: nalvar 'the Four' — the personal-collective numeral; singular-vs-collective is itself a Dravidian grammatical contrast (SPECULATIVE).
+**Operator voice:** Twin of LIPI:2551.1: same frame, different rare-sign tail, same closing stamp. Tail meaning undetermined; G004 is the numeral four (conf 85), not 'the Four'.
+**Suffix voice:** Audit: 'the Four of the bowtie-hook house' RETRACTED — a conf-85 numeral was read as a Sangam-era social title.
 
 ### LIPI:3150.1 — Mohenjo-daro · unicorn · SEAL:S [HYPOTHETICAL]
 ![seal](../web/public/seals/LIPI_3150.1.jpg)
@@ -544,5 +544,5 @@ The longest texts: multi-block documents with annex slots; includes signs still 
 | OFFICE-WHEEL | 2₁ | LEAF₁ | 2₂ | FISH₁ | 2₁ | FISH₃(roofed) | 2₁ | WHISK-BEARER | OFFICE-DIAMOND₂ | 1₂ |
 | SUPP | CONF | HYPO | CONF | SUPP | CONF | SUPP | CONF | HYPO | HYPO | CONF |
 
-**Operator voice:** Spoked-lens establishment, two units: two great of Y-leaf, two of fish, two small of roofed-fish — the whisk-bearer attending — one great lot to the diamond-house; ledger line left OPEN (no closing sign = running entry).
-**Suffix voice:** Dravidian lens: an open ledger line, left without a closing suffix.
+**Operator voice:** [G820+2 emblem] [«leaf» 2(B)] [«fish» 2(A)] [«roofed-fish» 2(A)] [G140 person-class] [⟨G850⟩] [1(B)] — NO terminal: an OPEN record. (The one round-5 insight that survived audit intact.)
+**Suffix voice:** Audit: multi-party ledger prose trimmed to evidenced structure.

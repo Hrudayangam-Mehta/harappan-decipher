@@ -1,3 +1,5 @@
+﻿> [!] RETRACTION NOTICE (2026-07-08): This file contains renderings superseded or retracted by the critical translation audit. Canonical corrected translations: reports/critical_translation_review.md. Known defects in this file are enumerated there.
+
 # Round-2 Translations — The Most Accurately Matched Texts
 **2026-07-08 · Tier: EXPERIMENTAL · Method:** round-1 readings → intent classification (rule-based on VERIFIED structure) → template-family propagation → slot-induced glosses for unread signs (A13) → re-reading. Coverage 78.4%→88.3%; 930 texts of length ≥4 now read at full coverage. Rebus update: the fish=star-name reading **failed** the P5 stress test (`rebus_stress_test.json`), so fish signs are read as counted commodities throughout.
 
@@ -57,3 +59,4 @@ Same block at three sites ⇒ it is a frozen institutional formula (a "stamp of 
 3. **Formula blocks are composable**: long texts embed the same closing blocks the mass tablets carry alone — the system is modular, like stamped phrases.
 4. **Genre semantics for operators** sharpened: jar=receipt (universal), comb=tablet record, arrow=issue (with container vocabulary), grid=allotment, gate+7ₛ=checkpoint fee.
 5. All of this stands on A1–A13; the manifest's falsifiers still apply. Nothing here is a phonetic decipherment; it is the corpus reading *as an administrative documentary system* with internal consistency across 930 fully-covered texts and at least one international find (Kish).
+

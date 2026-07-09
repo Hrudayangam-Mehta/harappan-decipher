@@ -1,3 +1,5 @@
+﻿> [!] RETRACTION NOTICE (2026-07-08): This file contains renderings superseded or retracted by the critical translation audit. Canonical corrected translations: reports/critical_translation_review.md. Known defects in this file are enumerated there.
+
 # Round 4 — Two New Complete Decipherments
 **2026-07-08 · Tier: EXPERIMENTAL (functional readings; A12: no phonetics).**
 Method upgrades from the expert panel are applied throughout: neutral dual-reading terminals (operator ‖ suffix, per the concord-vs-genre result), strict rightward quantity binding, ⚠ on every gloss with confidence ≤45, and linkage + photograph validation before declaration. Both texts are new — never used in any earlier showcase — and both were **vision-validated against their CISI photographs before final composition** (sign-for-sign match in visual order; M-1328 7/8 clear + 1 damage-consistent, M-1226 7/7).
@@ -59,3 +61,4 @@ Every sign carries a gloss grounded in our own verified/tested structures; the r
 
 > **M-1328:** "Marked-fish [consignment]: 3 jar-measures, 1 leaf-good, 1 pipal-good — closed (received/due ‖ -CLOSE₁)." — replicated on a second object.
 > **M-1226:** "[Oval-office]: 2 — marked-fish + roofed-fish — 3 jar-measures — closed (issued ‖ arrow-class)." — same form as M-868 with the fish grades swapped.
+

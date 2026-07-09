@@ -1,3 +1,5 @@
+﻿> [!] RETRACTION NOTICE (2026-07-08): This file contains renderings superseded or retracted by the critical translation audit. Canonical corrected translations: reports/critical_translation_review.md. Known defects in this file are enumerated there.
+
 # Round 5 — Meaningful Sentences: Four Expert Lenses + Synthesis
 **2026-07-08 · Tier: EXPERIMENTAL; speculation labeled.** Panel: Dravidian grammarian · ancient-economy comparativist · child's-eye picture reader (worked from the actual photographs) · field archaeologist. Full lens reports: `reports/panel_sentences_*.md`. Bonding input: `bonded_pairs.csv` (24 ligature-grade pairs — notably HEADER+2 fused at 96–100% fixity: in header position "2" is part of the emblem, not a count; and G760+G740 = one compound close).
 
@@ -53,3 +55,4 @@ D: open ledger line without closing suffix · A: journal entry · C: "the story 
 3. **Open vs closed records**: terminal-less long texts (T12) = running entries; closes = settlements. A new intent axis.
 4. **The animal motif is subordinate to the text formula** (T10/T11: same bureau frame, different corporate animal) — the seal's iconography brands the *holder*, the inscription encodes the *transaction authority*.
 5. All phonetic values (aracan, kalam-an, nalvar, malai…) remain SPECULATIVE overlays — but they now sit on a sentence skeleton that four independent lenses reconstructed identically without them.
+
