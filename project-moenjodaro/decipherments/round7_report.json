@@ -1,0 +1,24 @@
+{
+ "unique_texts": 1859,
+ "linked_pairs_obs_ge2frames": 54,
+ "null_mean": 8.3,
+ "null_sd": 3.6,
+ "z_above_null": 12.5,
+ "paradigm_classes": 6,
+ "largest_classes": [
+  "P1:35",
+  "P2:2",
+  "P3:2",
+  "P4:2",
+  "P5:2",
+  "P6:2"
+ ],
+ "new_class_glosses_A16": 12,
+ "token_tags": {
+  "E": 3528,
+  "C": 5132,
+  "I": 4181
+ },
+ "E_share": 0.275,
+ "E_plus_C_share": 0.674
+}
