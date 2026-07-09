@@ -1,0 +1,94 @@
+sign,period_label,prior_gloss
+G740,big-eared storage jar [record closed],RECEIVED/DUE
+G741,marked storage jar [closed],RECEIVED(marked)
+G742,toothed storage jar [closed],RECEIVED(marked)
+G760,jar with carrying-prongs [authority close],RECEIVED-BY-AUTHORITY?
+G400,loom-comb / weaver's reed [tablet close],RECORDED
+G520,arrow [dispatch close],ISSUED?
+G390,forked branch [close],CLOSED?
+G405,winnowing rake [close],CLOSED?(rake)
+G407,harrow on pole [close],CLOSED?(rake)
+G617,sown field plot [allotment],ALLOTMENT?
+G615,field plot [allotment],ALLOTMENT?
+G527,triple loom-flag [filed],FILED?
+G700,cup with a stick in it [measured],MEASURED-OUT?
+G705,cup with a seed [jar-of-grain?],JAR-OF-X₁
+G706,cup with a sprout [jar-of-drink?],JAR-OF-X₂
+G220,fish,FISH₁
+G240,trussed fish (tied for drying),FISH₂(crossed)
+G235,fish under a drying roof,FISH₃(roofed)
+G233,gutted fish (scored),FISH₄(marked)
+G231,salted fish (dotted),FISH₅(dotted)
+G219,fish with fins up,FISH₆
+G242,horned fish,FISH(horned)
+G243,fresh fish (scaled),FISH(scaled)
+G255,perched bird,BIRD
+G803,leaf with a Y-vein,LEAF₁
+G806,leaf with branch-veins,LEAF₂
+G388,pipal leaf (the king-tree),PIPAL
+G384,budding pipal,PIPAL(bud)
+G415,standing rake,RAKE-GOOD?
+G416,double rake,RAKE-GOOD?(dbl)
+G840,two balance-pans (a weighing),DOUBLE-LENS-GOOD?
+G845,crossed balance-pans,DOUBLE-LENS-GOOD?
+G850,bead (diamond-cut),OFFICE-DIAMOND₂
+G817,pierced bead / cowrie [house-mark],OFFICE-OVAL
+G820,spindle-whorl / cartwheel [house-mark],OFFICE-WHEEL
+G861,notched bead [house-mark],OFFICE-DIAMOND
+G920,cargo-boat (hull + load) [house-mark],OFFICE-CURVE
+G921,little cargo-boat [house-mark],
+G550,drum / hourglass toy [house-mark],OFFICE-HOURGLASS
+G692,"crossed sticks, heavy [house-mark]",OFFICE-X
+G690,crossed sticks,MARK-X
+G503,kiln / brick-stack,OFFICE-CONE
+G790,ring / bangle,OFFICE-RING
+G368,woven pennant,BANNER
+G365,pennant,BANNER
+G575,gateway with a peg [checkpoint?],GATE-MARK
+G460,three hills,PEAKS
+G482,house gable,(gable)
+G090,standing person [recipient],PERSON/SERVANT
+G100,dancing person [role],PERSON₂
+G140,fly-whisk bearer [attendant],WHISK-BEARER
+G151,seated elder (robed),DIGNITARY₁
+G154,robed elder,DIGNITARY₂
+G156,elder with head-bar,DIGNITARY₃
+G125,bowman,ARCHER?
+G142,person with two staves,PERSON+2
+G176,rope knot [binds the record],(bond)
+G590,standard on a pole (procession sign),STANDARD
+G060,bent reed [links],(link)
+G435,fishhook,(hook)
+G440,gaff-hook,(hook)
+G436,bent hook,(hook)
+G717,banded horn,(horn)
+G070,four-branch pole,POLE-4
+G350,dragonfly,(insect)
+G413,twig,TWIG
+G055,twelve-stroke tally-grid,12-GRID
+G056,tally-grid,12-GRID
+G798,two moons back-to-back [big number?],PAIRED-TEN?
+G900,crescent moon [ten?],TEN?
+G904,double crescent [twenty?],TWENTY?
+G892,hatched half-moon [ten?],TEN?
+G890,half-moon,TEN?
+G001,one stick,1₁
+G002,two sticks,2₁
+G003,three sticks,3₁
+G004,four sticks,4₁
+G005,five sticks,5₁
+G006,six sticks,6₁
+G007,seven sticks,7₁
+G031,one rod,1₂
+G032,two rods,2₂
+G033,three rods,3₂
+G034,two rods (narrow),2₂
+G035,six rods,6₂
+G036,three rods,3₂
+G041,three rods,3₂
+G013,sticks above sticks (3),3ₛ
+G015,five stacked,5ₛ
+G016,six stacked,6ₛ
+G017,seven stacked,7ₛ
+G018,eight stacked,8ₛ
+G019,nine stacked,9ₛ
