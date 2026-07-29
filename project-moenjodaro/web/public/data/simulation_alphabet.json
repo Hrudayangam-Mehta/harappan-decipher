@@ -1,0 +1,672 @@
+[
+ {
+  "sign": "G390",
+  "freq": 189,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.9
+ },
+ {
+  "sign": "G400",
+  "freq": 172,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G861",
+  "freq": 160,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G817",
+  "freq": 135,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G090",
+  "freq": 122,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G760",
+  "freq": 97,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G100",
+  "freq": 86,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G176",
+  "freq": 85,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G255",
+  "freq": 83,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G840",
+  "freq": 79,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G407",
+  "freq": 59,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.9,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G405",
+  "freq": 57,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.9
+ },
+ {
+  "sign": "G690",
+  "freq": 56,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G061",
+  "freq": 52,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G585",
+  "freq": 29,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G850",
+  "freq": 28,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.95,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G165",
+  "freq": 24,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G745",
+  "freq": 24,
+  "cls": "C-like",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.95,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G740",
+  "freq": 1036,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G220",
+  "freq": 334,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 0.95,
+  "stability_hmm": 0.7
+ },
+ {
+  "sign": "G240",
+  "freq": 219,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 0.6,
+  "stability_hmm": 0.7
+ },
+ {
+  "sign": "G741",
+  "freq": 186,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.8,
+  "stability_hmm": 0.95
+ },
+ {
+  "sign": "G820",
+  "freq": 180,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.75,
+  "stability_hmm": 0.95
+ },
+ {
+  "sign": "G060",
+  "freq": 179,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.8,
+  "stability_hmm": 0.65
+ },
+ {
+  "sign": "G520",
+  "freq": 178,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.95,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G235",
+  "freq": 166,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.6,
+  "stability_hmm": 0.55
+ },
+ {
+  "sign": "G590",
+  "freq": 158,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 0.95
+ },
+ {
+  "sign": "G233",
+  "freq": 139,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 1,
+  "stability_hmm": 0.65
+ },
+ {
+  "sign": "G705",
+  "freq": 133,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G920",
+  "freq": 123,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 0.8,
+  "stability_hmm": 0.9
+ },
+ {
+  "sign": "G415",
+  "freq": 111,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.95,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G803",
+  "freq": 91,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.65,
+  "stability_hmm": 0.7
+ },
+ {
+  "sign": "G140",
+  "freq": 88,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.9,
+  "stability_hmm": 0.9
+ },
+ {
+  "sign": "G368",
+  "freq": 88,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G806",
+  "freq": 80,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 0.65,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G550",
+  "freq": 74,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.8,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G706",
+  "freq": 65,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G231",
+  "freq": 60,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 0.65,
+  "stability_hmm": 0.55
+ },
+ {
+  "sign": "G692",
+  "freq": 58,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 0.8,
+  "stability_hmm": 0.6
+ },
+ {
+  "sign": "G125",
+  "freq": 52,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.8,
+  "stability_hmm": 0.9
+ },
+ {
+  "sign": "G142",
+  "freq": 52,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.85,
+  "stability_hmm": 0.95
+ },
+ {
+  "sign": "G575",
+  "freq": 52,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 1,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G460",
+  "freq": 50,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 1,
+  "stability_hmm": 0.7
+ },
+ {
+  "sign": "G435",
+  "freq": 49,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 1,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G617",
+  "freq": 48,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.85,
+  "stability_hmm": 0.9
+ },
+ {
+  "sign": "G350",
+  "freq": 44,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.95,
+  "stability_hmm": 0.55
+ },
+ {
+  "sign": "G388",
+  "freq": 44,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.7,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G503",
+  "freq": 44,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 1,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G700",
+  "freq": 44,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.9,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G717",
+  "freq": 44,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.85,
+  "stability_hmm": 0.9
+ },
+ {
+  "sign": "G151",
+  "freq": 42,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.95,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G595",
+  "freq": 39,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.75,
+  "stability_hmm": 0.9
+ },
+ {
+  "sign": "G440",
+  "freq": 38,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.95,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G527",
+  "freq": 38,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.8,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G416",
+  "freq": 37,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.95,
+  "stability_hmm": 0.55
+ },
+ {
+  "sign": "G742",
+  "freq": 35,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.5,
+  "stability_hmm": 0.6
+ },
+ {
+  "sign": "G070",
+  "freq": 33,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.7,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G455",
+  "freq": 33,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.95,
+  "stability_hmm": 0.65
+ },
+ {
+  "sign": "G615",
+  "freq": 33,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "C",
+  "hmm": "V",
+  "stability_sa": 1,
+  "stability_hmm": 0.65
+ },
+ {
+  "sign": "G790",
+  "freq": 33,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.85,
+  "stability_hmm": 0.85
+ },
+ {
+  "sign": "G226",
+  "freq": 30,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.5,
+  "stability_hmm": 0.65
+ },
+ {
+  "sign": "G154",
+  "freq": 28,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.65,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G480",
+  "freq": 24,
+  "cls": "UNSTABLE",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "C",
+  "stability_sa": 0.95,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G632",
+  "freq": 24,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.8,
+  "stability_hmm": 0.65
+ },
+ {
+  "sign": "G156",
+  "freq": 23,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "C",
+  "hmm": "C",
+  "stability_sa": 0.55,
+  "stability_hmm": 1
+ },
+ {
+  "sign": "G495",
+  "freq": 22,
+  "cls": "UNSTABLE",
+  "sukhotin": "C",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.95,
+  "stability_hmm": 0.55
+ },
+ {
+  "sign": "G832",
+  "freq": 37,
+  "cls": "V-like",
+  "sukhotin": "V",
+  "sa": "V",
+  "hmm": "V",
+  "stability_sa": 0.95,
+  "stability_hmm": 0.6
+ }
+]

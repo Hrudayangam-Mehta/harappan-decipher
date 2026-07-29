@@ -1,0 +1,2361 @@
+{
+ "nodes": [
+  {
+   "id": "SEAL",
+   "kind": "group",
+   "n_texts": 1297,
+   "J": 0.7016,
+   "dAlt": -0.7055410857193314
+  },
+  {
+   "id": "TAB",
+   "kind": "group",
+   "n_texts": 293,
+   "J": 0.8157,
+   "dAlt": 0.9001901916729516
+  },
+  {
+   "id": "POT",
+   "kind": "group",
+   "n_texts": 90,
+   "J": 0.8696,
+   "dAlt": 1.0
+  },
+  {
+   "id": "UC",
+   "kind": "group",
+   "n_texts": 190,
+   "J": 0.8072,
+   "dAlt": 0.9999974599505633
+  },
+  {
+   "id": "OTHER_OBJ",
+   "kind": "group",
+   "n_texts": 310,
+   "J": 0.7667,
+   "dAlt": 0.9999999998339866
+  },
+  {
+   "id": "MOHENJO_DARO",
+   "kind": "group",
+   "n_texts": 868,
+   "J": 0.7318,
+   "dAlt": -0.7251654118146469
+  },
+  {
+   "id": "HARAPPA",
+   "kind": "group",
+   "n_texts": 491,
+   "J": 0.765,
+   "dAlt": -0.6852527004250282
+  },
+  {
+   "id": "OTHER_SITE",
+   "kind": "group",
+   "n_texts": 821,
+   "J": 0.722,
+   "dAlt": -0.6931916495246017
+  },
+  {
+   "id": "G740",
+   "kind": "sign",
+   "freq": 1036,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G220",
+   "kind": "sign",
+   "freq": 334,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G240",
+   "kind": "sign",
+   "freq": 219,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G390",
+   "kind": "sign",
+   "freq": 189,
+   "cls": "C-like"
+  },
+  {
+   "id": "G741",
+   "kind": "sign",
+   "freq": 186,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G820",
+   "kind": "sign",
+   "freq": 180,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G060",
+   "kind": "sign",
+   "freq": 179,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G520",
+   "kind": "sign",
+   "freq": 178,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G400",
+   "kind": "sign",
+   "freq": 172,
+   "cls": "C-like"
+  },
+  {
+   "id": "G235",
+   "kind": "sign",
+   "freq": 166,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G861",
+   "kind": "sign",
+   "freq": 160,
+   "cls": "C-like"
+  },
+  {
+   "id": "G590",
+   "kind": "sign",
+   "freq": 158,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G233",
+   "kind": "sign",
+   "freq": 139,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G817",
+   "kind": "sign",
+   "freq": 135,
+   "cls": "C-like"
+  },
+  {
+   "id": "G705",
+   "kind": "sign",
+   "freq": 133,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G920",
+   "kind": "sign",
+   "freq": 123,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G090",
+   "kind": "sign",
+   "freq": 122,
+   "cls": "C-like"
+  },
+  {
+   "id": "G415",
+   "kind": "sign",
+   "freq": 111,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G760",
+   "kind": "sign",
+   "freq": 97,
+   "cls": "C-like"
+  },
+  {
+   "id": "G803",
+   "kind": "sign",
+   "freq": 91,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G140",
+   "kind": "sign",
+   "freq": 88,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G368",
+   "kind": "sign",
+   "freq": 88,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G100",
+   "kind": "sign",
+   "freq": 86,
+   "cls": "C-like"
+  },
+  {
+   "id": "G176",
+   "kind": "sign",
+   "freq": 85,
+   "cls": "C-like"
+  },
+  {
+   "id": "G255",
+   "kind": "sign",
+   "freq": 83,
+   "cls": "C-like"
+  },
+  {
+   "id": "G806",
+   "kind": "sign",
+   "freq": 80,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G840",
+   "kind": "sign",
+   "freq": 79,
+   "cls": "C-like"
+  },
+  {
+   "id": "G550",
+   "kind": "sign",
+   "freq": 74,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G706",
+   "kind": "sign",
+   "freq": 65,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G231",
+   "kind": "sign",
+   "freq": 60,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G407",
+   "kind": "sign",
+   "freq": 59,
+   "cls": "C-like"
+  },
+  {
+   "id": "G692",
+   "kind": "sign",
+   "freq": 58,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G405",
+   "kind": "sign",
+   "freq": 57,
+   "cls": "C-like"
+  },
+  {
+   "id": "G690",
+   "kind": "sign",
+   "freq": 56,
+   "cls": "C-like"
+  },
+  {
+   "id": "G575",
+   "kind": "sign",
+   "freq": 52,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G125",
+   "kind": "sign",
+   "freq": 52,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G061",
+   "kind": "sign",
+   "freq": 52,
+   "cls": "C-like"
+  },
+  {
+   "id": "G142",
+   "kind": "sign",
+   "freq": 52,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G460",
+   "kind": "sign",
+   "freq": 50,
+   "cls": "UNSTABLE"
+  },
+  {
+   "id": "G435",
+   "kind": "sign",
+   "freq": 49,
+   "cls": "UNSTABLE"
+  }
+ ],
+ "links": [
+  {
+   "source": "SEAL",
+   "target": "G740",
+   "weight": 640,
+   "share": 0.1805
+  },
+  {
+   "source": "SEAL",
+   "target": "G220",
+   "weight": 207,
+   "share": 0.0584
+  },
+  {
+   "source": "SEAL",
+   "target": "G240",
+   "weight": 142,
+   "share": 0.0401
+  },
+  {
+   "source": "SEAL",
+   "target": "G390",
+   "weight": 135,
+   "share": 0.0381
+  },
+  {
+   "source": "SEAL",
+   "target": "G741",
+   "weight": 143,
+   "share": 0.0403
+  },
+  {
+   "source": "SEAL",
+   "target": "G820",
+   "weight": 131,
+   "share": 0.037
+  },
+  {
+   "source": "SEAL",
+   "target": "G060",
+   "weight": 146,
+   "share": 0.0412
+  },
+  {
+   "source": "SEAL",
+   "target": "G520",
+   "weight": 131,
+   "share": 0.037
+  },
+  {
+   "source": "SEAL",
+   "target": "G400",
+   "weight": 54,
+   "share": 0.0152
+  },
+  {
+   "source": "SEAL",
+   "target": "G235",
+   "weight": 118,
+   "share": 0.0333
+  },
+  {
+   "source": "SEAL",
+   "target": "G861",
+   "weight": 122,
+   "share": 0.0344
+  },
+  {
+   "source": "SEAL",
+   "target": "G590",
+   "weight": 99,
+   "share": 0.0279
+  },
+  {
+   "source": "SEAL",
+   "target": "G233",
+   "weight": 97,
+   "share": 0.0274
+  },
+  {
+   "source": "SEAL",
+   "target": "G817",
+   "weight": 94,
+   "share": 0.0265
+  },
+  {
+   "source": "SEAL",
+   "target": "G705",
+   "weight": 75,
+   "share": 0.0212
+  },
+  {
+   "source": "SEAL",
+   "target": "G920",
+   "weight": 85,
+   "share": 0.024
+  },
+  {
+   "source": "SEAL",
+   "target": "G090",
+   "weight": 71,
+   "share": 0.02
+  },
+  {
+   "source": "SEAL",
+   "target": "G415",
+   "weight": 69,
+   "share": 0.0195
+  },
+  {
+   "source": "SEAL",
+   "target": "G760",
+   "weight": 65,
+   "share": 0.0183
+  },
+  {
+   "source": "SEAL",
+   "target": "G803",
+   "weight": 68,
+   "share": 0.0192
+  },
+  {
+   "source": "SEAL",
+   "target": "G140",
+   "weight": 67,
+   "share": 0.0189
+  },
+  {
+   "source": "SEAL",
+   "target": "G368",
+   "weight": 65,
+   "share": 0.0183
+  },
+  {
+   "source": "SEAL",
+   "target": "G100",
+   "weight": 53,
+   "share": 0.015
+  },
+  {
+   "source": "SEAL",
+   "target": "G176",
+   "weight": 47,
+   "share": 0.0133
+  },
+  {
+   "source": "SEAL",
+   "target": "G255",
+   "weight": 51,
+   "share": 0.0144
+  },
+  {
+   "source": "SEAL",
+   "target": "G806",
+   "weight": 51,
+   "share": 0.0144
+  },
+  {
+   "source": "SEAL",
+   "target": "G840",
+   "weight": 49,
+   "share": 0.0138
+  },
+  {
+   "source": "SEAL",
+   "target": "G550",
+   "weight": 47,
+   "share": 0.0133
+  },
+  {
+   "source": "SEAL",
+   "target": "G706",
+   "weight": 48,
+   "share": 0.0135
+  },
+  {
+   "source": "SEAL",
+   "target": "G231",
+   "weight": 45,
+   "share": 0.0127
+  },
+  {
+   "source": "SEAL",
+   "target": "G407",
+   "weight": 34,
+   "share": 0.0096
+  },
+  {
+   "source": "SEAL",
+   "target": "G692",
+   "weight": 38,
+   "share": 0.0107
+  },
+  {
+   "source": "SEAL",
+   "target": "G405",
+   "weight": 34,
+   "share": 0.0096
+  },
+  {
+   "source": "SEAL",
+   "target": "G690",
+   "weight": 30,
+   "share": 0.0085
+  },
+  {
+   "source": "SEAL",
+   "target": "G575",
+   "weight": 30,
+   "share": 0.0085
+  },
+  {
+   "source": "SEAL",
+   "target": "G125",
+   "weight": 43,
+   "share": 0.0121
+  },
+  {
+   "source": "SEAL",
+   "target": "G061",
+   "weight": 38,
+   "share": 0.0107
+  },
+  {
+   "source": "SEAL",
+   "target": "G142",
+   "weight": 28,
+   "share": 0.0079
+  },
+  {
+   "source": "SEAL",
+   "target": "G460",
+   "weight": 30,
+   "share": 0.0085
+  },
+  {
+   "source": "SEAL",
+   "target": "G435",
+   "weight": 25,
+   "share": 0.0071
+  },
+  {
+   "source": "TAB",
+   "target": "G740",
+   "weight": 174,
+   "share": 0.2489
+  },
+  {
+   "source": "TAB",
+   "target": "G220",
+   "weight": 29,
+   "share": 0.0415
+  },
+  {
+   "source": "TAB",
+   "target": "G240",
+   "weight": 27,
+   "share": 0.0386
+  },
+  {
+   "source": "TAB",
+   "target": "G390",
+   "weight": 19,
+   "share": 0.0272
+  },
+  {
+   "source": "TAB",
+   "target": "G741",
+   "weight": 12,
+   "share": 0.0172
+  },
+  {
+   "source": "TAB",
+   "target": "G820",
+   "weight": 10,
+   "share": 0.0143
+  },
+  {
+   "source": "TAB",
+   "target": "G060",
+   "weight": 10,
+   "share": 0.0143
+  },
+  {
+   "source": "TAB",
+   "target": "G520",
+   "weight": 11,
+   "share": 0.0157
+  },
+  {
+   "source": "TAB",
+   "target": "G400",
+   "weight": 75,
+   "share": 0.1073
+  },
+  {
+   "source": "TAB",
+   "target": "G235",
+   "weight": 19,
+   "share": 0.0272
+  },
+  {
+   "source": "TAB",
+   "target": "G861",
+   "weight": 7,
+   "share": 0.01
+  },
+  {
+   "source": "TAB",
+   "target": "G590",
+   "weight": 28,
+   "share": 0.0401
+  },
+  {
+   "source": "TAB",
+   "target": "G233",
+   "weight": 16,
+   "share": 0.0229
+  },
+  {
+   "source": "TAB",
+   "target": "G817",
+   "weight": 14,
+   "share": 0.02
+  },
+  {
+   "source": "TAB",
+   "target": "G705",
+   "weight": 19,
+   "share": 0.0272
+  },
+  {
+   "source": "TAB",
+   "target": "G920",
+   "weight": 9,
+   "share": 0.0129
+  },
+  {
+   "source": "TAB",
+   "target": "G090",
+   "weight": 15,
+   "share": 0.0215
+  },
+  {
+   "source": "TAB",
+   "target": "G415",
+   "weight": 13,
+   "share": 0.0186
+  },
+  {
+   "source": "TAB",
+   "target": "G760",
+   "weight": 10,
+   "share": 0.0143
+  },
+  {
+   "source": "TAB",
+   "target": "G803",
+   "weight": 10,
+   "share": 0.0143
+  },
+  {
+   "source": "TAB",
+   "target": "G140",
+   "weight": 3,
+   "share": 0.0043
+  },
+  {
+   "source": "TAB",
+   "target": "G368",
+   "weight": 9,
+   "share": 0.0129
+  },
+  {
+   "source": "TAB",
+   "target": "G100",
+   "weight": 14,
+   "share": 0.02
+  },
+  {
+   "source": "TAB",
+   "target": "G176",
+   "weight": 18,
+   "share": 0.0258
+  },
+  {
+   "source": "TAB",
+   "target": "G255",
+   "weight": 17,
+   "share": 0.0243
+  },
+  {
+   "source": "TAB",
+   "target": "G806",
+   "weight": 9,
+   "share": 0.0129
+  },
+  {
+   "source": "TAB",
+   "target": "G840",
+   "weight": 14,
+   "share": 0.02
+  },
+  {
+   "source": "TAB",
+   "target": "G550",
+   "weight": 5,
+   "share": 0.0072
+  },
+  {
+   "source": "TAB",
+   "target": "G706",
+   "weight": 2,
+   "share": 0.0029
+  },
+  {
+   "source": "TAB",
+   "target": "G231",
+   "weight": 3,
+   "share": 0.0043
+  },
+  {
+   "source": "TAB",
+   "target": "G407",
+   "weight": 14,
+   "share": 0.02
+  },
+  {
+   "source": "TAB",
+   "target": "G692",
+   "weight": 5,
+   "share": 0.0072
+  },
+  {
+   "source": "TAB",
+   "target": "G405",
+   "weight": 6,
+   "share": 0.0086
+  },
+  {
+   "source": "TAB",
+   "target": "G690",
+   "weight": 15,
+   "share": 0.0215
+  },
+  {
+   "source": "TAB",
+   "target": "G575",
+   "weight": 6,
+   "share": 0.0086
+  },
+  {
+   "source": "TAB",
+   "target": "G125",
+   "weight": 3,
+   "share": 0.0043
+  },
+  {
+   "source": "TAB",
+   "target": "G061",
+   "weight": 4,
+   "share": 0.0057
+  },
+  {
+   "source": "TAB",
+   "target": "G142",
+   "weight": 13,
+   "share": 0.0186
+  },
+  {
+   "source": "TAB",
+   "target": "G460",
+   "weight": 1,
+   "share": 0.0014
+  },
+  {
+   "source": "TAB",
+   "target": "G435",
+   "weight": 11,
+   "share": 0.0157
+  },
+  {
+   "source": "POT",
+   "target": "G740",
+   "weight": 33,
+   "share": 0.2683
+  },
+  {
+   "source": "POT",
+   "target": "G220",
+   "weight": 9,
+   "share": 0.0732
+  },
+  {
+   "source": "POT",
+   "target": "G240",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G390",
+   "weight": 5,
+   "share": 0.0407
+  },
+  {
+   "source": "POT",
+   "target": "G741",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G820",
+   "weight": 5,
+   "share": 0.0407
+  },
+  {
+   "source": "POT",
+   "target": "G060",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G520",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G400",
+   "weight": 6,
+   "share": 0.0488
+  },
+  {
+   "source": "POT",
+   "target": "G235",
+   "weight": 3,
+   "share": 0.0244
+  },
+  {
+   "source": "POT",
+   "target": "G861",
+   "weight": 3,
+   "share": 0.0244
+  },
+  {
+   "source": "POT",
+   "target": "G590",
+   "weight": 4,
+   "share": 0.0325
+  },
+  {
+   "source": "POT",
+   "target": "G233",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G817",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G705",
+   "weight": 4,
+   "share": 0.0325
+  },
+  {
+   "source": "POT",
+   "target": "G920",
+   "weight": 3,
+   "share": 0.0244
+  },
+  {
+   "source": "POT",
+   "target": "G090",
+   "weight": 5,
+   "share": 0.0407
+  },
+  {
+   "source": "POT",
+   "target": "G415",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G760",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G803",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G140",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G100",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G176",
+   "weight": 3,
+   "share": 0.0244
+  },
+  {
+   "source": "POT",
+   "target": "G255",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G806",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G840",
+   "weight": 3,
+   "share": 0.0244
+  },
+  {
+   "source": "POT",
+   "target": "G550",
+   "weight": 4,
+   "share": 0.0325
+  },
+  {
+   "source": "POT",
+   "target": "G231",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G407",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G692",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G405",
+   "weight": 3,
+   "share": 0.0244
+  },
+  {
+   "source": "POT",
+   "target": "G690",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G575",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G061",
+   "weight": 2,
+   "share": 0.0163
+  },
+  {
+   "source": "POT",
+   "target": "G142",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "POT",
+   "target": "G435",
+   "weight": 1,
+   "share": 0.0081
+  },
+  {
+   "source": "UC",
+   "target": "G740",
+   "weight": 60,
+   "share": 0.1635
+  },
+  {
+   "source": "UC",
+   "target": "G220",
+   "weight": 26,
+   "share": 0.0708
+  },
+  {
+   "source": "UC",
+   "target": "G240",
+   "weight": 18,
+   "share": 0.049
+  },
+  {
+   "source": "UC",
+   "target": "G390",
+   "weight": 7,
+   "share": 0.0191
+  },
+  {
+   "source": "UC",
+   "target": "G741",
+   "weight": 9,
+   "share": 0.0245
+  },
+  {
+   "source": "UC",
+   "target": "G820",
+   "weight": 10,
+   "share": 0.0272
+  },
+  {
+   "source": "UC",
+   "target": "G060",
+   "weight": 8,
+   "share": 0.0218
+  },
+  {
+   "source": "UC",
+   "target": "G520",
+   "weight": 10,
+   "share": 0.0272
+  },
+  {
+   "source": "UC",
+   "target": "G400",
+   "weight": 9,
+   "share": 0.0245
+  },
+  {
+   "source": "UC",
+   "target": "G235",
+   "weight": 12,
+   "share": 0.0327
+  },
+  {
+   "source": "UC",
+   "target": "G861",
+   "weight": 9,
+   "share": 0.0245
+  },
+  {
+   "source": "UC",
+   "target": "G590",
+   "weight": 11,
+   "share": 0.03
+  },
+  {
+   "source": "UC",
+   "target": "G233",
+   "weight": 10,
+   "share": 0.0272
+  },
+  {
+   "source": "UC",
+   "target": "G817",
+   "weight": 13,
+   "share": 0.0354
+  },
+  {
+   "source": "UC",
+   "target": "G705",
+   "weight": 11,
+   "share": 0.03
+  },
+  {
+   "source": "UC",
+   "target": "G920",
+   "weight": 10,
+   "share": 0.0272
+  },
+  {
+   "source": "UC",
+   "target": "G090",
+   "weight": 12,
+   "share": 0.0327
+  },
+  {
+   "source": "UC",
+   "target": "G415",
+   "weight": 10,
+   "share": 0.0272
+  },
+  {
+   "source": "UC",
+   "target": "G760",
+   "weight": 4,
+   "share": 0.0109
+  },
+  {
+   "source": "UC",
+   "target": "G803",
+   "weight": 6,
+   "share": 0.0163
+  },
+  {
+   "source": "UC",
+   "target": "G140",
+   "weight": 7,
+   "share": 0.0191
+  },
+  {
+   "source": "UC",
+   "target": "G368",
+   "weight": 5,
+   "share": 0.0136
+  },
+  {
+   "source": "UC",
+   "target": "G100",
+   "weight": 7,
+   "share": 0.0191
+  },
+  {
+   "source": "UC",
+   "target": "G176",
+   "weight": 6,
+   "share": 0.0163
+  },
+  {
+   "source": "UC",
+   "target": "G255",
+   "weight": 9,
+   "share": 0.0245
+  },
+  {
+   "source": "UC",
+   "target": "G806",
+   "weight": 11,
+   "share": 0.03
+  },
+  {
+   "source": "UC",
+   "target": "G840",
+   "weight": 4,
+   "share": 0.0109
+  },
+  {
+   "source": "UC",
+   "target": "G550",
+   "weight": 4,
+   "share": 0.0109
+  },
+  {
+   "source": "UC",
+   "target": "G706",
+   "weight": 5,
+   "share": 0.0136
+  },
+  {
+   "source": "UC",
+   "target": "G231",
+   "weight": 6,
+   "share": 0.0163
+  },
+  {
+   "source": "UC",
+   "target": "G407",
+   "weight": 7,
+   "share": 0.0191
+  },
+  {
+   "source": "UC",
+   "target": "G692",
+   "weight": 4,
+   "share": 0.0109
+  },
+  {
+   "source": "UC",
+   "target": "G405",
+   "weight": 4,
+   "share": 0.0109
+  },
+  {
+   "source": "UC",
+   "target": "G690",
+   "weight": 5,
+   "share": 0.0136
+  },
+  {
+   "source": "UC",
+   "target": "G575",
+   "weight": 4,
+   "share": 0.0109
+  },
+  {
+   "source": "UC",
+   "target": "G061",
+   "weight": 3,
+   "share": 0.0082
+  },
+  {
+   "source": "UC",
+   "target": "G142",
+   "weight": 1,
+   "share": 0.0027
+  },
+  {
+   "source": "UC",
+   "target": "G460",
+   "weight": 3,
+   "share": 0.0082
+  },
+  {
+   "source": "UC",
+   "target": "G435",
+   "weight": 7,
+   "share": 0.0191
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G740",
+   "weight": 129,
+   "share": 0.1845
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G220",
+   "weight": 63,
+   "share": 0.0901
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G240",
+   "weight": 31,
+   "share": 0.0443
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G390",
+   "weight": 23,
+   "share": 0.0329
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G741",
+   "weight": 21,
+   "share": 0.03
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G820",
+   "weight": 24,
+   "share": 0.0343
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G060",
+   "weight": 13,
+   "share": 0.0186
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G520",
+   "weight": 24,
+   "share": 0.0343
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G400",
+   "weight": 28,
+   "share": 0.0401
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G235",
+   "weight": 14,
+   "share": 0.02
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G861",
+   "weight": 19,
+   "share": 0.0272
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G590",
+   "weight": 16,
+   "share": 0.0229
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G233",
+   "weight": 15,
+   "share": 0.0215
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G817",
+   "weight": 13,
+   "share": 0.0186
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G705",
+   "weight": 24,
+   "share": 0.0343
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G920",
+   "weight": 16,
+   "share": 0.0229
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G090",
+   "weight": 19,
+   "share": 0.0272
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G415",
+   "weight": 17,
+   "share": 0.0243
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G760",
+   "weight": 17,
+   "share": 0.0243
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G803",
+   "weight": 6,
+   "share": 0.0086
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G140",
+   "weight": 9,
+   "share": 0.0129
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G368",
+   "weight": 9,
+   "share": 0.0129
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G100",
+   "weight": 10,
+   "share": 0.0143
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G176",
+   "weight": 11,
+   "share": 0.0157
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G255",
+   "weight": 4,
+   "share": 0.0057
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G806",
+   "weight": 8,
+   "share": 0.0114
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G840",
+   "weight": 9,
+   "share": 0.0129
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G550",
+   "weight": 14,
+   "share": 0.02
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G706",
+   "weight": 10,
+   "share": 0.0143
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G231",
+   "weight": 5,
+   "share": 0.0072
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G407",
+   "weight": 3,
+   "share": 0.0043
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G692",
+   "weight": 9,
+   "share": 0.0129
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G405",
+   "weight": 10,
+   "share": 0.0143
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G690",
+   "weight": 5,
+   "share": 0.0072
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G575",
+   "weight": 10,
+   "share": 0.0143
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G125",
+   "weight": 6,
+   "share": 0.0086
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G061",
+   "weight": 5,
+   "share": 0.0072
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G142",
+   "weight": 9,
+   "share": 0.0129
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G460",
+   "weight": 16,
+   "share": 0.0229
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "G435",
+   "weight": 5,
+   "share": 0.0072
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G740",
+   "weight": 448,
+   "share": 0.1874
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G220",
+   "weight": 142,
+   "share": 0.0594
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G240",
+   "weight": 97,
+   "share": 0.0406
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G390",
+   "weight": 81,
+   "share": 0.0339
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G741",
+   "weight": 91,
+   "share": 0.0381
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G820",
+   "weight": 85,
+   "share": 0.0355
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G060",
+   "weight": 80,
+   "share": 0.0335
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G520",
+   "weight": 87,
+   "share": 0.0364
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G400",
+   "weight": 51,
+   "share": 0.0213
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G235",
+   "weight": 86,
+   "share": 0.036
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G861",
+   "weight": 79,
+   "share": 0.033
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G590",
+   "weight": 52,
+   "share": 0.0217
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G233",
+   "weight": 67,
+   "share": 0.028
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G817",
+   "weight": 58,
+   "share": 0.0243
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G705",
+   "weight": 63,
+   "share": 0.0263
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G920",
+   "weight": 58,
+   "share": 0.0243
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G090",
+   "weight": 42,
+   "share": 0.0176
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G415",
+   "weight": 51,
+   "share": 0.0213
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G760",
+   "weight": 49,
+   "share": 0.0205
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G803",
+   "weight": 46,
+   "share": 0.0192
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G140",
+   "weight": 46,
+   "share": 0.0192
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G368",
+   "weight": 38,
+   "share": 0.0159
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G100",
+   "weight": 40,
+   "share": 0.0167
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G176",
+   "weight": 32,
+   "share": 0.0134
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G255",
+   "weight": 40,
+   "share": 0.0167
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G806",
+   "weight": 30,
+   "share": 0.0125
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G840",
+   "weight": 29,
+   "share": 0.0121
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G550",
+   "weight": 32,
+   "share": 0.0134
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G706",
+   "weight": 28,
+   "share": 0.0117
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G231",
+   "weight": 27,
+   "share": 0.0113
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G407",
+   "weight": 29,
+   "share": 0.0121
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G692",
+   "weight": 26,
+   "share": 0.0109
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G405",
+   "weight": 13,
+   "share": 0.0054
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G690",
+   "weight": 25,
+   "share": 0.0105
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G575",
+   "weight": 20,
+   "share": 0.0084
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G125",
+   "weight": 25,
+   "share": 0.0105
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G061",
+   "weight": 25,
+   "share": 0.0105
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G142",
+   "weight": 27,
+   "share": 0.0113
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G460",
+   "weight": 21,
+   "share": 0.0088
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "G435",
+   "weight": 25,
+   "share": 0.0105
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G740",
+   "weight": 259,
+   "share": 0.2151
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G220",
+   "weight": 59,
+   "share": 0.049
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G240",
+   "weight": 54,
+   "share": 0.0449
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G390",
+   "weight": 32,
+   "share": 0.0266
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G741",
+   "weight": 33,
+   "share": 0.0274
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G820",
+   "weight": 33,
+   "share": 0.0274
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G060",
+   "weight": 35,
+   "share": 0.0291
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G520",
+   "weight": 32,
+   "share": 0.0266
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G400",
+   "weight": 78,
+   "share": 0.0648
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G235",
+   "weight": 34,
+   "share": 0.0282
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G861",
+   "weight": 20,
+   "share": 0.0166
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G590",
+   "weight": 46,
+   "share": 0.0382
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G233",
+   "weight": 30,
+   "share": 0.0249
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G817",
+   "weight": 30,
+   "share": 0.0249
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G705",
+   "weight": 17,
+   "share": 0.0141
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G920",
+   "weight": 24,
+   "share": 0.0199
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G090",
+   "weight": 26,
+   "share": 0.0216
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G415",
+   "weight": 22,
+   "share": 0.0183
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G760",
+   "weight": 16,
+   "share": 0.0133
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G803",
+   "weight": 14,
+   "share": 0.0116
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G140",
+   "weight": 13,
+   "share": 0.0108
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G368",
+   "weight": 19,
+   "share": 0.0158
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G100",
+   "weight": 20,
+   "share": 0.0166
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G176",
+   "weight": 24,
+   "share": 0.0199
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G255",
+   "weight": 18,
+   "share": 0.015
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G806",
+   "weight": 26,
+   "share": 0.0216
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G840",
+   "weight": 17,
+   "share": 0.0141
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G550",
+   "weight": 14,
+   "share": 0.0116
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G706",
+   "weight": 17,
+   "share": 0.0141
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G231",
+   "weight": 15,
+   "share": 0.0125
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G407",
+   "weight": 13,
+   "share": 0.0108
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G692",
+   "weight": 16,
+   "share": 0.0133
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G405",
+   "weight": 27,
+   "share": 0.0224
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G690",
+   "weight": 17,
+   "share": 0.0141
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G575",
+   "weight": 10,
+   "share": 0.0083
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G125",
+   "weight": 9,
+   "share": 0.0075
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G061",
+   "weight": 15,
+   "share": 0.0125
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G142",
+   "weight": 9,
+   "share": 0.0075
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G460",
+   "weight": 1,
+   "share": 0.0008
+  },
+  {
+   "source": "HARAPPA",
+   "target": "G435",
+   "weight": 10,
+   "share": 0.0083
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G740",
+   "weight": 329,
+   "share": 0.179
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G220",
+   "weight": 133,
+   "share": 0.0724
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G240",
+   "weight": 68,
+   "share": 0.037
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G390",
+   "weight": 76,
+   "share": 0.0413
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G741",
+   "weight": 62,
+   "share": 0.0337
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G820",
+   "weight": 62,
+   "share": 0.0337
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G060",
+   "weight": 64,
+   "share": 0.0348
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G520",
+   "weight": 59,
+   "share": 0.0321
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G400",
+   "weight": 43,
+   "share": 0.0234
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G235",
+   "weight": 46,
+   "share": 0.025
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G861",
+   "weight": 61,
+   "share": 0.0332
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G590",
+   "weight": 60,
+   "share": 0.0326
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G233",
+   "weight": 42,
+   "share": 0.0229
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G817",
+   "weight": 47,
+   "share": 0.0256
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G705",
+   "weight": 53,
+   "share": 0.0288
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G920",
+   "weight": 41,
+   "share": 0.0223
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G090",
+   "weight": 54,
+   "share": 0.0294
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G415",
+   "weight": 38,
+   "share": 0.0207
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G760",
+   "weight": 32,
+   "share": 0.0174
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G803",
+   "weight": 31,
+   "share": 0.0169
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G140",
+   "weight": 29,
+   "share": 0.0158
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G368",
+   "weight": 31,
+   "share": 0.0169
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G100",
+   "weight": 26,
+   "share": 0.0141
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G176",
+   "weight": 29,
+   "share": 0.0158
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G255",
+   "weight": 25,
+   "share": 0.0136
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G806",
+   "weight": 24,
+   "share": 0.0131
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G840",
+   "weight": 33,
+   "share": 0.018
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G550",
+   "weight": 28,
+   "share": 0.0152
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G706",
+   "weight": 20,
+   "share": 0.0109
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G231",
+   "weight": 18,
+   "share": 0.0098
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G407",
+   "weight": 17,
+   "share": 0.0092
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G692",
+   "weight": 16,
+   "share": 0.0087
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G405",
+   "weight": 17,
+   "share": 0.0092
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G690",
+   "weight": 14,
+   "share": 0.0076
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G575",
+   "weight": 22,
+   "share": 0.012
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G125",
+   "weight": 18,
+   "share": 0.0098
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G061",
+   "weight": 12,
+   "share": 0.0065
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G142",
+   "weight": 16,
+   "share": 0.0087
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G460",
+   "weight": 28,
+   "share": 0.0152
+  },
+  {
+   "source": "OTHER_SITE",
+   "target": "G435",
+   "weight": 14,
+   "share": 0.0076
+  },
+  {
+   "source": "SEAL",
+   "target": "TAB",
+   "weight": 0.8964,
+   "kind": "group-group"
+  },
+  {
+   "source": "SEAL",
+   "target": "POT",
+   "weight": 0.9279,
+   "kind": "group-group"
+  },
+  {
+   "source": "SEAL",
+   "target": "UC",
+   "weight": 0.9707,
+   "kind": "group-group"
+  },
+  {
+   "source": "SEAL",
+   "target": "OTHER_OBJ",
+   "weight": 0.9691,
+   "kind": "group-group"
+  },
+  {
+   "source": "SEAL",
+   "target": "MOHENJO_DARO",
+   "weight": 0.9971,
+   "kind": "group-group"
+  },
+  {
+   "source": "SEAL",
+   "target": "HARAPPA",
+   "weight": 0.9605,
+   "kind": "group-group"
+  },
+  {
+   "source": "SEAL",
+   "target": "OTHER_SITE",
+   "weight": 0.9926,
+   "kind": "group-group"
+  },
+  {
+   "source": "TAB",
+   "target": "POT",
+   "weight": 0.9456,
+   "kind": "group-group"
+  },
+  {
+   "source": "TAB",
+   "target": "UC",
+   "weight": 0.9034,
+   "kind": "group-group"
+  },
+  {
+   "source": "TAB",
+   "target": "OTHER_OBJ",
+   "weight": 0.9149,
+   "kind": "group-group"
+  },
+  {
+   "source": "TAB",
+   "target": "MOHENJO_DARO",
+   "weight": 0.914,
+   "kind": "group-group"
+  },
+  {
+   "source": "TAB",
+   "target": "HARAPPA",
+   "weight": 0.9756,
+   "kind": "group-group"
+  },
+  {
+   "source": "TAB",
+   "target": "OTHER_SITE",
+   "weight": 0.9086,
+   "kind": "group-group"
+  },
+  {
+   "source": "POT",
+   "target": "UC",
+   "weight": 0.9176,
+   "kind": "group-group"
+  },
+  {
+   "source": "POT",
+   "target": "OTHER_OBJ",
+   "weight": 0.945,
+   "kind": "group-group"
+  },
+  {
+   "source": "POT",
+   "target": "MOHENJO_DARO",
+   "weight": 0.9377,
+   "kind": "group-group"
+  },
+  {
+   "source": "POT",
+   "target": "HARAPPA",
+   "weight": 0.9582,
+   "kind": "group-group"
+  },
+  {
+   "source": "POT",
+   "target": "OTHER_SITE",
+   "weight": 0.944,
+   "kind": "group-group"
+  },
+  {
+   "source": "UC",
+   "target": "OTHER_OBJ",
+   "weight": 0.9669,
+   "kind": "group-group"
+  },
+  {
+   "source": "UC",
+   "target": "MOHENJO_DARO",
+   "weight": 0.9747,
+   "kind": "group-group"
+  },
+  {
+   "source": "UC",
+   "target": "HARAPPA",
+   "weight": 0.9555,
+   "kind": "group-group"
+  },
+  {
+   "source": "UC",
+   "target": "OTHER_SITE",
+   "weight": 0.9765,
+   "kind": "group-group"
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "MOHENJO_DARO",
+   "weight": 0.9752,
+   "kind": "group-group"
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "HARAPPA",
+   "weight": 0.9577,
+   "kind": "group-group"
+  },
+  {
+   "source": "OTHER_OBJ",
+   "target": "OTHER_SITE",
+   "weight": 0.9859,
+   "kind": "group-group"
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "HARAPPA",
+   "weight": 0.9663,
+   "kind": "group-group"
+  },
+  {
+   "source": "MOHENJO_DARO",
+   "target": "OTHER_SITE",
+   "weight": 0.9914,
+   "kind": "group-group"
+  },
+  {
+   "source": "HARAPPA",
+   "target": "OTHER_SITE",
+   "weight": 0.9618,
+   "kind": "group-group"
+  }
+ ],
+ "note": "bipartite group->sign token weights + group-group cosine similarity over top-40 core sign frequency vectors"
+}

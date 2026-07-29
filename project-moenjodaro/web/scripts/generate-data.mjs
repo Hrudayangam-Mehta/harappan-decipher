@@ -193,4 +193,34 @@ for (const [src, dst] of COPIES) {
   fs.copyFileSync(abs, path.join(OUT, dst));
 }
 
-console.log(`generate-data: wrote signs.json (${signs.length} signs) + ${COPIES.length} artifacts to public/data/`);
+// ---------- Round 8 alphabet-simulation artifacts (data/derived/simulation) ----------
+const SIM_COPIES = [
+  ["data/derived/simulation/results.json", "simulation_results.json"],
+  ["data/derived/simulation/context_network.json", "simulation_network.json"],
+];
+for (const [src, dst] of SIM_COPIES) {
+  fs.copyFileSync(path.join(ROOT, src), path.join(OUT, dst));
+}
+
+// alphabet_table.csv -> simulation_alphabet.json
+const alphaRows = parseCsv(read("data/derived/simulation/alphabet_table.csv")).map((r) => ({
+  sign: r.sign,
+  freq: Number(r.freq),
+  cls: r.class,
+  sukhotin: r.sukhotin_lab,
+  sa: r.sa_majority_lab,
+  hmm: r.hmm_lab,
+  stability_sa: Number(r.stability_sa),
+  stability_hmm: Number(r.stability_hmm),
+}));
+fs.writeFileSync(path.join(OUT, "simulation_alphabet.json"), JSON.stringify(alphaRows, null, 1));
+
+// learning_curve.png -> public/images/
+const IMG = path.resolve(__dirname, "..", "public", "images");
+fs.mkdirSync(IMG, { recursive: true });
+fs.copyFileSync(
+  path.join(ROOT, "data/derived/simulation/learning_curve.png"),
+  path.join(IMG, "learning_curve.png")
+);
+
+console.log(`generate-data: wrote signs.json (${signs.length} signs) + ${COPIES.length + SIM_COPIES.length} artifacts + simulation_alphabet.json (${alphaRows.length} rows) + learning_curve.png to public/`);
