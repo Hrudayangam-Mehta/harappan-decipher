@@ -20,7 +20,7 @@
     {"type": "CONCORD", "claim": "terminal selection tracks preceding sign-class more than genre (z=27 vs 12)", "use": "NEXT-edge weights into CLOSE nodes get class-conditioning", "weight": 0.8},
     {"type": "GENRE_LINK", "edge": ["G400", "TAB"], "evidence": "comb closes 20.5% of tablets vs 2.7% seals (7.6x)", "weight": 0.8},
     {"type": "OPEN_RECORD", "claim": "terminal-less long texts are running entries (audit-surviving round-5 insight)", "use": "text attribute, not edge", "weight": 0.7},
-    {"type": "PARADIGM", "source": "paradigm_classes.csv", "evidence": "frame alternation z=12.5 vs token-bag null", "weight": 0.9},
+    {"type": "PARADIGM", "source": "paradigm_classes.csv", "evidence": "frame alternation z=12.5 vs token-bag null", "weight": 0.0, "EJECTED": "2026-07-09 round-10 Test C: P1 is a 35-sign union-find blob spanning all 7 roles anchored on a NUMERAL hub (G002) — single-linkage transitivity artifact, not paradigm classes; the alternation SIGNAL (54 pairs vs 9 null) stands, the CLASS PARTITION does not. First gate ejection; PARA edges must be regenerated from pairwise links only, without transitive closure."},
     {"type": "TWIN_FRAMES", "examples": [["LIPI:3561.1","LIPI:3278.1"],["LIPI:2551.1","LIPI:2757.1"]], "evidence": "replicated frames with paradigmatic slots", "weight": 0.9},
     {"type": "GENRE_ANOMALY", "claim": "TAB stratum uniquely shows positive dAlt (+0.90, underpowered) - phonography watch-list", "use": "flag TAB-subgraph, do not propagate through it differently", "weight": 0.5},
     {"type": "BOARD_READING", "claim": "Dholavira board = two records headed by same emblem G820 (logographic reading passed 3 sub-predictions)", "use": "worked example on page", "weight": 0.7}
