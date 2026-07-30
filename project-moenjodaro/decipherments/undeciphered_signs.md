@@ -2,12 +2,13 @@
 
 Two lists. **Part 1 — STILL UNDECIPHERED**: no functional proposal beyond a shape family (rare signs, statistically unreadable). **Part 2 — PREVIOUSLY UNDECIPHERED, NOW FILLED BY THIS PROJECT**: signs that had no reading in any prior catalog work here, carrying OUR proposals (A15 behavioral-role extrapolation; A16 paradigm-class from the Kober grid) — all HYPOTHESIS-tier, each a falsifiable positional prediction.
 
-**Part 1: 355 still undeciphered (512 tokens) · Part 2: 144 newly proposed (963 tokens)**
+**Part 1: 356 still undeciphered (573 tokens) · Part 2: 144 newly proposed (963 tokens)**
 
 ## Part 1 — Still undeciphered
 
 | Sign | Code | Freq | Shape (vision) | Gloss | Basis | Conf | Status |
 |---|---|---|---|---|---|---|---|
+| ![G575](../data/derived/sign_atlas/G575.png) | **G575** | 61 | arrow under open gable |  |  |  | UNDECIPHERED |
 | ![G226](../data/derived/sign_atlas/G226.png) | **G226** | 39 | fish flanked by stroke pairs | FISH_FLANK·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G236](../data/derived/sign_atlas/G236.png) | **G236** | 19 | fish under caret + flanks | FISH_ROOF·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G222](../data/derived/sign_atlas/G222.png) | **G222** | 10 | fish in brackets | FISH_ENC·RARE? | A15 | 20 | UNDECIPHERED |
@@ -217,11 +218,11 @@ Two lists. **Part 1 — STILL UNDECIPHERED**: no functional proposal beyond a sh
 | ![G546](../data/derived/sign_atlas/G546.png) | **G546** | 1 |  | BOWTIE·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G562](../data/derived/sign_atlas/G562.png) | **G562** | 1 |  | BOWTIE·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G563](../data/derived/sign_atlas/G563.png) | **G563** | 1 | narrow bowtie framed | BOWTIE·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G571](../data/derived/sign_atlas/G571.png) | **G571** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G573](../data/derived/sign_atlas/G573.png) | **G573** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G577](../data/derived/sign_atlas/G577.png) | **G577** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G578](../data/derived/sign_atlas/G578.png) | **G578** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G579](../data/derived/sign_atlas/G579.png) | **G579** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
+| ![G571](../data/derived/sign_atlas/G571.png) | **G571** | 1 |  |  |  |  | UNDECIPHERED |
+| ![G573](../data/derived/sign_atlas/G573.png) | **G573** | 1 |  |  |  |  | UNDECIPHERED |
+| ![G577](../data/derived/sign_atlas/G577.png) | **G577** | 1 |  |  |  |  | UNDECIPHERED |
+| ![G578](../data/derived/sign_atlas/G578.png) | **G578** | 1 |  |  |  |  | UNDECIPHERED |
+| ![G579](../data/derived/sign_atlas/G579.png) | **G579** | 1 |  |  |  |  | UNDECIPHERED |
 | ![G593](../data/derived/sign_atlas/G593.png) | **G593** | 1 |  | POLE_BOX·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G599](../data/derived/sign_atlas/G599.png) | **G599** | 1 |  | POLE_BOX·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G601](../data/derived/sign_atlas/G601.png) | **G601** | 1 |  | POLE_BOX·RARE? | A15 | 20 | UNDECIPHERED |
@@ -337,7 +338,7 @@ Two lists. **Part 1 — STILL UNDECIPHERED**: no functional proposal beyond a sh
 | ![G473](../data/derived/sign_atlas/G473.png) | **G473** | 0 |  | A_FRAME·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G506](../data/derived/sign_atlas/G506.png) | **G506** | 0 |  | TRESTLE·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G516](../data/derived/sign_atlas/G516.png) | **G516** | 0 |  | ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G576](../data/derived/sign_atlas/G576.png) | **G576** | 0 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
+| ![G576](../data/derived/sign_atlas/G576.png) | **G576** | 0 |  |  |  |  | UNDECIPHERED |
 | ![G591](../data/derived/sign_atlas/G591.png) | **G591** | 0 |  | POLE_BOX·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G694](../data/derived/sign_atlas/G694.png) | **G694** | 0 |  | X_SIGN·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G699](../data/derived/sign_atlas/G699.png) | **G699** | 0 |  | U_CUP·RARE? | A15 | 20 | UNDECIPHERED |

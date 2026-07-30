@@ -1,0 +1,97 @@
+{
+ "_meta": {
+  "purpose": "Pinned invariants for scripts/regression_suite.py (v2 §5 lever 1). Exact pins (SHAs/censuses/counts) are re-pinned ONLY by a deliberate --update-baseline after an approved gate or pipeline change; the spine thresholds are pre-registered constants and never move.",
+  "pinned": "2026-07-30T04:09:28.836281+00:00"
+ },
+ "corpus": {
+  "working_texts_G": 3593,
+  "tokens_pre_decomp": 12643
+ },
+ "held_out_sha256": "28388a49b34e2a8469a64eec9afe84f5d2726955cb44400450f4ccb8919193e0",
+ "spine": {
+  "jar_final_share_target": 0.251,
+  "jar_final_share_tol": 0.01,
+  "num_noun_min_ratio": 4.0,
+  "cresc_jar_min_ratio": 15.0
+ },
+ "translator": {
+  "artifact_ids": [
+   "IWDB:300",
+   "IWDB:1971",
+   "IWDB:4182",
+   "IWDB:4229",
+   "LIPI:99.1",
+   "LIPI:512.1",
+   "LIPI:617.1",
+   "LIPI:1073.1",
+   "LIPI:1103.1",
+   "LIPI:1182.1",
+   "LIPI:1885.1",
+   "LIPI:2063.1",
+   "LIPI:2490.1",
+   "LIPI:2582.1",
+   "LIPI:2865.1",
+   "LIPI:3043.1",
+   "LIPI:3150.1",
+   "LIPI:3299.1",
+   "LIPI:3633.1",
+   "SSC:3500-4000:235"
+  ],
+  "sha256": "5018dd245f137d375a9d6523a0ec2e51c92342bfd61b0b6f5dd6662313cdd91a"
+ },
+ "banned_tokens": [
+  "aracan",
+  "nalvar",
+  "uzhavan",
+  "villavan",
+  "cargo-boat",
+  "balance-pan",
+  "fishhook",
+  "asterism",
+  "star/",
+  "rebus",
+  "gate",
+  "checkpoint",
+  "tariff",
+  "fee",
+  "signature",
+  "certif",
+  "corporation",
+  "calendar"
+ ],
+ "banned_scan_files": [
+  "web/public/data/knowledge_graph.json",
+  "web/public/data/propagation_curves.json",
+  "web/public/data/atlas.json",
+  "web/public/data/rule_translations.json",
+  "decipherments/round9_graph_labels.csv",
+  "decipherments/readings_v4_graph.csv",
+  "decipherments/rule_based_translations.csv",
+  "decipherments/sign_status_table.md",
+  "decipherments/undeciphered_signs.md",
+  "decipherments/wiki/*.md"
+ ],
+ "graph": {
+  "n_nodes": 666,
+  "n_links": 1302,
+  "node_types": {
+   "sign": 633,
+   "block": 4,
+   "group": 20,
+   "site": 5,
+   "object": 4
+  },
+  "link_census": {
+   "FORMULA": 5,
+   "BOND": 24,
+   "PARA": 54,
+   "IN-BLOCK": 10,
+   "IN-GROUP": 146,
+   "NEXT": 614,
+   "CO-TEXT": 350,
+   "AT-SITE": 42,
+   "ON-OBJECT": 57
+  }
+ },
+ "atlas_records": 698
+}

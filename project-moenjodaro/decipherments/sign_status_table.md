@@ -2,7 +2,7 @@
 
 Rendered from the ICIT-lineage font. Status: READ = functional gloss (conf ≥45, A1–A12) · PARTIAL = weak/slot-induced gloss (A10/A13) · UNDECIPHERED = no gloss assigned. All glosses are EXPERIMENTAL-tier functional readings, not phonetic values.
 
-**698 signs · READ 55 · PARTIAL 144 · UNDECIPHERED 355**
+**698 signs · READ 55 · PARTIAL 143 · UNDECIPHERED 356**
 
 | Sign | Code | Freq | Shape (vision) | Gloss | Basis | Conf | Status |
 |---|---|---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Rendered from the ICIT-lineage font. Status: READ = functional gloss (conf ≥45
 | ![G004](../data/derived/sign_atlas/G004.png) | **G004** | 65 | 4 short strokes | 4₁ | A3 | 85 | READ |
 | ![G142](../data/derived/sign_atlas/G142.png) | **G142** | 64 | man + 2 long strokes | PERSON+2 | A9 | 30 | PARTIAL |
 | ![G407](../data/derived/sign_atlas/G407.png) | **G407** | 64 | Y-stem rake | CLOSED?(rake) | A6 | 40 | PARTIAL |
-| ![G575](../data/derived/sign_atlas/G575.png) | **G575** | 61 | arrow under open gable | GATE-MARK | A8 | 35 | PARTIAL |
+| ![G575](../data/derived/sign_atlas/G575.png) | **G575** | 61 | arrow under open gable |  |  |  | UNDECIPHERED |
 | ![G617](../data/derived/sign_atlas/G617.png) | **G617** | 61 | 3x3 grid variant | ALLOTMENT? | A6 | 40 | PARTIAL |
 | ![G460](../data/derived/sign_atlas/G460.png) | **G460** | 58 | triple peaks | PEAKS | A10 | 30 | PARTIAL |
 | ![G125](../data/derived/sign_atlas/G125.png) | **G125** | 57 | triangle-head archer figure | ARCHER? | A9 | 30 | PARTIAL |
@@ -558,11 +558,11 @@ Rendered from the ICIT-lineage font. Status: READ = functional gloss (conf ≥45
 | ![G546](../data/derived/sign_atlas/G546.png) | **G546** | 1 |  | BOWTIE·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G562](../data/derived/sign_atlas/G562.png) | **G562** | 1 |  | BOWTIE·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G563](../data/derived/sign_atlas/G563.png) | **G563** | 1 | narrow bowtie framed | BOWTIE·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G571](../data/derived/sign_atlas/G571.png) | **G571** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G573](../data/derived/sign_atlas/G573.png) | **G573** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G577](../data/derived/sign_atlas/G577.png) | **G577** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G578](../data/derived/sign_atlas/G578.png) | **G578** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G579](../data/derived/sign_atlas/G579.png) | **G579** | 1 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
+| ![G571](../data/derived/sign_atlas/G571.png) | **G571** | 1 |  |  |  |  | UNDECIPHERED |
+| ![G573](../data/derived/sign_atlas/G573.png) | **G573** | 1 |  |  |  |  | UNDECIPHERED |
+| ![G577](../data/derived/sign_atlas/G577.png) | **G577** | 1 |  |  |  |  | UNDECIPHERED |
+| ![G578](../data/derived/sign_atlas/G578.png) | **G578** | 1 |  |  |  |  | UNDECIPHERED |
+| ![G579](../data/derived/sign_atlas/G579.png) | **G579** | 1 |  |  |  |  | UNDECIPHERED |
 | ![G593](../data/derived/sign_atlas/G593.png) | **G593** | 1 |  | POLE_BOX·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G599](../data/derived/sign_atlas/G599.png) | **G599** | 1 |  | POLE_BOX·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G601](../data/derived/sign_atlas/G601.png) | **G601** | 1 |  | POLE_BOX·RARE? | A15 | 20 | UNDECIPHERED |
@@ -678,7 +678,7 @@ Rendered from the ICIT-lineage font. Status: READ = functional gloss (conf ≥45
 | ![G473](../data/derived/sign_atlas/G473.png) | **G473** | 0 |  | A_FRAME·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G506](../data/derived/sign_atlas/G506.png) | **G506** | 0 |  | TRESTLE·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G516](../data/derived/sign_atlas/G516.png) | **G516** | 0 |  | ARROW·RARE? | A15 | 20 | UNDECIPHERED |
-| ![G576](../data/derived/sign_atlas/G576.png) | **G576** | 0 |  | GATE_ARROW·RARE? | A15 | 20 | UNDECIPHERED |
+| ![G576](../data/derived/sign_atlas/G576.png) | **G576** | 0 |  |  |  |  | UNDECIPHERED |
 | ![G591](../data/derived/sign_atlas/G591.png) | **G591** | 0 |  | POLE_BOX·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G694](../data/derived/sign_atlas/G694.png) | **G694** | 0 |  | X_SIGN·RARE? | A15 | 20 | UNDECIPHERED |
 | ![G699](../data/derived/sign_atlas/G699.png) | **G699** | 0 |  | U_CUP·RARE? | A15 | 20 | UNDECIPHERED |

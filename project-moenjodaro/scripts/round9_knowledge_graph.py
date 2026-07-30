@@ -53,6 +53,22 @@ toks, DECOMP, LEX = _ns["toks"], _ns["DECOMP"], dict(_ns["LEX"])
 
 APPROVED = json.load(open(os.path.join(DEC, "approved_findings.json"), encoding="utf-8"))
 
+# ------------------------------------------------------------- curation gate
+def gate_relation(rtype):
+    for rel in APPROVED.get("approved_relations", []):
+        if rel.get("type") == rtype:
+            return rel
+    return None
+
+def gate_active(rtype):
+    """A gate relation is honored only while it stands: weight > 0 and no
+    EJECTED marker. Ejections are read generically — any relation the gate
+    voids stops shaping the graph on the next rebuild (v2 rule 2/§3)."""
+    rel = gate_relation(rtype)
+    return rel is not None and "EJECTED" not in rel and float(rel.get("weight", 0.0)) > 0.0
+
+PARADIGM_EJECTED = not gate_active("PARADIGM")
+
 # excluded-list enforcement: retracted gate semantics may not label G575
 LEX["G575"] = ("", "A8", 0)  # gloss stripped; sign stays, undeciphered
 
@@ -96,7 +112,30 @@ print(f"corpus: {len(df)} texts, {sum(freq.values())} tokens, {len(SIGNS)} disti
 
 # ---------------------------------------------------------------- layers
 bonds = pd.read_csv(os.path.join(DEC, "bonded_pairs.csv"))
-para = pd.read_csv(os.path.join(DEC, "paradigm_classes.csv"))
+para = pd.read_csv(os.path.join(DEC, "paradigm_classes.csv"))  # used ONLY while PARADIGM stands
+
+def _pairwise_alternation_links():
+    """Round-7 frame-alternation pairs, re-derived inline from the corpus
+    (scripts/round7_kober_grid.py steps 1-2 WITHOUT the union-find step).
+    Round-10 Test C: the pairwise alternation SIGNAL stands (54 pairs vs 9
+    token-bag null, z=12.5); the transitive CLASS PARTITION does not (P1 is a
+    35-sign single-linkage blob). So when the gate ejects PARADIGM, PARA edges
+    come from these pairwise links ONLY — no transitivity, no class nodes."""
+    useq = [list(t) for t in dict.fromkeys(tuple(s) for s in texts) if len(t) >= 3]
+    frames = defaultdict(set)
+    for s in useq:
+        for i in range(len(s)):
+            frames[(len(s), i, tuple(s[:i]), tuple(s[i + 1:]))].add(s[i])
+    pair_frames = Counter()
+    for alts in frames.values():
+        if len(alts) >= 2:
+            alts = sorted(alts)
+            for x in range(len(alts)):
+                for y in range(x + 1, len(alts)):
+                    pair_frames[(alts[x], alts[y])] += 1
+    return {p: n for p, n in sorted(pair_frames.items()) if n >= 2}
+
+PARA_PAIRS = _pairwise_alternation_links() if PARADIGM_EJECTED else None
 intents = pd.read_csv(os.path.join(DEC, "round2_intents.csv"))
 consts = pd.read_csv(os.path.join(DEC, "constellation_readings.csv"))
 comms = json.load(open(os.path.join(ROOT, "data", "derived", "networks", "communities.json"),
@@ -206,9 +245,10 @@ for blk in FROZEN_BLOCKS:
     bid = "BLOCK:" + "-".join(blk)
     BLOCK_IDS.append((bid, blk))
     add_node(bid, "block", label="[" + " ".join(blk) + "]", freq=0, community=-1, grade="C")
-for _, r in para.iterrows():
-    add_node("CLASS:" + r["class"], "class", label=f"{r['class']} (anchor {r['anchor']})",
-             freq=0, community=-1, grade="C", members=r["members"].split())
+if not PARADIGM_EJECTED:  # gate ejection removes the class nodes entirely
+    for _, r in para.iterrows():
+        add_node("CLASS:" + r["class"], "class", label=f"{r['class']} (anchor {r['anchor']})",
+                 freq=0, community=-1, grade="C", members=r["members"].split())
 INTENT_RENAME = {"GATE_FORMULA": "BLOCK_G017_G575_FORMULA"}  # retracted semantics -> structural name
 intents["Intent"] = intents["Intent"].str.lstrip("~").replace(INTENT_RENAME)
 GOOD_INTENTS = [i for i in intents["Intent"].unique() if i != "UNCLASSIFIED"]
@@ -244,11 +284,24 @@ uni2 = Counter()
 for (a, b), c in big.items():
     uni2[b] += c
 
-CLASS_OF = {}
-for _, r in para.iterrows():
-    for m in r["members"].split():
-        CLASS_OF[m] = r["class"]
-CLASS_MEMBERS = {r["class"]: r["members"].split() for _, r in para.iterrows()}
+if PARADIGM_EJECTED:
+    # CONCORD (still gate-approved, w=0.8) conditioned NEXT->CLOSE edges on the
+    # paradigm class of the preceding sign. With the class partition voided,
+    # the conditioning set falls back to each sign's PAIRWISE alternation
+    # neighborhood ({sign} + directly linked partners) — local, no transitive
+    # closure, so the P1 blob can never re-form through this path.
+    _partners = defaultdict(set)
+    for (a, b) in PARA_PAIRS:
+        _partners[a].add(b)
+        _partners[b].add(a)
+    CLASS_OF = {s: s for s in _partners}
+    CLASS_MEMBERS = {s: sorted({s} | _partners[s]) for s in _partners}
+else:
+    CLASS_OF = {}
+    for _, r in para.iterrows():
+        for m in r["members"].split():
+            CLASS_OF[m] = r["class"]
+    CLASS_MEMBERS = {r["class"]: r["members"].split() for _, r in para.iterrows()}
 CLOSE_SEEDS = {s for s, r in SEED_ROLE.items() if r == "CLOSE"}
 
 def pmi(a, b, c):
@@ -288,14 +341,20 @@ for _, r in bonds.iterrows():
     w = 0.9 if (a, b) in APPROVED_BOND_PAIRS else 0.7
     add_edge(a, b, "BOND", w, count=int(r["n"]), fixity=float(r["fixity"]))
 
-# PARA: paradigm co-class (approved w=0.9)
-for _, r in para.iterrows():
-    ms = [m for m in r["members"].split() if m in NID]
-    anchor = r["anchor"]
-    for m in ms:
-        if m != anchor:
-            add_edge(anchor, m, "PARA", 0.9, cls=r["class"])
-        add_edge(m, "CLASS:" + r["class"], "IN-CLASS", 1.0)
+# PARA: gate-aware. Ejected -> pairwise frame-alternation links ONLY at the
+# gate-independent evidence weight 0.9 (no anchor stars, no IN-CLASS edges);
+# otherwise the legacy class-star build.
+if PARADIGM_EJECTED:
+    for (a, b), nfr in PARA_PAIRS.items():
+        add_edge(a, b, "PARA", 0.9, frames=int(nfr), pairwise=True)
+else:
+    for _, r in para.iterrows():
+        ms = [m for m in r["members"].split() if m in NID]
+        anchor = r["anchor"]
+        for m in ms:
+            if m != anchor:
+                add_edge(anchor, m, "PARA", 0.9, cls=r["class"])
+            add_edge(m, "CLASS:" + r["class"], "IN-CLASS", 1.0)
 
 # IN-BLOCK (approved FROZEN_BLOCK w=0.9)
 for bid, blk in BLOCK_IDS:
@@ -780,7 +839,16 @@ kg = {
                     f"{masked_acc:.3f}+-{masked_std:.3f} vs degree-preserving null "
                     f"{null_acc:.3f} (positional-prior-only baseline {prior_only_acc:.3f}; "
                     f"chance {1/len(ROLES):.3f})"),
-        "approved_relations_implemented": [r["type"] for r in APPROVED["approved_relations"]],
+        "approved_relations_implemented": [r["type"] for r in APPROVED["approved_relations"]
+                                           if gate_active(r["type"])],
+        "ejected_relations": [r["type"] for r in APPROVED["approved_relations"]
+                              if not gate_active(r["type"])],
+        **({"paradigm_ejection": (
+            f"PARADIGM voided by round-10 Test C (first curation ejection): the union-find "
+            f"class partition was a transitivity artifact. PARA = {etype_counts.get('PARA', 0)} "
+            f"pairwise frame-alternation links (w=0.9); CLASS nodes and IN-CLASS edges removed. "
+            f"The pairwise alternation signal stands (54 pairs vs 9 token-bag null, z=12.5).")}
+           if PARADIGM_EJECTED else {}),
         "tab_phonography_watch": "TAB subgraph flagged (dAlt +0.90, underpowered); annotation only",
         "twin_frames": sorted(TWIN_FRAME_IDS),
         "board_reading": "Dholavira board = two records headed by emblem G820 (worked example, wiki INDEX)",
@@ -876,7 +944,15 @@ idx = ["# Round-9 sign wiki (top 100 by frequency)", "",
        f"**Honesty**: {len(gained)} previously-unlabeled signs gained *graph-inferred roles* "
        f"at p>=0.85. Masked-recovery accuracy {masked_acc:.1%} (degree-preserving null "
        f"{null_acc:.1%}). These are structural role inferences, not decipherments.",
-       "",
+       ""] + ([
+       f"**Ejection (first exercised, round-10 Test C)**: the PARADIGM class partition in "
+       f"`approved_findings.json` is VOIDED — P1–P6 were union-find transitivity artifacts "
+       f"(P1: one 35-sign blob spanning all 7 roles). PARA edges are now the "
+       f"{etype_counts.get('PARA', 0)} pairwise frame-alternation links only (w=0.9); the 6 "
+       f"CLASS nodes and all IN-CLASS edges are removed. The pairwise alternation signal "
+       f"itself stands (54 pairs vs 9 expected under the token-bag null, z=12.5) — the "
+       f"transitive classes do not.",
+       ""] if PARADIGM_EJECTED else []) + [
        "**Worked example (approved)**: the Dholavira board reads as two records headed by "
        "the same emblem [[G820]] — the logographic reading passed 3 sub-predictions.",
        "",

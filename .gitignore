@@ -20,3 +20,6 @@ project-moenjodaro/data/raw/zenodo_21158710/
 project-moenjodaro/data/raw/kaggle_im417_150/IM_417_150_PNG/
 project-moenjodaro/data/raw/kaggle_im417_150/extracted/
 project-moenjodaro/data/raw/kaggle_im417_150/im_417_150.csv
+
+# repo-local runtimes (downloaded on demand by project-moenjodaro/scripts/serve.ps1 — v2 Rule 4)
+tools/

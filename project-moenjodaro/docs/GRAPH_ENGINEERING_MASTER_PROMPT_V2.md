@@ -51,3 +51,20 @@ Traceability contract as v1 (objective→plan→artifact→source→graph path�
 
 ### One-line credo
 **From implicit state to explicit state, from volatile memory to durable memory, from estimation to evidence — and from tooling progress to domain progress, counted honestly.**
+
+---
+
+## IMPLEMENTATION STATUS — Project Moenjodaro (2026-07-09)
+*Checklist of v2 mandates against the live repo. DONE = implemented and exercised; QUEUED = specified but not yet built.*
+
+| v2 mandate | Status | Evidence |
+|---|---|---|
+| **Graph refresh artery** (§3): one idempotent command rebuilds graph/wiki/derived views from the gate + layers, prints a diff; run after every gate change | **DONE** | `scripts/graph_refresh.py` — run after the PARADIGM ejection; propagated the voided class partition to `web/public/data/knowledge_graph.json` (`ejected_relations: ["PARADIGM"]`, 0 paradigm-class nodes, 54 pairwise PARA links), `decipherments/wiki/*`, atlas, and rule translations in the same session |
+| **Regression harness first** (§5): mutation-tested evals over pipeline outputs, CI-style | **DONE** | `scripts/regression_suite.py` + committed baseline `reports/regression_baseline.json` |
+| **Telemetry** (§6): actuals per round in `telemetry.jsonl`; budget clause live | **DONE** | `telemetry.jsonl` at project root — per-round records backfilled from `RESEARCH_LOG.md`/`logs/` with explicit nulls where no accounting existed (per `docs/paradigm_limitations.md` §5.3); forward rounds record actuals |
+| **Ratchet fixes** (§2): keep-threshold ≥ 2× noise floor; untouched confirmation folds; per-fold vectors persisted; dead knobs pruned; CONFIRMATION record per session | **DONE** | `scripts/graph_ratchet.py` (calibrated form) + `decipherments/graph_ratchet_ledger.jsonl`; round-10 re-scoring exercised the ejection path (first curation ejection: PARADIGM voided per Test C, `reports/round10/C_dual_membership.json`) |
+| **Repo-owned runtime** (Rule 4): no session-scoped tooling on the critical path; deliverables reproducible from tracked state | **DONE** | `scripts/serve.ps1` (tracked) — fetches repo-local Node v20.19.4 into gitignored `tools/`, `npm ci` from tracked lockfile, rebuilds `web/.next` when stale or `-Rebuild`, kills stale server, serves port 8420, health-checks to 200; verified idempotent |
+| **Eval-seed independence** (Rule 2): eval slice whose provenance is independent of the curation gate — gate-admitted findings must not be the eval seeds | **QUEUED** | Defect documented at `docs/paradigm_limitations.md` §1.4 (seed-set overfit mechanism; P1 blob = 25 of 71 eval seeds) and §4.4 (gate as bias amplifier). Spec pointer: `docs/vc_induction_spec.md` holdout design + a gate-independent seed slice to be drawn from source-corpus provenance (ICIT/Mahadevan concordance labels never routed through `approved_findings.json`) |
+| **EIG-ranked experiment selection** (§5): roadmap ranked by expected information gain computed from data statistics, not model-stated confidence | **QUEUED** | Candidate list exists (`docs/ROADMAP_NEXT.md`, `docs/ROL_improvement_survey.md` top-10); EIG computation over corpus statistics not yet implemented |
+
+*Status date: first serve.ps1 run completed and verified (/, /network, /appendix all 200; network view serves the pairwise-PARA graph with the class partition ejected).*

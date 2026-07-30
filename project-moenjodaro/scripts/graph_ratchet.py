@@ -20,6 +20,14 @@ The pipeline here is a faithful parameterization of scripts/round9_knowledge_gra
 default config it reproduces the round-9 numbers (masked 0.381, null 0.267).
 graph_refresh.py imports this module to rebuild all outputs with the best config.
 
+GATE-AWARE (v2 §3): approved_findings.json ejections are honored generically.
+With PARADIGM ejected (round-10 Test C, first gate ejection), PARA edges are the
+pairwise frame-alternation links only (round-7 method, NO union-find), the 6
+CLASS nodes and all IN-CLASS edges are gone, and the PARA/IN-CLASS type_mult
+knobs plus promotion_threshold are pruned from the operator menu as dead knobs.
+Per-fold score vectors are persisted in every ledger record so paired tests
+remain computable after the fact.
+
 Usage:
   .venv/Scripts/python.exe scripts/graph_ratchet.py            # full session
   .venv/Scripts/python.exe scripts/graph_ratchet.py --trials 2 # short smoke run
@@ -56,6 +64,22 @@ toks, DECOMP, LEX = _ns["toks"], _ns["DECOMP"], dict(_ns["LEX"])
 
 APPROVED = json.load(open(os.path.join(DEC, "approved_findings.json"), encoding="utf-8"))
 LEX["G575"] = ("", "A8", 0)  # excluded-list enforcement: retracted gloss stripped
+
+# ------------------------------------------------------------- curation gate
+def gate_relation(rtype):
+    for rel in APPROVED.get("approved_relations", []):
+        if rel.get("type") == rtype:
+            return rel
+    return None
+
+def gate_active(rtype):
+    """A gate relation is honored only while it stands: weight > 0 and no
+    EJECTED marker. Ejections are read generically — any relation the gate
+    voids stops shaping the graph on the next rebuild (v2 rule 2/§3)."""
+    rel = gate_relation(rtype)
+    return rel is not None and "EJECTED" not in rel and float(rel.get("weight", 0.0)) > 0.0
+
+PARADIGM_EJECTED = not gate_active("PARADIGM")
 
 BANNED_TOKENS = [
     "aracan", "nalvar", "uzhavan", "villavan",
@@ -99,7 +123,30 @@ SIGNS = sorted(freq)
 
 # ---------------------------------------------------------------- layers
 bonds = pd.read_csv(os.path.join(DEC, "bonded_pairs.csv"))
-para = pd.read_csv(os.path.join(DEC, "paradigm_classes.csv"))
+para = pd.read_csv(os.path.join(DEC, "paradigm_classes.csv"))  # used ONLY while PARADIGM stands
+
+def _pairwise_alternation_links():
+    """Round-7 frame-alternation pairs, re-derived inline from the corpus
+    (scripts/round7_kober_grid.py steps 1-2 WITHOUT the union-find step).
+    Round-10 Test C: the pairwise alternation SIGNAL stands (54 pairs vs 9
+    token-bag null, z=12.5); the transitive CLASS PARTITION does not (P1 is a
+    35-sign single-linkage blob). So when the gate ejects PARADIGM, PARA edges
+    come from these pairwise links ONLY — no transitivity, no class nodes."""
+    useq = [list(t) for t in dict.fromkeys(tuple(s) for s in texts) if len(t) >= 3]
+    frames = defaultdict(set)
+    for s in useq:
+        for i in range(len(s)):
+            frames[(len(s), i, tuple(s[:i]), tuple(s[i + 1:]))].add(s[i])
+    pair_frames = Counter()
+    for alts in frames.values():
+        if len(alts) >= 2:
+            alts = sorted(alts)
+            for x in range(len(alts)):
+                for y in range(x + 1, len(alts)):
+                    pair_frames[(alts[x], alts[y])] += 1
+    return {p: n for p, n in sorted(pair_frames.items()) if n >= 2}
+
+PARA_PAIRS = _pairwise_alternation_links() if PARADIGM_EJECTED else None
 intents = pd.read_csv(os.path.join(DEC, "round2_intents.csv"))
 consts = pd.read_csv(os.path.join(DEC, "constellation_readings.csv"))
 comms = json.load(open(os.path.join(ROOT, "data", "derived", "networks", "communities.json"),
@@ -200,9 +247,10 @@ for blk in FROZEN_BLOCKS:
     bid = "BLOCK:" + "-".join(blk)
     BLOCK_IDS.append((bid, blk))
     _add_node(bid, "block", label="[" + " ".join(blk) + "]", freq=0, community=-1, grade="C")
-for _, r in para.iterrows():
-    _add_node("CLASS:" + r["class"], "class", label=f"{r['class']} (anchor {r['anchor']})",
-              freq=0, community=-1, grade="C", members=r["members"].split())
+if not PARADIGM_EJECTED:  # gate ejection removes the class nodes entirely
+    for _, r in para.iterrows():
+        _add_node("CLASS:" + r["class"], "class", label=f"{r['class']} (anchor {r['anchor']})",
+                  freq=0, community=-1, grade="C", members=r["members"].split())
 INTENT_RENAME = {"GATE_FORMULA": "BLOCK_G017_G575_FORMULA"}
 intents["Intent"] = intents["Intent"].str.lstrip("~").replace(INTENT_RENAME)
 GOOD_INTENTS = [i for i in intents["Intent"].unique() if i != "UNCLASSIFIED"]
@@ -228,11 +276,24 @@ for (a, b), c in big.items():
     uni[a] += c
     uni2[b] += c
 
-CLASS_OF = {}
-for _, r in para.iterrows():
-    for m in r["members"].split():
-        CLASS_OF[m] = r["class"]
-CLASS_MEMBERS = {r["class"]: r["members"].split() for _, r in para.iterrows()}
+if PARADIGM_EJECTED:
+    # CONCORD (still gate-approved, w=0.8) conditioned NEXT->CLOSE edges on the
+    # paradigm class of the preceding sign. With the class partition voided,
+    # the conditioning set falls back to each sign's PAIRWISE alternation
+    # neighborhood ({sign} + directly linked partners) — local, no transitive
+    # closure, so the P1 blob can never re-form through this path.
+    _partners = defaultdict(set)
+    for (a, b) in PARA_PAIRS:
+        _partners[a].add(b)
+        _partners[b].add(a)
+    CLASS_OF = {s: s for s in _partners}
+    CLASS_MEMBERS = {s: sorted({s} | _partners[s]) for s in _partners}
+else:
+    CLASS_OF = {}
+    for _, r in para.iterrows():
+        for m in r["members"].split():
+            CLASS_OF[m] = r["class"]
+    CLASS_MEMBERS = {r["class"]: r["members"].split() for _, r in para.iterrows()}
 CLOSE_SEEDS = {s for s, r in SEED_ROLE.items() if r == "CLOSE"}
 
 def _pmi(a, b, c):
@@ -265,15 +326,23 @@ def _static_mid():
         w = 0.9 if (a, b) in APPROVED_BOND_PAIRS else 0.7
         e = _mk_edge(a, b, "BOND", w, count=int(r["n"]), fixity=float(r["fixity"]))
         if e: out.append(e)
-    for _, r in para.iterrows():
-        ms = [m for m in r["members"].split() if m in NID]
-        anchor = r["anchor"]
-        for m in ms:
-            if m != anchor:
-                e = _mk_edge(anchor, m, "PARA", 0.9, cls=r["class"])
-                if e: out.append(e)
-            e = _mk_edge(m, "CLASS:" + r["class"], "IN-CLASS", 1.0)
+    if PARADIGM_EJECTED:
+        # PARA = pairwise frame-alternation links ONLY, at the gate-independent
+        # evidence weight 0.9, between the actual linked pairs. No anchor stars,
+        # no union-find classes, no IN-CLASS edges.
+        for (a, b), nfr in PARA_PAIRS.items():
+            e = _mk_edge(a, b, "PARA", 0.9, frames=int(nfr), pairwise=True)
             if e: out.append(e)
+    else:
+        for _, r in para.iterrows():
+            ms = [m for m in r["members"].split() if m in NID]
+            anchor = r["anchor"]
+            for m in ms:
+                if m != anchor:
+                    e = _mk_edge(anchor, m, "PARA", 0.9, cls=r["class"])
+                    if e: out.append(e)
+                e = _mk_edge(m, "CLASS:" + r["class"], "IN-CLASS", 1.0)
+                if e: out.append(e)
     for bid, blk in BLOCK_IDS:
         for s in sorted(set(blk)):
             e = _mk_edge(s, bid, "IN-BLOCK", 0.9)
@@ -638,16 +707,28 @@ TYPE_NOTE = {
     "IN-BLOCK": "frozen-block membership relays",
 }
 
+# DEAD KNOBS pruned from the operator menu (v2 §2: mutations provably
+# score-identical, or obsoleted by a gate ejection, leave the menu):
+#  - type_mult.PARA: the class-weight knob was the session's one falsely-kept
+#    mutation (trial 2, reverted by the confirmation guard); after the PARADIGM
+#    ejection PARA edges carry the fixed gate-independent evidence weight and
+#    the knob is retired from mutation.
+#  - type_mult.IN-CLASS: zero IN-CLASS edges exist post-ejection -> provably
+#    score-identical.
+#  - promotion_threshold: post-validation stage only; provably invisible to
+#    masked recovery (ledger trial 14: delta_acc 0.0000 exactly).
+DEAD_KNOBS = ({"PARA", "IN-CLASS"} if PARADIGM_EJECTED else set())
+
 def propose(cfg, rng, tried):
     """ONE bounded mutation from the fixed menu; returns (new_cfg, mutation, hypothesis)."""
     ops = (["type_mult"] * 30 + ["gain"] * 12 + ["kernel_alpha"] * 8 + ["prior_alpha"] * 6 +
            ["prior_strength"] * 8 + ["damp"] * 6 + ["next_cutoff"] * 8 +
-           ["cotext_cutoff"] * 8 + ["promotion_threshold"] * 2)
+           ["cotext_cutoff"] * 8)  # promotion_threshold pruned (dead knob, see above)
     for _ in range(300):
         op = rng.choice(ops)
         new = json.loads(json.dumps(cfg))
         if op == "type_mult":
-            t = rng.choice(sorted(cfg["type_mult"]))
+            t = rng.choice([k for k in sorted(cfg["type_mult"]) if k not in DEAD_KNOBS])
             f = rng.choice(TM_FACTORS)
             old = cfg["type_mult"][t]
             val = round(min(2.0, max(0.02, old * f)), 4)
@@ -735,7 +816,7 @@ def propose(cfg, rng, tried):
                 hyp = (f"CO-TEXT lift floor {old}->{val}: "
                        f"{'admit weaker associations' if val < old else 'keep only stronger associations'}")
                 mut = {"operator": "set_cotext_cutoff", "param": "cotext_min_lift", "old": old, "new": val}
-        else:  # promotion_threshold
+        elif op == "promotion_threshold":  # pruned from ops (dead knob); kept for explicit re-add
             val = rng.choice([v for v in PROMOTE_MENU if v != cfg["promotion_threshold"]])
             old = cfg["promotion_threshold"]
             new["promotion_threshold"] = val
@@ -776,6 +857,9 @@ def run_session(max_trials=40, budget_s=1500, seed=4242):
                       "(eval fold seeds 200+rep, null seeds 300+rep).",
         "score": {k: best[k] for k in ("masked_acc", "masked_std", "null_acc", "null_gap",
                                        "prior_only")},
+        # per-fold vectors persisted so paired tests stay computable (v2 §2;
+        # audit paradigm_limitations.md §1.5e: the ledger used to destroy them)
+        "per_fold": best["per_fold"], "null_per_rep": best.get("null_per_rep"),
         "edges": S["etypes"], "kept": True, "reason": "baseline",
         "elapsed_s": round(time.time() - t1, 1)})
 
@@ -812,6 +896,7 @@ def run_session(max_trials=40, budget_s=1500, seed=4242):
             "mutation": mut, "hypothesis": hyp,
             "score": {k: sc[k] for k in ("masked_acc", "masked_std", "null_acc", "null_gap",
                                          "prior_only")},
+            "per_fold": sc["per_fold"], "null_per_rep": sc.get("null_per_rep"),
             "delta_acc_vs_best": round(d_acc, 4), "delta_gap_vs_best": round(d_gap, 4),
             "edges": S2["etypes"], "kept": kept, "reason": reason,
             "elapsed_s": round(time.time() - t1, 1)})
@@ -860,13 +945,18 @@ def _finalize(best_cfg, best_hash, best_score, confirm_best, confirm_base, sessi
         transfer_ok = False
     operative_cfg = best_cfg if transfer_ok else base_cfg
     operative_hash = cfg_hash(operative_cfg)
+    # kept_trials must describe the OPERATIVE config, not the selection track:
+    # a confirmation revert empties it (audit §1.3.4: '_meta.kept_trials [2]'
+    # against a baseline config_hash misled readers). The selection-track kept
+    # list survives in kept_trials_selection for provenance.
     out = {
         "_meta": {
             "purpose": "Operative configuration for the graph pipeline, selected by the "
                        "graph ratchet (scripts/graph_ratchet.py). graph_refresh.py rebuilds "
                        "all graph outputs with THIS config.",
             "session": session, "final": True, "n_trials": n_trials,
-            "kept_trials": kept_trials, "elapsed_s": round(elapsed_s, 1),
+            "kept_trials": kept_trials if transfer_ok else [],
+            "kept_trials_selection": kept_trials, "elapsed_s": round(elapsed_s, 1),
             "eval_protocol": "5x5-fold masked recovery, fold seeds 200+rep (dev seeds were "
                              "100+rep; confirmation family 900+rep scored once at the end)",
             "keep_rule": "mean accuracy +>0.5 pts AND degree-preserving null gap not shrunk",
@@ -898,6 +988,8 @@ def _finalize(best_cfg, best_hash, best_score, confirm_best, confirm_base, sessi
                   "confirm_base_acc": round(confirm_base["masked_acc"], 4),
                   "confirm_best_gap": round(confirm_best.get("null_gap", 0), 4),
                   "confirm_base_gap": round(confirm_base.get("null_gap", 0), 4)},
+        "per_fold_confirm_best": confirm_best.get("per_fold"),
+        "per_fold_confirm_base": confirm_base.get("per_fold"),
         "kept": transfer_ok, "reason": verdict, "elapsed_s": 0.0})
     return operative_cfg, verdict
 
@@ -911,8 +1003,9 @@ def finalize_from_stored():
     best_score = data.get("score_eval_family_best") or data.get("score_eval_family")
     cb = data["score_confirm_family_best"]
     cb0 = data["score_confirm_family_baseline"]
+    kept_sel = meta.get("kept_trials_selection", meta["kept_trials"])
     _, verdict = _finalize(cand_cfg, cand_hash, best_score, cb, cb0, meta["session"],
-                           meta["kept_trials"], meta["n_trials"], meta["elapsed_s"])
+                           kept_sel, meta["n_trials"], meta["elapsed_s"])
     print(f"finalize_from_stored: verdict {verdict}")
 
 def _write_best(cfg, h, score, confirm_best, confirm_base, session, kept_trials,

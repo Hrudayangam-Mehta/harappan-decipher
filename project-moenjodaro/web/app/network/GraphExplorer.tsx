@@ -44,13 +44,13 @@ const META_COLOR = "#A89F8C";
 const EDGE_GROUPS: { key: string; label: string; types: string[]; hint: string }[] = [
   { key: "NEXT", label: "NEXT", types: ["NEXT"], hint: "reading-order adjacency" },
   { key: "BOND", label: "BOND", types: ["BOND"], hint: "ligature bonds" },
-  { key: "PARA", label: "PARA", types: ["PARA"], hint: "paradigm classes" },
+  { key: "PARA", label: "PARA", types: ["PARA"], hint: "pairwise frame-alternation links (class partition ejected)" },
   { key: "CO-TEXT", label: "CO-TEXT", types: ["CO-TEXT"], hint: "same-text co-occurrence" },
   {
     key: "CONTEXT",
     label: "context",
     types: ["FORMULA", "IN-GROUP", "ON-OBJECT", "AT-SITE", "IN-CLASS", "IN-BLOCK"],
-    hint: "sites, object types, intents, classes, frozen blocks",
+    hint: "sites, object types, intents, frozen blocks",
   },
 ];
 

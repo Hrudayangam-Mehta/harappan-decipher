@@ -29,7 +29,7 @@ IWDB:260,Harappa,G176 G740 G400,[G176] close[T1]·medial —CLOSE[T2·tablet],R1
 IWDB:274,Harappa,G255 G435 G154,«block-1a» PERSON[elder·2] (open-record),R11+R2b+R9,0
 IWDB:280,Harappa,G817 G002 G240 G904 G740,EMBLEM[oval-2] «fish·crossed» CRESC[C2] —CLOSE[T1],R10+R2d+R6+R7,0
 IWDB:291,Harappa,G803 G415 G220 G318 G920 G255 G436 G690 G590 G407 G740,«leaf·Y» «rake» «fish» [G318] mark[boat] «bird» [G436] [G690] [G590] close[T4·harrow]·medial —CLOSE[T1],R10+R10b+R12+R7+R8b,4
-IWDB:300,Harappa,G413 G575 G335 G711 G033 G700,[G413] mark[gate] [G335] [G711] 3B×vessel·c (open-record),R11+R12+R4+R8b,3
+IWDB:300,Harappa,G413 G575 G335 G711 G033 G700,[G413] [G575] [G335] [G711] 3B×vessel·c (open-record),R11+R12+R4,4
 IWDB:308,Harappa,G220,«fish» (open-record),R11+R7,0
 IWDB:309,Harappa,G740 G785 G004,close[T1]·medial [G785] 4A (open-record),R10b+R11+R12+R3,1
 IWDB:542,Harappa,G033 G111,3B [G111] (open-record),R11+R12+R3,1
@@ -94,7 +94,7 @@ IWDB:4195,Dholavira,G861 G002 G590 G390 G820,EMBLEM[diamond-2] [G590] close[T4]�
 IWDB:4196,Dholavira,G550 G365 G002 G391,HOUSE[hourglass]: [G365] 2A [G391] (open-record),R11+R12+R3+R8,2
 IWDB:4198,Dholavira,G690 G060 G452 G550 G390,[G690] [G060] [G452] mark[hourglass] —CLOSE[T4],R10+R12+R8b,3
 IWDB:4201,Dholavira,G547 G001 G002 G140 G832,[G547] 1A 2A PERSON[whisk-bearer] [G832] (open-record),R11+R12+R3+R9,2
-IWDB:4203,Dholavira,G575 G460 G002 G017 G390 G513 G460,HOUSE[gate]: [G460] 2A 7S close[T4]·medial [G513] [G460] (open-record),R10b+R11+R12+R3+R8,3
+IWDB:4203,Dholavira,G575 G460 G002 G017 G390 G513 G460,[G575] [G460] 2A 7S close[T4]·medial [G513] [G460] (open-record),R10b+R11+R12+R3,4
 IWDB:4208,Dholavira,G003 G900 G703 G741 G001 G176 G740,3A CRESC[C1] [G703] close[T1·marked]·medial 1A [G176] —CLOSE[T1],R10+R10b+R12+R3+R6,2
 IWDB:4209,Dholavira,G279 G629 G002 G384 G740,[G279] [G629] 2A×pipal·bud —CLOSE[T1],R10+R12+R4,2
 IWDB:4211,Dholavira,G817 G002 G235 G100 G740,EMBLEM[oval-2] «fish·roofed» PERSON[person·2] —CLOSE[T1],R10+R2d+R7+R9,0
@@ -191,7 +191,7 @@ LIPI:61.1,Chanhu-daro,G817 G002 G003 G390,EMBLEM[oval-2] 3A —CLOSE[T4],R10+R2d
 LIPI:63.1,Chanhu-daro,G240 G705 G033 G838 G220,«fish·crossed» vessel·a:3B(enum) [G838] «fish» (open-record),R11+R12+R5+R7,1
 LIPI:64.1,Chanhu-daro,G920 G060 G031 G592 G031 G032 G001 G840 G001,HOUSE[boat]: [G060] 1B [G592] 1B 2B STAMP[1·lens·1] (open-record),R11+R12+R2e+R3+R8,2
 LIPI:65.1,Chanhu-daro,G235 G482 G740,«fish·roofed» [G482] —CLOSE[T1],R10+R12+R7,1
-LIPI:66.1,Chanhu-daro,G717 G575 G060 G844 G390,[G717] mark[gate] [G060] [G844] —CLOSE[T4],R10+R12+R8b,3
+LIPI:66.1,Chanhu-daro,G717 G575 G060 G844 G390,[G717] [G575] [G060] [G844] —CLOSE[T4],R10+R12,4
 LIPI:67.1,Chanhu-daro,G692 G060 G531 G740,EMBLEM[X-heavy·linked] [G531] —CLOSE[T1],R10+R12+R2c,1
 LIPI:68.1,Chanhu-daro,G892 G647 G741 G067 G740,CRESC[C1] [G647] close[T1·marked]·medial [G067] —CLOSE[T1],R10+R10b+R12+R6,2
 LIPI:70.1,Chanhu-daro,G235 G240 G740 G151 G031 G032,«fish·roofed» «fish·crossed» close[T1]·medial PERSON[elder·1] 1B 2B (open-record),R10b+R11+R3+R7+R9,0
@@ -376,7 +376,7 @@ LIPI:296.1,Harappa,G002 G019 G740,2A 9S —CLOSE[T1],R10+R3,0
 LIPI:297.1,Harappa,G240 G233 G520,«fish·crossed» «fish·scored» —CLOSE[T3·noun-class],R10+R7,0
 LIPI:298.1,Harappa,G740 G400,close[T1]·medial —CLOSE[T2·tablet],R10+R10b,0
 LIPI:300.1,Harappa,G851 G741 G003 G740,[G851] close[T1·marked]·medial 3A —CLOSE[T1],R10+R10b+R12+R3,1
-LIPI:300.2,Harappa,G413 G575 G335 G711 G033 G700,[G413] mark[gate] [G335] [G711] 3B×vessel·c (open-record),R11+R12+R4+R8b,3
+LIPI:300.2,Harappa,G413 G575 G335 G711 G033 G700,[G413] [G575] [G335] [G711] 3B×vessel·c (open-record),R11+R12+R4,4
 LIPI:301.1,Harappa,G031 G700,1B×vessel·c (open-record),R11+R4,0
 LIPI:302.1,Harappa,G840 G740,«lens-pair» —CLOSE[T1],R10+R7,0
 LIPI:303.1,Harappa,G861 G002 G003 G220 G760 G151,EMBLEM[diamond-2] 3A×fish [G760] PERSON[elder·1] (open-record),R11+R12+R2d+R4+R9,1
@@ -458,7 +458,7 @@ LIPI:501.1,Harappa,G556 G534,[G556] [G534] (open-record),R11+R12,2
 LIPI:503.1,Harappa,G550,HOUSE[hourglass]: (open-record),R11+R8,0
 LIPI:505.1,Harappa,G806 G235 G590 G405 G740 G400,«leaf·veined» «fish·roofed» [G590] close[T4·rake]·medial close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R12+R7,1
 LIPI:507.1,Harappa,G820 G002 G032,EMBLEM[wheel-2] 2B (open-record),R11+R2d+R3,0
-LIPI:512.1,Harappa,G413 G575 G335 G033 G740,[G413] mark[gate] [G335] 3B —CLOSE[T1],R10+R12+R3+R8b,2
+LIPI:512.1,Harappa,G413 G575 G335 G033 G740,[G413] [G575] [G335] 3B —CLOSE[T1],R10+R12+R3,3
 LIPI:513.1,Harappa,G032 G420 G455 G002 G061 G740,2B [G420] [G455] 2A [G061] —CLOSE[T1],R10+R12+R3,3
 LIPI:517.1,Harappa,G415 G220 G520,«rake» «fish» —CLOSE[T3·noun-class],R10+R7,0
 LIPI:521.1,Harappa,G292 G596,[G292] [G596] (open-record),R11+R12,2
@@ -503,12 +503,12 @@ LIPI:600.1,Harappa,G861 G175 G752 G740,HOUSE[diamond]: [G175] [G752] —CLOSE[T1
 LIPI:601.1,Harappa,G832 G255 G070 G752 G740,[G832] «bird» [G070] [G752] —CLOSE[T1],R10+R12+R7,3
 LIPI:602.1,Harappa,G145,[G145] (open-record),R11+R12,1
 LIPI:603.1,Harappa,G480 G805 G158,[G480] [G805] [G158] (open-record),R11+R12,3
-LIPI:604.1,Harappa,G575 G002 G061 G740,HOUSE[gate]: 2A [G061] —CLOSE[T1],R10+R12+R3+R8,1
+LIPI:604.1,Harappa,G575 G002 G061 G740,[G575] 2A [G061] —CLOSE[T1],R10+R12+R3,2
 LIPI:605.1,Harappa,G033 G390 G999 G490 G300,3B close[T4]·medial [G999] [G490] [G300] (open-record),R10b+R11+R12+R3,3
 LIPI:607.1,Harappa,G032,2B (open-record),R11+R3,0
 LIPI:611.1,Harappa,G390,—CLOSE[T4],R10,0
 LIPI:616.1,Harappa,G032 G645,2B [G645] (open-record),R11+R12+R3,1
-LIPI:617.1,Harappa,G575 G002 G740,HOUSE[gate]: 2A —CLOSE[T1],R10+R3+R8,0
+LIPI:617.1,Harappa,G575 G002 G740,[G575] 2A —CLOSE[T1],R10+R12+R3,1
 LIPI:619.1,Harappa,G045,[G045] (open-record),R11+R12,1
 LIPI:622.1,Harappa,G470 G838 G158,[G470] [G838] [G158] (open-record),R11+R12,3
 LIPI:623.1,Harappa,G360 G293 G002 G003 G405,[G360] [G293] 2A 3A —CLOSE[T4·rake],R10+R12+R3,2
@@ -526,7 +526,7 @@ LIPI:643.1,Harappa,G032 G255 G740,2B×bird —CLOSE[T1],R10+R4,0
 LIPI:645.1,Harappa,G861,HOUSE[diamond]: (open-record),R11+R8,0
 LIPI:648.1,Harappa,G034,2B (open-record),R11+R3,0
 LIPI:651.1,Harappa,G520,—CLOSE[T3·noun-class],R10,0
-LIPI:655.1,Harappa,G413 G575 G335 G711,[G413] mark[gate] [G335] [G711] (open-record),R11+R12+R8b,3
+LIPI:655.1,Harappa,G413 G575 G335 G711,[G413] [G575] [G335] [G711] (open-record),R11+R12,4
 LIPI:656.1,Harappa,G388 G820 G806 G798,«pipal» mark[wheel] «leaf·veined» CRESC[C2p] (open-record),R11+R6+R7+R8b,0
 LIPI:661.1,Harappa,G140,PERSON[whisk-bearer] (open-record),R11+R9,0
 LIPI:662.1,Harappa,G790 G003 G550 G617,HOUSE[ring]: 3A mark[hourglass] —CLOSE[T5·plot],R10+R3+R8+R8b,0
@@ -684,7 +684,7 @@ LIPI:1057.1,Harappa,G240 G590 G390 G740,«fish·crossed» [G590] close[T4]·medi
 LIPI:1058.1,Harappa,G740 G690 G636 G240,close[T1]·medial [G690] [G636] «fish·crossed» (open-record),R10b+R11+R12+R7,2
 LIPI:1059.1,Harappa,G034 G033,2B 3B (open-record),R11+R3,0
 LIPI:1060.1,Harappa,G817 G002 G235 G001 G803 G001,EMBLEM[oval-2] fish·roofed:1A(enum) leaf·Y:1A(enum) (open-record),R11+R2d+R5,0
-LIPI:1062.1,Harappa,G692 G575 G595 G820,HOUSE[X-heavy]: mark[gate] [G595] mark[wheel] (open-record),R11+R12+R8+R8b,1
+LIPI:1062.1,Harappa,G692 G575 G595 G820,HOUSE[X-heavy]: [G575] [G595] mark[wheel] (open-record),R11+R12+R8+R8b,2
 LIPI:1063.1,Harappa,G617 G440 G745 G176 G740 G002 G231 G002,close[T5·plot]·medial [G440] [G745] [G176] close[T1]·medial 2A×fish·dotted 2A (open-record),R10b+R11+R12+R3+R4,3
 LIPI:1064.1,Harappa,G703 G615 G611 G002 G017 G585 G740,[G703] close[T5]·medial [G611] 2A 7S [G585] —CLOSE[T1],R10+R10b+R12+R3,3
 LIPI:1066.1,Harappa,G902 G140 G920 G032 G384 G193 G706 G920,[G902] PERSON[whisk-bearer] mark[boat] 2B×pipal·bud [G193] «vessel·b» mark[boat] (open-record),R11+R12+R4+R7+R8b+R9,2
@@ -736,7 +736,7 @@ LIPI:1125.1,Harappa,G950 G243 G617,[G950] «fish·scaled» —CLOSE[T5·plot],R1
 LIPI:1127.1,Harappa,G072 G390 G002 G003 G220 G740 G090,[G072] close[T4]·medial 2A 3A×fish close[T1]·medial PERSON[person] (open-record),R10b+R11+R12+R3+R4+R9,1
 LIPI:1132.1,Harappa,G032 G125 G610 G002,2B PERSON[bowman] [G610] 2A (open-record),R11+R12+R3+R9,1
 LIPI:1133.1,Harappa,G590 G390 G740 G400,[G590] close[T4]·medial close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R12,1
-LIPI:1135.1,Harappa,G575 G002 G806,HOUSE[gate]: 2A×leaf·veined (open-record),R11+R4+R8,0
+LIPI:1135.1,Harappa,G575 G002 G806,[G575] 2A×leaf·veined (open-record),R11+R12+R4,1
 LIPI:1137.1,Harappa,G850 G315 G741 G415 G100 G820 G595,HOUSE[diamond·2]: [G315] close[T1·marked]·medial «rake» PERSON[person·2] mark[wheel] [G595] (open-record),R10b+R11+R12+R7+R8+R8b+R9,2
 LIPI:1139.1,Harappa,G741 G455 G220 G002 G017 G390,close[T1·marked]·medial [G455] fish:2A(enum) 7S —CLOSE[T4],R10+R10b+R12+R3+R5,1
 LIPI:1140.1,Harappa,G692,HOUSE[X-heavy]: (open-record),R11+R8,0
@@ -819,7 +819,7 @@ LIPI:1307.1,Harappa,G002 G382 G740,2A [G382] —CLOSE[T1],R10+R12+R3,1
 LIPI:1313.1,Harappa,G235 G927 G740 G400,«fish·roofed» [G927] close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R12+R7,1
 LIPI:1316.1,Dholavira,G820 G175 G235 G320 G920 G520,HOUSE[wheel]: [G175] «fish·roofed» [G320] mark[boat] —CLOSE[T3·noun-class],R10+R12+R7+R8+R8b,2
 LIPI:1317.1,Harappa,G032 G511,2B [G511] (open-record),R11+R12+R3,1
-LIPI:1318.1,Harappa,G920 G017 G575 G740 G400,HOUSE[boat]: 7S mark[gate] close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R3+R8+R8b,0
+LIPI:1318.1,Harappa,G920 G017 G575 G740 G400,HOUSE[boat]: 7S [G575] close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R12+R3+R8,1
 LIPI:1319.1,Harappa,G706 G630 G336 G151 G400,«vessel·b» [G630] [G336] PERSON[elder·1] —CLOSE[T2·tablet],R10+R12+R7+R9,2
 LIPI:1320.1,Harappa,G240 G636 G740 G400,«fish·crossed» [G636] close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R12+R7,1
 LIPI:1327.1,Harappa,G003 G861 G031,3A mark[diamond] 1B (open-record),R11+R3+R8b,0
@@ -937,7 +937,7 @@ LIPI:1530.1,Harappa,G690 G060 G511 G255 G740,[G690] [G060] [G511] «bird» —CL
 LIPI:1531.1,Harappa,G220 G585,«fish» [G585] (open-record),R11+R12+R7,1
 LIPI:1534.1,Harappa,G033 G005 G900 G740,3B 5A CRESC[C1] —CLOSE[T1],R10+R3+R6,0
 LIPI:1535.1,Harappa,G741 G031 G221 G400,close[T1·marked]·medial 1B [G221] —CLOSE[T2·tablet],R10+R10b+R12+R3,1
-LIPI:1536.1,Harappa,G803 G415 G220 G017 G575 G740,«leaf·Y» «rake» fish:7S(enum) mark[gate] —CLOSE[T1],R10+R5+R7+R8b,0
+LIPI:1536.1,Harappa,G803 G415 G220 G017 G575 G740,«leaf·Y» «rake» fish:7S(enum) [G575] —CLOSE[T1],R10+R12+R5+R7,1
 LIPI:1538.1,Harappa,G590 G741 G717 G151,[G590] close[T1·marked]·medial [G717] PERSON[elder·1] (open-record),R10b+R11+R12+R9,2
 LIPI:1540.1,Harappa,G861 G002 G032 G070 G590 G390 G740,EMBLEM[diamond-2] 2B [G070] [G590] close[T4]·medial —CLOSE[T1],R10+R10b+R12+R2d+R3,2
 LIPI:1542.1,Harappa,G741 G495 G512 G760 G740,close[T1·marked]·medial [G495] [G512] CLOSE[T1·authority],R10b+R12+R2a,2
@@ -1092,7 +1092,7 @@ LIPI:1891.1,Kalibangan,G820 G060 G240 G740 G090,HOUSE[wheel]: [G060] «fish·cro
 LIPI:1893.1,Kalibangan,G140 G463 G762 G002 G307,PERSON[whisk-bearer] [G463] [G762] 2A [G307] (open-record),R11+R12+R3+R9,3
 LIPI:1896.1,Kalibangan,G033 G033 G151 G866,3B 3B PERSON[elder·1] [G866] (open-record),R11+R12+R3+R9,1
 LIPI:1897.1,Kalibangan,G033 G820 G002 G441 G740,3B EMBLEM[wheel-2] [G441] —CLOSE[T1],R10+R12+R2d+R3,1
-LIPI:1898.1,Kalibangan,G575 G252 G002 G093 G760 G740,HOUSE[gate]: [G252] 2A [G093] CLOSE[T1·authority],R12+R2a+R3+R8,2
+LIPI:1898.1,Kalibangan,G575 G252 G002 G093 G760 G740,[G575] [G252] 2A [G093] CLOSE[T1·authority],R12+R2a+R3,3
 LIPI:1903.1,Kalibangan,G044,[G044] (open-record),R11+R12,1
 LIPI:1905.1,Kalibangan,G350 G740,[G350] —CLOSE[T1],R10+R12,1
 LIPI:1906.1,Kalibangan,G861 G002 G002 G220 G002,EMBLEM[diamond-2] 2A×fish 2A (open-record),R11+R2d+R3+R4,0
@@ -1147,7 +1147,7 @@ LIPI:1981.1,Lohumjo-daro,G125 G590 G392 G002 G235 G717 G104 G615 G760 G740,PERSO
 LIPI:1983.1,Lothal,G564 G740,[G564] —CLOSE[T1],R10+R12,1
 LIPI:1984.1,Lothal,G095 G812 G002 G233 G550 G527,[G095] [G812] 2A×fish·scored mark[hourglass] —CLOSE[T6],R10+R12+R4+R8b,2
 LIPI:1985.1,Lothal,G390 G060 G233 G550 G527 G001 G353,close[T4]·medial [G060] «fish·scored» mark[hourglass] close[T6]·medial 1A [G353] (open-record),R10b+R11+R12+R3+R7+R8b,2
-LIPI:1986.1,Lothal,G031 G575 G002 G233 G100 G740 G090,1B mark[gate] 2A×fish·scored PERSON[person·2] close[T1]·medial PERSON[person] (open-record),R10b+R11+R3+R4+R8b+R9,0
+LIPI:1986.1,Lothal,G031 G575 G002 G233 G100 G740 G090,1B [G575] 2A×fish·scored PERSON[person·2] close[T1]·medial PERSON[person] (open-record),R10b+R11+R12+R3+R4+R9,1
 LIPI:1989.1,Lothal,G002 G491 G460 G240 G233 G705 G033 G520,2A [G491] [G460] «fish·crossed» «fish·scored» vessel·a:3B(enum) —CLOSE[T3·noun-class],R10+R12+R3+R5+R7,2
 LIPI:1990.1,Lothal,G817 G002 G778 G255 G435 G705 G590,EMBLEM[oval-2] [G778] «block-1a» «vessel·a» [G590] (open-record),R11+R12+R2b+R2d+R7,2
 LIPI:1991.1,Lothal,G035 G130 G002 G354 G798,6B [G130] 2A [G354] CRESC[C2p] (open-record),R11+R12+R3+R6,2
@@ -1190,12 +1190,12 @@ LIPI:2050.1,Lothal,G692 G400,HOUSE[X-heavy]: —CLOSE[T2·tablet],R10+R8,0
 LIPI:2052.1,Lothal,G519 G415 G220 G520,[G519] «rake» «fish» —CLOSE[T3·noun-class],R10+R12+R7,1
 LIPI:2053.1,Lothal,G063 G032 G790 G700 G390,[G063] 2B mark[ring] «vessel·c» —CLOSE[T4],R10+R12+R3+R7+R8b,1
 LIPI:2054.1,Lothal,G005 G154,5A PERSON[elder·2] (open-record),R11+R3+R9,0
-LIPI:2055.1,Lothal,G575 G740,HOUSE[gate]: —CLOSE[T1],R10+R8,0
+LIPI:2055.1,Lothal,G575 G740,[G575] —CLOSE[T1],R10+R12,1
 LIPI:2057.1,Lothal,G586,[G586] (open-record),R11+R12,1
 LIPI:2059.1,Lothal,G001 G627 G844,1A [G627] [G844] (open-record),R11+R12+R3,2
 LIPI:2061.1,Lothal,G590 G540 G002 G605 G760 G740,[G590] [G540] 2A [G605] CLOSE[T1·authority],R12+R2a+R3,3
 LIPI:2063.1,Lothal,G920 G060 G803 G032 G220 G904 G590 G407 G740,HOUSE[boat]: [G060] leaf·Y:2B(enum) «fish» CRESC[C2] [G590] close[T4·harrow]·medial —CLOSE[T1],R10+R10b+R12+R5+R6+R7+R8,2
-LIPI:2064.1,Lothal,G031 G056 G705 G575,1B [G056] «vessel·a» mark[gate] (open-record),R11+R12+R3+R7+R8b,1
+LIPI:2064.1,Lothal,G031 G056 G705 G575,1B [G056] «vessel·a» [G575] (open-record),R11+R12+R3+R7,2
 LIPI:2065.1,Lothal,G820 G611,HOUSE[wheel]: [G611] (open-record),R11+R12+R8,1
 LIPI:2066.1,Lothal,G140 G032,PERSON[whisk-bearer] 2B (open-record),R11+R3+R9,0
 LIPI:2067.1,Lothal,G820 G060 G443 G740 G550 G527,HOUSE[wheel]: [G060] [G443] close[T1]·medial mark[hourglass] —CLOSE[T6],R10+R10b+R12+R8+R8b,2
@@ -1231,13 +1231,13 @@ LIPI:2118.1,Lothal,G055,12G (open-record),R11+R3,0
 LIPI:2120.1,Lothal,G617 G220,close[T5·plot]·medial «fish» (open-record),R10b+R11+R7,0
 LIPI:2121.1,Lothal,G240,«fish·crossed» (open-record),R11+R7,0
 LIPI:2122.1,Lothal,G220 G590 G390,«fish» [G590] —CLOSE[T4],R10+R12+R7,1
-LIPI:2123.1,Lothal,G575,HOUSE[gate]: (open-record),R11+R8,0
+LIPI:2123.1,Lothal,G575,[G575] (open-record),R11+R12,1
 LIPI:2124.1,Lothal,G760 G740,CLOSE[T1·authority],R2a,0
 LIPI:2126.1,Lothal,G820 G002 G482 G740,EMBLEM[wheel-2] [G482] —CLOSE[T1],R10+R12+R2d,1
 LIPI:2127.1,Lothal,G002,2A (open-record),R11+R3,0
 LIPI:2129.1,Lothal,G231 G100 G740,«fish·dotted» PERSON[person·2] —CLOSE[T1],R10+R7+R9,0
 LIPI:2131.1,Lothal,G900 G840 G368 G002 G220,CRESC[C1] «lens-pair» mark[pennant] 2A×fish (open-record),R11+R4+R6+R7+R8b,0
-LIPI:2135.1,Lothal,G575 G223 G001 G032 G002 G220 G002 G233,HOUSE[gate]: [G223] 1A 2B 2A×fish 2A×fish·scored (open-record),R11+R12+R3+R4+R8,1
+LIPI:2135.1,Lothal,G575 G223 G001 G032 G002 G220 G002 G233,[G575] [G223] 1A 2B 2A×fish 2A×fish·scored (open-record),R11+R12+R3+R4,2
 LIPI:2136.1,Lothal,G861 G013 G100,HOUSE[diamond]: 3S PERSON[person·2] (open-record),R11+R3+R8+R9,0
 LIPI:2137.1,Lothal,G118 G154,[G118] PERSON[elder·2] (open-record),R11+R12+R9,1
 LIPI:2139.1,Lothal,G510 G346 G255,[G510] [G346] «bird» (open-record),R11+R12+R7,2
@@ -1263,7 +1263,7 @@ LIPI:2170.1,Mohenjo-daro,G002 G064,2A [G064] (open-record),R11+R12+R3,1
 LIPI:2171.1,Mohenjo-daro,G002 G511 G130 G920,2A [G511] [G130] mark[boat] (open-record),R11+R12+R3+R8b,2
 LIPI:2172.1,Mohenjo-daro,G252 G590,[G252] [G590] (open-record),R11+R12,2
 LIPI:2173.1,Mohenjo-daro,G585 G831,[G585] [G831] (open-record),R11+R12,2
-LIPI:2176.1,Mohenjo-daro,G798 G017 G575 G740 G679,CRESC[C2p] 7S mark[gate] close[T1]·medial [G679] (open-record),R10b+R11+R12+R3+R6+R8b,1
+LIPI:2176.1,Mohenjo-daro,G798 G017 G575 G740 G679,CRESC[C2p] 7S [G575] close[T1]·medial [G679] (open-record),R10b+R11+R12+R3+R6,2
 LIPI:2178.1,Mohenjo-daro,G861 G002 G415 G220 G705 G033 G520,EMBLEM[diamond-2] «rake» «fish» vessel·a:3B(enum) —CLOSE[T3·noun-class],R10+R2d+R5+R7,0
 LIPI:2180.1,Dholavira,G091 G500 G741 G240 G416 G840 G740,[G091] [G500] close[T1·marked]·medial «fish·crossed» «rake·double» «lens-pair» —CLOSE[T1],R10+R10b+R12+R7,2
 LIPI:2182.1,Mohenjo-daro,G740 G952 G740 G240 G760 G740,close[T1]·medial [G952] close[T1]·medial «fish·crossed» CLOSE[T1·authority],R10b+R12+R2a+R7,1
@@ -1352,7 +1352,7 @@ LIPI:2301.1,Mohenjo-daro,G122 G003 G002,[G122] 3A 2A (open-record),R11+R12+R3,1
 LIPI:2303.1,Mohenjo-daro,G415 G100 G740,«rake» PERSON[person·2] —CLOSE[T1],R10+R7+R9,0
 LIPI:2310.1,Mohenjo-daro,G920 G156 G002 G003 G140 G100 G740,HOUSE[boat]: PERSON[elder·3] 2A 3A PERSON[whisk-bearer] PERSON[person·2] —CLOSE[T1],R10+R3+R8+R9,0
 LIPI:2311.1,Mohenjo-daro,G002 G031 G554 G527,2A 1B [G554] —CLOSE[T6],R10+R12+R3,1
-LIPI:2312.1,Mohenjo-daro,G575 G590 G741 G240 G520,HOUSE[gate]: [G590] close[T1·marked]·medial «fish·crossed» —CLOSE[T3·noun-class],R10+R10b+R12+R7+R8,1
+LIPI:2312.1,Mohenjo-daro,G575 G590 G741 G240 G520,[G575] [G590] close[T1·marked]·medial «fish·crossed» —CLOSE[T3·noun-class],R10+R10b+R12+R7,2
 LIPI:2313.1,Mohenjo-daro,G861 G002 G032 G220 G740 G565 G001 G416,EMBLEM[diamond-2] 2B×fish close[T1]·medial [G565] 1A×rake·double (open-record),R10b+R11+R12+R2d+R4,1
 LIPI:2314.1,Mohenjo-daro,G240 G503 G017 G740 G400,«fish·crossed» mark[cone] 7S close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R3+R7+R8b,0
 LIPI:2315.1,Mohenjo-daro,G215 G002 G003 G425 G442 G520,[G215] 2A 3A [G425] [G442] —CLOSE[T3·noun-class],R10+R12+R3,3
@@ -1460,7 +1460,7 @@ LIPI:2477.1,Mohenjo-daro,G002 G140 G100,2A PERSON[whisk-bearer] PERSON[person·2
 LIPI:2480.1,Mohenjo-daro,G742 G806 G415 G220 G717 G904 G100,close[T1·toothed]·medial «leaf·veined» «rake» «fish» [G717] CRESC[C2] PERSON[person·2] (open-record),R10b+R11+R12+R6+R7+R9,1
 LIPI:2481.1,Mohenjo-daro,G798 G240 G845 G063 G407,CRESC[C2p] «fish·crossed» [G845] [G063] —CLOSE[T4·harrow],R10+R12+R6+R7,2
 LIPI:2482.1,Mohenjo-daro,G511 G455 G002 G005 G390,[G511] [G455] 2A 5A —CLOSE[T4],R10+R12+R3,2
-LIPI:2483.1,Mohenjo-daro,G575 G740 G061 G407,HOUSE[gate]: close[T1]·medial [G061] —CLOSE[T4·harrow],R10+R10b+R12+R8,1
+LIPI:2483.1,Mohenjo-daro,G575 G740 G061 G407,[G575] close[T1]·medial [G061] —CLOSE[T4·harrow],R10+R10b+R12,2
 LIPI:2484.1,Mohenjo-daro,G240 G233 G740 G679,«fish·crossed» «fish·scored» close[T1]·medial [G679] (open-record),R10b+R11+R12+R7,1
 LIPI:2485.1,Mohenjo-daro,G817 G368 G220 G520,HOUSE[oval]: mark[pennant] «fish» —CLOSE[T3·noun-class],R10+R7+R8+R8b,0
 LIPI:2486.1,Mohenjo-daro,G798 G705 G033 G840 G032 G740,CRESC[C2p] vessel·a:3B(enum) lens-pair:2B(enum) —CLOSE[T1],R10+R5+R6,0
@@ -1536,14 +1536,14 @@ LIPI:2589.1,Mohenjo-daro,G689 G615 G455 G220 G231 G740,[G689] close[T5]·medial 
 LIPI:2590.1,Mohenjo-daro,G551 G550 G741 G032 G002 G220 G002,[G551] mark[hourglass] close[T1·marked]·medial 2B 2A×fish 2A (open-record),R10b+R11+R12+R3+R4+R8b,1
 LIPI:2591.1,Mohenjo-daro,G550 G060 G555 G526,HOUSE[hourglass]: [G060] [G555] [G526] (open-record),R11+R12+R8,3
 LIPI:2592.1,Mohenjo-daro,G004 G220 G060 G706 G033 G520,4A×fish [G060] vessel·b:3B(enum) —CLOSE[T3·noun-class],R10+R12+R4+R5,1
-LIPI:2593.1,Mohenjo-daro,G575 G706 G001 G031 G220 G520,HOUSE[gate]: vessel·b:1A(enum) 1B×fish —CLOSE[T3·noun-class],R10+R4+R5+R8,0
+LIPI:2593.1,Mohenjo-daro,G575 G706 G001 G031 G220 G520,[G575] vessel·b:1A(enum) 1B×fish —CLOSE[T3·noun-class],R10+R12+R4+R5,1
 LIPI:2594.1,Mohenjo-daro,G350 G309 G374 G002 G235 G590 G390 G740,[G350] [G309] [G374] 2A×fish·roofed [G590] close[T4]·medial —CLOSE[T1],R10+R10b+R12+R4,4
 LIPI:2596.1,Mohenjo-daro,G920 G060 G742 G176 G740 G090 G518 G690,HOUSE[boat]: [G060] close[T1·toothed]·medial [G176] close[T1]·medial PERSON[person] [G518] [G690] (open-record),R10b+R11+R12+R8+R9,4
 LIPI:2597.1,Mohenjo-daro,G692 G060 G231 G803 G740,EMBLEM[X-heavy·linked] «fish·dotted» «leaf·Y» —CLOSE[T1],R10+R2c+R7,0
 LIPI:2599.1,Mohenjo-daro,G095 G390 G002 G142 G279 G151,[G095] close[T4]·medial 2A PERSON[person+2] [G279] PERSON[elder·1] (open-record),R10b+R11+R12+R3+R9,2
 LIPI:2600.1,Mohenjo-daro,G861 G002 G003 G140 G705 G255 G740,EMBLEM[diamond-2] 3A PERSON[whisk-bearer] «vessel·a» «bird» —CLOSE[T1],R10+R2d+R3+R7+R9,0
 LIPI:2601.1,Mohenjo-daro,G897 G520 G400,[G897] close[T3·noun-class]·medial —CLOSE[T2·tablet],R10+R10b+R12,1
-LIPI:2602.1,Mohenjo-daro,G140 G704 G575 G595,PERSON[whisk-bearer] [G704] mark[gate] [G595] (open-record),R11+R12+R8b+R9,2
+LIPI:2602.1,Mohenjo-daro,G140 G704 G575 G595,PERSON[whisk-bearer] [G704] [G575] [G595] (open-record),R11+R12+R9,3
 LIPI:2603.1,Mohenjo-daro,G817 G002 G004 G220 G520,EMBLEM[oval-2] 4A×fish —CLOSE[T3·noun-class],R10+R2d+R4,0
 LIPI:2604.1,Mohenjo-daro,G861 G002 G803 G390 G832,EMBLEM[diamond-2] «leaf·Y» close[T4]·medial [G832] (open-record),R10b+R11+R12+R2d+R7,1
 LIPI:2605.1,Mohenjo-daro,G545 G032 G344 G740,[G545] 2B [G344] —CLOSE[T1],R10+R12+R3,2
@@ -1615,7 +1615,7 @@ LIPI:2689.1,Mohenjo-daro,G820 G060 G415 G220 G520,HOUSE[wheel]: [G060] «rake» 
 LIPI:2691.1,Mohenjo-daro,G861 G002 G806 G240 G844 G390,EMBLEM[diamond-2] «leaf·veined» «fish·crossed» [G844] —CLOSE[T4],R10+R12+R2d+R7,1
 LIPI:2692.1,Mohenjo-daro,G780 G368 G156,[G780] mark[pennant] PERSON[elder·3] (open-record),R11+R12+R8b+R9,1
 LIPI:2693.1,Mohenjo-daro,G920 G060 G705 G277 G031,HOUSE[boat]: [G060] «vessel·a» [G277] 1B (open-record),R11+R12+R3+R7+R8,2
-LIPI:2694.1,Mohenjo-daro,G032 G031 G017 G575 G740,2B 1B 7S mark[gate] —CLOSE[T1],R10+R3+R8b,0
+LIPI:2694.1,Mohenjo-daro,G032 G031 G017 G575 G740,2B 1B 7S [G575] —CLOSE[T1],R10+R12+R3,1
 LIPI:2695.1,Mohenjo-daro,G861 G741 G032 G070 G061 G406 G923 G740,HOUSE[diamond]: close[T1·marked]·medial 2B [G070] [G061] [G406] [G923] —CLOSE[T1],R10+R10b+R12+R3+R8,4
 LIPI:2696.1,Mohenjo-daro,G692 G060 G806 G233 G923 G740 G061 G407,EMBLEM[X-heavy·linked] «leaf·veined» «fish·scored» [G923] close[T1]·medial [G061] —CLOSE[T4·harrow],R10+R10b+R12+R2c+R7,2
 LIPI:2697.1,Mohenjo-daro,G850 G786 G220 G001 G018 G405,HOUSE[diamond·2]: [G786] fish:1A(enum) 8S —CLOSE[T4·rake],R10+R12+R3+R5+R8,1
@@ -1664,7 +1664,7 @@ LIPI:2775.1,Mohenjo-daro,G243 G150 G001 G055 G617 G150 G400,«fish·scaled» [G1
 LIPI:2776.1,Mohenjo-daro,G518 G368 G002 G803 G550 G527,[G518] mark[pennant] 2A×leaf·Y mark[hourglass] —CLOSE[T6],R10+R12+R4+R8b,1
 LIPI:2777.1,Mohenjo-daro,G005 G390 G255 G435,5A close[T4]·medial «block-1a» (open-record),R10b+R11+R2b+R3,0
 LIPI:2778.1,Mohenjo-daro,G233 G879 G740,«fish·scored» [G879] —CLOSE[T1],R10+R12+R7,1
-LIPI:2781.1,Mohenjo-daro,G861 G002 G717 G706 G892 G575 G384,EMBLEM[diamond-2] [G717] «vessel·b» CRESC[C1] mark[gate] «pipal·bud» (open-record),R11+R12+R2d+R6+R7+R8b,1
+LIPI:2781.1,Mohenjo-daro,G861 G002 G717 G706 G892 G575 G384,EMBLEM[diamond-2] [G717] «vessel·b» CRESC[C1] [G575] «pipal·bud» (open-record),R11+R12+R2d+R6+R7,2
 LIPI:2789.1,Mohenjo-daro,G632 G255 G013 G233 G235 G798 G740 G565,[G632] bird:3S(enum) «fish·scored» «fish·roofed» CRESC[C2p] close[T1]·medial [G565] (open-record),R10b+R11+R12+R5+R6+R7,2
 LIPI:2790.1,Mohenjo-daro,G679 G002 G155 G630 G740,[G679] 2A [G155] [G630] —CLOSE[T1],R10+R12+R3,3
 LIPI:2791.1,Mohenjo-daro,G820 G090 G480 G001 G215,HOUSE[wheel]: PERSON[person] [G480] 1A [G215] (open-record),R11+R12+R3+R8+R9,2
@@ -1686,7 +1686,7 @@ LIPI:2812.1,Mohenjo-daro,G920 G060 G003 G390,HOUSE[boat]: [G060] 3A —CLOSE[T4]
 LIPI:2813.1,Mohenjo-daro,G849 G741 G416 G151,[G849] close[T1·marked]·medial «rake·double» PERSON[elder·1] (open-record),R10b+R11+R12+R7+R9,1
 LIPI:2815.1,Mohenjo-daro,G861 G002 G740 G090 G621,EMBLEM[diamond-2] close[T1]·medial PERSON[person] [G621] (open-record),R10b+R11+R12+R2d+R9,1
 LIPI:2816.1,Mohenjo-daro,G880 G060 G220 G520 G621,[G880] [G060] «fish» close[T3·noun-class]·medial [G621] (open-record),R10b+R11+R12+R7,3
-LIPI:2817.1,Mohenjo-daro,G060 G703 G575 G240 G740 G090,[G060] [G703] mark[gate] «fish·crossed» close[T1]·medial PERSON[person] (open-record),R10b+R11+R12+R7+R8b+R9,2
+LIPI:2817.1,Mohenjo-daro,G060 G703 G575 G240 G740 G090,[G060] [G703] [G575] «fish·crossed» close[T1]·medial PERSON[person] (open-record),R10b+R11+R12+R7+R9,3
 LIPI:2822.1,Mohenjo-daro,G820 G060 G705 G033 G520,HOUSE[wheel]: [G060] vessel·a:3B(enum) —CLOSE[T3·noun-class],R10+R12+R5+R8,1
 LIPI:2824.1,Mohenjo-daro,G002 G002 G240 G002 G220,2A 2A×fish·crossed 2A×fish (open-record),R11+R3+R4,0
 LIPI:2826.1,Mohenjo-daro,G550 G060 G032 G904 G740,HOUSE[hourglass]: [G060] 2B CRESC[C2] —CLOSE[T1],R10+R12+R3+R6+R8,1
@@ -1697,7 +1697,7 @@ LIPI:2832.1,Mohenjo-daro,G820 G002 G235 G240 G231 G520 G466 G706 G760 G740 G033 
 LIPI:2833.1,Mohenjo-daro,G741 G228 G374 G002 G034 G390,close[T1·marked]·medial [G228] [G374] 2A 2B —CLOSE[T4],R10+R10b+R12+R3,2
 LIPI:2834.1,Mohenjo-daro,G367 G390 G710 G002 G861,[G367] close[T4]·medial [G710] 2A mark[diamond] (open-record),R10b+R11+R12+R3+R8b,2
 LIPI:2835.1,Mohenjo-daro,G920 G401 G692 G060 G255,HOUSE[boat]: [G401] EMBLEM[X-heavy·linked] «bird» (open-record),R11+R12+R2c+R7+R8,1
-LIPI:2836.1,Mohenjo-daro,G575 G031,HOUSE[gate]: 1B (open-record),R11+R3+R8,0
+LIPI:2836.1,Mohenjo-daro,G575 G031,[G575] 1B (open-record),R11+R12+R3,1
 LIPI:2837.1,Mohenjo-daro,G032 G220 G240 G033 G812 G740,2B×fish fish·crossed:3B(enum) [G812] —CLOSE[T1],R10+R12+R4+R5,1
 LIPI:2838.1,Mohenjo-daro,G125 G390 G741 G176 G740,PERSON[bowman] close[T4]·medial close[T1·marked]·medial [G176] —CLOSE[T1],R10+R10b+R12+R9,1
 LIPI:2839.1,Mohenjo-daro,G831 G617,[G831] —CLOSE[T5·plot],R10+R12,1
@@ -1734,7 +1734,7 @@ LIPI:2885.1,Mohenjo-daro,G031 G383 G861 G740,1B [G383] mark[diamond] —CLOSE[T1
 LIPI:2886.1,Mohenjo-daro,G820 G060 G626 G605 G250,HOUSE[wheel]: [G060] [G626] [G605] [G250] (open-record),R11+R12+R8,4
 LIPI:2887.1,Mohenjo-daro,G717 G533 G861 G002 G805 G233 G003 G793 G740 G686 G845 G405,[G717] [G533] EMBLEM[diamond-2] [G805] fish·scored:3A(enum) [G793] close[T1]·medial [G686] [G845] —CLOSE[T4·rake],R10+R10b+R12+R2d+R5,6
 LIPI:2888.1,Mohenjo-daro,G806 G032 G220 G590 G405 G740,leaf·veined:2B(enum) «fish» [G590] close[T4·rake]·medial —CLOSE[T1],R10+R10b+R12+R5+R7,1
-LIPI:2889.1,Mohenjo-daro,G540 G002 G806 G240 G017 G575 G740 G679,[G540] 2A×leaf·veined fish·crossed:7S(enum) mark[gate] close[T1]·medial [G679] (open-record),R10b+R11+R12+R4+R5+R8b,2
+LIPI:2889.1,Mohenjo-daro,G540 G002 G806 G240 G017 G575 G740 G679,[G540] 2A×leaf·veined fish·crossed:7S(enum) [G575] close[T1]·medial [G679] (open-record),R10b+R11+R12+R4+R5,3
 LIPI:2890.1,Mohenjo-daro,G706 G033 G001 G752 G740,vessel·b:3B(enum) 1A [G752] —CLOSE[T1],R10+R12+R3+R5,1
 LIPI:2892.1,Mohenjo-daro,G550 G060 G235 G630 G794 G904 G832 G233 G630 G204,HOUSE[hourglass]: [G060] «fish·roofed» [G630] [G794] CRESC[C2] [G832] «fish·scored» [G630] [G204] (open-record),R11+R12+R6+R7+R8,6
 LIPI:2894.1,Mohenjo-daro,G323 G920 G740,[G323] mark[boat] —CLOSE[T1],R10+R12+R8b,1
@@ -1799,7 +1799,7 @@ LIPI:3066.1,Mohenjo-daro,G841,[G841] (open-record),R11+R12,1
 LIPI:3067.1,Mohenjo-daro,G957,[G957] (open-record),R11+R12,1
 LIPI:3070.1,Mohenjo-daro,G740 G035,close[T1]·medial 6B (open-record),R10b+R11+R3,0
 LIPI:3073.1,Mohenjo-daro,G820 G001 G220 G233 G706 G033,HOUSE[wheel]: 1A×fish «fish·scored» vessel·b:3B(enum) (open-record),R11+R4+R5+R7+R8,0
-LIPI:3075.1,Mohenjo-daro,G575 G125 G190,HOUSE[gate]: PERSON[bowman] [G190] (open-record),R11+R12+R8+R9,1
+LIPI:3075.1,Mohenjo-daro,G575 G125 G190,[G575] PERSON[bowman] [G190] (open-record),R11+R12+R9,2
 LIPI:3076.1,Mohenjo-daro,G255 G435 G741 G176 G740,«block-1a» close[T1·marked]·medial [G176] —CLOSE[T1],R10+R10b+R12+R2b,1
 LIPI:3077.1,Mohenjo-daro,G692 G060 G255 G435 G690 G740 G692 G060 G803 G740 G125 G374 G001 G840 G001,EMBLEM[X-heavy·linked] «block-1a» [G690] close[T1]·medial EMBLEM[X-heavy·linked] «leaf·Y» close[T1]·medial PERSON[bowman] [G374] STAMP[1·lens·1] (open-record),R10b+R11+R12+R2b+R2c+R2e+R7+R9,2
 LIPI:3078.1,Mohenjo-daro,G220 G440 G615 G741 G243 G617,«fish» [G440] close[T5]·medial close[T1·marked]·medial «fish·scaled» —CLOSE[T5·plot],R10+R10b+R12+R7,1
@@ -1891,7 +1891,7 @@ LIPI:3201.1,Mohenjo-daro,G002 G151,2A PERSON[elder·1] (open-record),R11+R3+R9,0
 LIPI:3202.1,Mohenjo-daro,G824 G002 G235 G482 G740,[G824] 2A×fish·roofed [G482] —CLOSE[T1],R10+R12+R4,2
 LIPI:3203.1,Mohenjo-daro,G066 G900 G368,[G066] CRESC[C1] mark[pennant] (open-record),R11+R12+R6+R8b,1
 LIPI:3204.1,Mohenjo-daro,G031,1B (open-record),R11+R3,0
-LIPI:3206.1,Mohenjo-daro,G817 G002 G017 G575 G740 G679,EMBLEM[oval-2] 7S mark[gate] close[T1]·medial [G679] (open-record),R10b+R11+R12+R2d+R3+R8b,1
+LIPI:3206.1,Mohenjo-daro,G817 G002 G017 G575 G740 G679,EMBLEM[oval-2] 7S [G575] close[T1]·medial [G679] (open-record),R10b+R11+R12+R2d+R3,2
 LIPI:3207.1,Mohenjo-daro,G861 G002 G798 G240 G235 G388 G740,EMBLEM[diamond-2] CRESC[C2p] «fish·crossed» «fish·roofed» «pipal» —CLOSE[T1],R10+R2d+R6+R7,0
 LIPI:3211.1,Mohenjo-daro,G803 G705,«leaf·Y» «vessel·a» (open-record),R11+R7,0
 LIPI:3212.1,Mohenjo-daro,G091 G831 G585,[G091] [G831] [G585] (open-record),R11+R12,3
@@ -1918,7 +1918,7 @@ LIPI:3245.1,Mohenjo-daro,G808 G002 G240 G740 G550 G527,[G808] 2A×fish·crossed 
 LIPI:3246.1,Mohenjo-daro,G861 G002 G900 G590 G390 G151,EMBLEM[diamond-2] CRESC[C1] [G590] close[T4]·medial PERSON[elder·1] (open-record),R10b+R11+R12+R2d+R6+R9,1
 LIPI:3247.1,Mohenjo-daro,G817 G002 G171 G035 G740 G090,EMBLEM[oval-2] [G171] 6B close[T1]·medial PERSON[person] (open-record),R10b+R11+R12+R2d+R3+R9,1
 LIPI:3248.1,Mohenjo-daro,G055 G368 G400,12G mark[pennant] —CLOSE[T2·tablet],R10+R3+R8b,0
-LIPI:3249.1,Mohenjo-daro,G575 G125 G741 G031 G061 G142 G740,HOUSE[gate]: PERSON[bowman] close[T1·marked]·medial 1B [G061] PERSON[person+2] —CLOSE[T1],R10+R10b+R12+R3+R8+R9,1
+LIPI:3249.1,Mohenjo-daro,G575 G125 G741 G031 G061 G142 G740,[G575] PERSON[bowman] close[T1·marked]·medial 1B [G061] PERSON[person+2] —CLOSE[T1],R10+R10b+R12+R3+R9,2
 LIPI:3252.1,Mohenjo-daro,G374 G920 G001 G233 G705 G033 G031 G046,[G374] mark[boat] 1A×fish·scored vessel·a:3B(enum) 1B [G046] (open-record),R11+R12+R3+R4+R5+R8b,2
 LIPI:3253.1,Mohenjo-daro,G920 G060 G741,HOUSE[boat]: [G060] —CLOSE[T1·marked],R10+R12+R8,1
 LIPI:3256.1,Mohenjo-daro,G233,«fish·scored» (open-record),R11+R7,0
@@ -1930,7 +1930,7 @@ LIPI:3263.1,Mohenjo-daro,G817 G002 G590 G390 G740 G621,EMBLEM[oval-2] [G590] clo
 LIPI:3264.1,Mohenjo-daro,G853 G033 G732 G794 G590 G892,[G853] 3B [G732] [G794] [G590] CRESC[C1] (open-record),R11+R12+R3+R6,4
 LIPI:3265.1,Mohenjo-daro,G817 G002 G792 G740 G090,EMBLEM[oval-2] [G792] close[T1]·medial PERSON[person] (open-record),R10b+R11+R12+R2d+R9,1
 LIPI:3267.1,Mohenjo-daro,G544 G690 G817 G002 G590 G390 G832 G260 G861,[G544] [G690] EMBLEM[oval-2] [G590] close[T4]·medial [G832] [G260] mark[diamond] (open-record),R10b+R11+R12+R2d+R8b,5
-LIPI:3268.1,Mohenjo-daro,G374 G065 G220 G060 G017 G575 G740,[G374] [G065] «fish» [G060] 7S mark[gate] —CLOSE[T1],R10+R12+R3+R7+R8b,3
+LIPI:3268.1,Mohenjo-daro,G374 G065 G220 G060 G017 G575 G740,[G374] [G065] «fish» [G060] 7S [G575] —CLOSE[T1],R10+R12+R3+R7,4
 LIPI:3273.1,Mohenjo-daro,G742 G760 G740,close[T1·toothed]·medial CLOSE[T1·authority],R10b+R2a,0
 LIPI:3274.1,Mohenjo-daro,G412 G741 G705 G255 G740,[G412] close[T1·marked]·medial «vessel·a» «bird» —CLOSE[T1],R10+R10b+R12+R7,1
 LIPI:3275.1,Mohenjo-daro,G632 G705,[G632] «vessel·a» (open-record),R11+R12+R7,1
@@ -1952,11 +1952,11 @@ LIPI:3304.1,Mohenjo-daro,G363 G160 G154,[G363] [G160] PERSON[elder·2] (open-rec
 LIPI:3305.1,Mohenjo-daro,G820 G002 G838 G798 G415 G220 G233 G590 G390 G740,EMBLEM[wheel-2] [G838] CRESC[C2p] «rake» «fish» «fish·scored» [G590] close[T4]·medial —CLOSE[T1],R10+R10b+R12+R2d+R6+R7,2
 LIPI:3307.1,Mohenjo-daro,G090 G002 G798 G740,PERSON[person] 2A CRESC[C2p] —CLOSE[T1],R10+R3+R6+R9,0
 LIPI:3309.1,Mohenjo-daro,G140 G844 G390,PERSON[whisk-bearer] [G844] —CLOSE[T4],R10+R12+R9,1
-LIPI:3310.1,Mohenjo-daro,G575 G741 G004 G390,HOUSE[gate]: close[T1·marked]·medial 4A —CLOSE[T4],R10+R10b+R3+R8,0
+LIPI:3310.1,Mohenjo-daro,G575 G741 G004 G390,[G575] close[T1·marked]·medial 4A —CLOSE[T4],R10+R10b+R12+R3,1
 LIPI:3311.1,Mohenjo-daro,G415 G220 G320 G920 G520,«rake» «fish» [G320] mark[boat] —CLOSE[T3·noun-class],R10+R12+R7+R8b,1
 LIPI:3313.1,Mohenjo-daro,G805 G806 G400,[G805] «leaf·veined» —CLOSE[T2·tablet],R10+R12+R7,1
 LIPI:3315.1,Mohenjo-daro,G861 G002 G869 G390,EMBLEM[diamond-2] [G869] —CLOSE[T4],R10+R12+R2d,1
-LIPI:3317.1,Mohenjo-daro,G575 G413 G255,HOUSE[gate]: [G413] «bird» (open-record),R11+R12+R7+R8,1
+LIPI:3317.1,Mohenjo-daro,G575 G413 G255,[G575] [G413] «bird» (open-record),R11+R12+R7,2
 LIPI:3319.1,Mohenjo-daro,G003 G550,3A mark[hourglass] (open-record),R11+R3+R8b,0
 LIPI:3322.1,Mohenjo-daro,G345 G741 G792 G255 G740,[G345] close[T1·marked]·medial [G792] «bird» —CLOSE[T1],R10+R10b+R12+R7,2
 LIPI:3323.1,Mohenjo-daro,G151,PERSON[elder·1] (open-record),R11+R9,0
@@ -2000,7 +2000,7 @@ LIPI:3379.1,Mohenjo-daro,G605 G760 G740,[G605] CLOSE[T1·authority],R12+R2a,1
 LIPI:3382.1,Mohenjo-daro,G384 G740 G161,«pipal·bud» close[T1]·medial [G161] (open-record),R10b+R11+R12+R7,1
 LIPI:3383.1,Mohenjo-daro,G133 G031 G156,[G133] 1B PERSON[elder·3] (open-record),R11+R12+R3+R9,1
 LIPI:3386.1,Mohenjo-daro,G690 G904 G740,[G690] CRESC[C2] —CLOSE[T1],R10+R12+R6,1
-LIPI:3389.1,Mohenjo-daro,G140 G920 G575 G705 G590,PERSON[whisk-bearer] mark[boat] mark[gate] «vessel·a» [G590] (open-record),R11+R12+R7+R8b+R9,1
+LIPI:3389.1,Mohenjo-daro,G140 G920 G575 G705 G590,PERSON[whisk-bearer] mark[boat] [G575] «vessel·a» [G590] (open-record),R11+R12+R7+R8b+R9,2
 LIPI:3390.1,Mohenjo-daro,G590 G390 G820,[G590] close[T4]·medial mark[wheel] (open-record),R10b+R11+R12+R8b,1
 LIPI:3391.1,Mohenjo-daro,G032 G002 G231 G002,2B 2A×fish·dotted 2A (open-record),R11+R3+R4,0
 LIPI:3392.1,Mohenjo-daro,G176 G740,[G176] —CLOSE[T1],R10+R12,1
@@ -2010,7 +2010,7 @@ LIPI:3397.1,Mohenjo-daro,G904 G740,CRESC[C2] —CLOSE[T1],R10+R6,0
 LIPI:3398.1,Mohenjo-daro,G760 G740,CLOSE[T1·authority],R2a,0
 LIPI:3399.1,Mohenjo-daro,G717 G705 G297 G391 G001 G840 G001,[G717] «vessel·a» [G297] [G391] STAMP[1·lens·1] (open-record),R11+R12+R2e+R7,3
 LIPI:3400.1,Mohenjo-daro,G231 G798 G740,«fish·dotted» CRESC[C2p] —CLOSE[T1],R10+R6+R7,0
-LIPI:3401.1,Mohenjo-daro,G140 G920 G575 G002 G220 G002,PERSON[whisk-bearer] mark[boat] mark[gate] 2A×fish 2A (open-record),R11+R3+R4+R8b+R9,0
+LIPI:3401.1,Mohenjo-daro,G140 G920 G575 G002 G220 G002,PERSON[whisk-bearer] mark[boat] [G575] 2A×fish 2A (open-record),R11+R12+R3+R4+R8b+R9,1
 LIPI:3402.1,Mohenjo-daro,G590 G390 G740,[G590] close[T4]·medial —CLOSE[T1],R10+R10b+R12,1
 LIPI:3403.1,Mohenjo-daro,G435 G690 G740,«block-1b» —CLOSE[T1],R10+R2b,0
 LIPI:3404.1,Mohenjo-daro,G482 G760 G740,[G482] CLOSE[T1·authority],R12+R2a,1
@@ -2031,7 +2031,7 @@ LIPI:3422.1,Mohenjo-daro,G820 G002 G032 G070 G415 G100 G740,EMBLEM[wheel-2] 2B [
 LIPI:3424.1,Mohenjo-daro,G406,[G406] (open-record),R11+R12,1
 LIPI:3425.1,Mohenjo-daro,G733,[G733] (open-record),R11+R12,1
 LIPI:3426.1,Mohenjo-daro,G520,—CLOSE[T3·noun-class],R10,0
-LIPI:3427.1,Mohenjo-daro,G095 G001 G575 G595 G001 G806 G032 G220 G740 G679,[G095] 1A mark[gate] [G595] 1A×leaf·veined 2B×fish close[T1]·medial [G679] (open-record),R10b+R11+R12+R3+R4+R8b,3
+LIPI:3427.1,Mohenjo-daro,G095 G001 G575 G595 G001 G806 G032 G220 G740 G679,[G095] 1A [G575] [G595] 1A×leaf·veined 2B×fish close[T1]·medial [G679] (open-record),R10b+R11+R12+R3+R4,4
 LIPI:3428.1,Mohenjo-daro,G555 G527 G055 G740,[G555] close[T6]·medial 12G —CLOSE[T1],R10+R10b+R12+R3,1
 LIPI:3430.1,Mohenjo-daro,G002 G388 G140 G850,2A×pipal PERSON[whisk-bearer] mark[diamond·2] (open-record),R11+R4+R8b+R9,0
 LIPI:3432.1,Mohenjo-daro,G390,—CLOSE[T4],R10,0
@@ -2201,7 +2201,7 @@ LIPI:3673.1,Mohenjo-daro,G705 G033 G032 G790,vessel·a:3B(enum) 2B mark[ring] (o
 LIPI:3674.1,Mohenjo-daro,G740,—CLOSE[T1],R10,0
 LIPI:3675.1,Mohenjo-daro,G920 G540 G740,HOUSE[boat]: [G540] —CLOSE[T1],R10+R12+R8,1
 LIPI:3676.1,Mohenjo-daro,G031 G151,1B PERSON[elder·1] (open-record),R11+R3+R9,0
-LIPI:3679.1,Mohenjo-daro,G920 G060 G741 G031 G017 G575 G740,HOUSE[boat]: [G060] close[T1·marked]·medial 1B 7S mark[gate] —CLOSE[T1],R10+R10b+R12+R3+R8+R8b,1
+LIPI:3679.1,Mohenjo-daro,G920 G060 G741 G031 G017 G575 G740,HOUSE[boat]: [G060] close[T1·marked]·medial 1B 7S [G575] —CLOSE[T1],R10+R10b+R12+R3+R8,2
 LIPI:3680.1,Mohenjo-daro,G391 G595 G850 G480 G001 G821 G004 G904,[G391] [G595] mark[diamond·2] [G480] 1A [G821] 4A CRESC[C2] (open-record),R11+R12+R3+R6+R8b,4
 LIPI:3682.1,Mohenjo-daro,G480 G031 G002 G235 G335,[G480] 1B 2A×fish·roofed [G335] (open-record),R11+R12+R3+R4,2
 LIPI:3686.1,Mohenjo-daro,G817 G003,HOUSE[oval]: 3A (open-record),R11+R3+R8,0
@@ -2364,7 +2364,7 @@ LIPI:4005.1,Mohenjo-daro,G235 G706 G033 G850 G903 G740,«fish·roofed» vessel·
 LIPI:4006.1,Mohenjo-daro,G820 G002 G100 G740,EMBLEM[wheel-2] PERSON[person·2] —CLOSE[T1],R10+R2d+R9,0
 LIPI:4008.1,Mohenjo-daro,G235 G233 G555 G527,«fish·roofed» «fish·scored» [G555] —CLOSE[T6],R10+R12+R7,1
 LIPI:4009.1,Mohenjo-daro,G415 G220,«rake» «fish» (open-record),R11+R7,0
-LIPI:4010.1,Mohenjo-daro,G861 G002 G550 G233 G017 G575 G740,EMBLEM[diamond-2] mark[hourglass] fish·scored:7S(enum) mark[gate] —CLOSE[T1],R10+R2d+R5+R8b,0
+LIPI:4010.1,Mohenjo-daro,G861 G002 G550 G233 G017 G575 G740,EMBLEM[diamond-2] mark[hourglass] fish·scored:7S(enum) [G575] —CLOSE[T1],R10+R12+R2d+R5+R8b,1
 LIPI:4011.1,Mohenjo-daro,G820 G013 G923 G740,HOUSE[wheel]: 3S [G923] —CLOSE[T1],R10+R12+R3+R8,1
 LIPI:4012.1,Mohenjo-daro,G140 G625,PERSON[whisk-bearer] [G625] (open-record),R11+R12+R9,1
 LIPI:4013.1,Mohenjo-daro,G240 G328 G740,«fish·crossed» [G328] —CLOSE[T1],R10+R12+R7,1
@@ -2478,9 +2478,9 @@ LIPI:4196.1,Dholavira,G550 G365 G002 G391,HOUSE[hourglass]: [G365] 2A [G391] (op
 LIPI:4197.1,Dholavira,G817 G002 G904 G832 G001,EMBLEM[oval-2] CRESC[C2] [G832] 1A (open-record),R11+R12+R2d+R3+R6,1
 LIPI:4198.1,Dholavira,G690 G060 G452 G550 G390,[G690] [G060] [G452] mark[hourglass] —CLOSE[T4],R10+R12+R8b,3
 LIPI:4199.1,Dholavira,G220,«fish» (open-record),R11+R7,0
-LIPI:4200.1,Dholavira,G231 G002 G220 G002 G002 G031 G575,fish·dotted:2A(enum) fish:2A(enum) 2A 1B mark[gate] (open-record),R11+R3+R5+R8b,0
+LIPI:4200.1,Dholavira,G231 G002 G220 G002 G002 G031 G575,fish·dotted:2A(enum) fish:2A(enum) 2A 1B [G575] (open-record),R11+R12+R3+R5,1
 LIPI:4201.1,Dholavira,G547 G013 G140 G832,[G547] 3S PERSON[whisk-bearer] [G832] (open-record),R11+R12+R3+R9,2
-LIPI:4203.1,Dholavira,G575 G463 G002 G017 G390 G513 G463,HOUSE[gate]: [G463] 2A 7S close[T4]·medial [G513] [G463] (open-record),R10b+R11+R12+R3+R8,3
+LIPI:4203.1,Dholavira,G575 G463 G002 G017 G390 G513 G463,[G575] [G463] 2A 7S close[T4]·medial [G513] [G463] (open-record),R10b+R11+R12+R3,4
 LIPI:4204.1,Dholavira,G611,[G611] (open-record),R11+R12,1
 LIPI:4205.1,Dholavira,G742 G740 G740,close[T1·toothed]·medial close[T1]·medial —CLOSE[T1],R10+R10b,0
 LIPI:4206.1,Dholavira,G134 G595,[G134] [G595] (open-record),R11+R12,2
@@ -2574,7 +2574,7 @@ LIPI:4354.1,Dholavira,G741,—CLOSE[T1·marked],R10,0
 LIPI:4355.1,Dholavira,G803,«leaf·Y» (open-record),R11+R7,0
 LIPI:4356.1,Dholavira,G630,[G630] (open-record),R11+R12,1
 LIPI:4357.1,Dholavira,G032,2B (open-record),R11+R3,0
-LIPI:4358.1,Dholavira,G575,HOUSE[gate]: (open-record),R11+R8,0
+LIPI:4358.1,Dholavira,G575,[G575] (open-record),R11+R12,1
 LIPI:4360.1,Dholavira,G317,[G317] (open-record),R11+R12,1
 LIPI:4431.1,Harappa,G400,—CLOSE[T2·tablet],R10,0
 LIPI:4432.1,Harappa,G400,—CLOSE[T2·tablet],R10,0
@@ -2722,7 +2722,7 @@ LIPI:5484.1,Kalibangan,G235,«fish·roofed» (open-record),R11+R7,0
 LIPI:5494.1,Kalibangan,G127,[G127] (open-record),R11+R12,1
 LIPI:5503.1,Kalibangan,G999,[G999] (open-record),R11+R12,1
 LIPI:5504.1,Kalibangan,G839,[G839] (open-record),R11+R12,1
-LIPI:5506.1,Lothal,G575 G031 G060,HOUSE[gate]: 1B [G060] (open-record),R11+R12+R3+R8,1
+LIPI:5506.1,Lothal,G575 G031 G060,[G575] 1B [G060] (open-record),R11+R12+R3,2
 LIPI:5507.1,Lothal,G032,2B (open-record),R11+R3,0
 LIPI:5508.1,Lothal,G032 G700,2B×vessel·c (open-record),R11+R4,0
 LIPI:5509.1,Lothal,G839 G900 G001,[G839] CRESC[C1] 1A (open-record),R11+R12+R3+R6,1
@@ -2756,7 +2756,7 @@ LIPI:5572.1,,G741 G298 G002 G136,close[T1·marked]·medial [G298] 2A [G136] (ope
 LIPI:5573.1,,G368 G572 G741 G033 G033 G520,HOUSE[pennant]: [G572] close[T1·marked]·medial 3B 3B —CLOSE[T3·noun-class],R10+R10b+R12+R3+R8,1
 LIPI:5574.1,,G741 G877 G861 G740,close[T1·marked]·medial [G877] mark[diamond] —CLOSE[T1],R10+R10b+R12+R8b,1
 LIPI:5576.1,,G824 G002 G104 G415 G368,[G824] 2A [G104] «rake» mark[pennant] (open-record),R11+R12+R3+R7+R8b,2
-LIPI:5579.1,Dholavira,G575 G031 G002 G002 G220 G002 G231,HOUSE[gate]: 1B 2A 2A×fish 2A×fish·dotted (open-record),R11+R3+R4+R8,0
+LIPI:5579.1,Dholavira,G575 G031 G002 G002 G220 G002 G231,[G575] 1B 2A 2A×fish 2A×fish·dotted (open-record),R11+R12+R3+R4,1
 LIPI:5580.1,Dholavira,G171 G035,[G171] 6B (open-record),R11+R12+R3,1
 LIPI:5583.1,Dholavira,G081 G740,[G081] —CLOSE[T1],R10+R12,1
 LIPI:5584.1,Dholavira,G705,«vessel·a» (open-record),R11+R7,0
@@ -2812,7 +2812,7 @@ SSC:200-300:37,,G158 G400,[G158] —CLOSE[T2·tablet],R10+R12,1
 SSC:200-300:43,,G740 G550 G790 G904,close[T1]·medial mark[hourglass] mark[ring] CRESC[C2] (open-record),R10b+R11+R6+R8b,0
 SSC:200-300:54,,G400 G090,close[T2·tablet]·medial PERSON[person] (open-record),R10b+R11+R9,0
 SSC:200-300:56,,G851 G742,[G851] —CLOSE[T1·toothed],R10+R12,1
-SSC:200-300:57,,G575 G400,HOUSE[gate]: —CLOSE[T2·tablet],R10+R8,0
+SSC:200-300:57,,G575 G400,[G575] —CLOSE[T2·tablet],R10+R12,1
 SSC:200-300:60,,G798 G019,CRESC[C2p] 9S (open-record),R11+R3+R6,0
 SSC:200-300:62,,G504 G151,[G504] PERSON[elder·1] (open-record),R11+R12+R9,1
 SSC:200-300:79,,G297 G002 G519 G740,[G297] 2A [G519] —CLOSE[T1],R10+R12+R3,2
@@ -2844,7 +2844,7 @@ SSC:400-500:16,,G540,[G540] (open-record),R11+R12,1
 SSC:400-500:23,,G033 G705 G235,3B×vessel·a «fish·roofed» (open-record),R11+R4+R7,0
 SSC:400-500:37,,G460 G798 G740 G400,[G460] CRESC[C2p] close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R12+R6,1
 SSC:400-500:49,,G790 G176,HOUSE[ring]: [G176] (open-record),R11+R12+R8,1
-SSC:400-500:52,,G413 G575 G335 G711,[G413] mark[gate] [G335] [G711] (open-record),R11+R12+R8b,3
+SSC:400-500:52,,G413 G575 G335 G711,[G413] [G575] [G335] [G711] (open-record),R11+R12,4
 SSC:400-500:53,,G849 G742 G519,[G849] close[T1·toothed]·medial [G519] (open-record),R10b+R11+R12,2
 SSC:400-500:63,,G158 G400,[G158] —CLOSE[T2·tablet],R10+R12,1
 SSC:400-500:73,,G033,3B (open-record),R11+R3,0
@@ -2857,7 +2857,7 @@ SSC:400-500:115,,G740 G176,close[T1]·medial [G176] (open-record),R10b+R11+R12,1
 SSC:400-500:117,,G920 G440 G740,HOUSE[boat]: [G440] —CLOSE[T1],R10+R12+R8,1
 SSC:400-500:124,,G400,—CLOSE[T2·tablet],R10,0
 SSC:400-500:131,,G484 G400,[G484] —CLOSE[T2·tablet],R10+R12,1
-SSC:400-500:133,,G415 G575 G032 G824,«rake» mark[gate] 2B [G824] (open-record),R11+R12+R3+R7+R8b,1
+SSC:400-500:133,,G415 G575 G032 G824,«rake» [G575] 2B [G824] (open-record),R11+R12+R3+R7,2
 SSC:400-500:147,,G413 G892,[G413] CRESC[C1] (open-record),R11+R12+R6,1
 SSC:400-500:148,,G171 G032 G031 G240,[G171] 2B 1B×fish·crossed (open-record),R11+R12+R3+R4,1
 SSC:400-500:157,,G240 G233 G740,«fish·crossed» «fish·scored» —CLOSE[T1],R10+R7,0
@@ -2886,7 +2886,7 @@ SSC:500-750:117,,G590,[G590] (open-record),R11+R12,1
 SSC:500-750:123,,G741 G519 G740,close[T1·marked]·medial [G519] —CLOSE[T1],R10+R10b+R12,1
 SSC:500-750:132,,G337,[G337] (open-record),R11+R12,1
 SSC:500-750:154,,G415 G240 G495 G460 G752 G740,«rake» «fish·crossed» [G495] [G460] [G752] —CLOSE[T1],R10+R12+R7,3
-SSC:500-750:157,,G575 G002 G061 G740,HOUSE[gate]: 2A [G061] —CLOSE[T1],R10+R12+R3+R8,1
+SSC:500-750:157,,G575 G002 G061 G740,[G575] 2A [G061] —CLOSE[T1],R10+R12+R3,2
 SSC:500-750:158,,G033 G390 G490 G300,3B close[T4]·medial [G490] [G300] (open-record),R10b+R11+R12+R3,2
 SSC:500-750:159,,G400 G740 G090,close[T2·tablet]·medial close[T1]·medial PERSON[person] (open-record),R10b+R11+R9,0
 SSC:500-750:162,,G400 G740 G090,close[T2·tablet]·medial close[T1]·medial PERSON[person] (open-record),R10b+R11+R9,0
@@ -2999,7 +2999,7 @@ SSC:1000-1500:107,,G760 G877 G740 G001 G468 G806 G154,[G760] [G877] close[T1]·m
 SSC:1000-1500:114,,G803 G240 G220 G679,«leaf·Y» «fish·crossed» «fish» [G679] (open-record),R11+R12+R7,1
 SSC:1000-1500:120,,G690 G002,[G690] 2A (open-record),R11+R12+R3,1
 SSC:1000-1500:130,,G861 G002 G240 G639 G740,EMBLEM[diamond-2] «fish·crossed» [G639] —CLOSE[T1],R10+R12+R2d+R7,1
-SSC:1000-1500:155,,G575 G002 G806,HOUSE[gate]: 2A×leaf·veined (open-record),R11+R4+R8,0
+SSC:1000-1500:155,,G575 G002 G806,[G575] 2A×leaf·veined (open-record),R11+R12+R4,1
 SSC:1000-1500:160,,G692,HOUSE[X-heavy]: (open-record),R11+R8,0
 SSC:1000-1500:178,,G090,PERSON[person] (open-record),R11+R9,0
 SSC:1000-1500:185,,G861 G002 G001 G016 G407,EMBLEM[diamond-2] 1A 6S —CLOSE[T4·harrow],R10+R2d+R3,0
@@ -3035,7 +3035,7 @@ SSC:1000-1500:543,,G257,[G257] (open-record),R11+R12,1
 SSC:1000-1500:547,,G645,[G645] (open-record),R11+R12,1
 SSC:1000-1500:548,,G511 G460 G002 G235 G240,[G511] [G460] 2A×fish·roofed «fish·crossed» (open-record),R11+R12+R4+R7,2
 SSC:1000-1500:550,,G240 G798 G740,«fish·crossed» CRESC[C2p] —CLOSE[T1],R10+R6+R7,0
-SSC:1000-1500:551,,G235 G017 G575 G740,fish·roofed:7S(enum) mark[gate] —CLOSE[T1],R10+R5+R8b,0
+SSC:1000-1500:551,,G235 G017 G575 G740,fish·roofed:7S(enum) [G575] —CLOSE[T1],R10+R12+R5,1
 SSC:1000-1500:565,,G503 G017 G740 G240,HOUSE[cone]: 7S close[T1]·medial «fish·crossed» (open-record),R10b+R11+R3+R7+R8,0
 SSC:1000-1500:574,,G032 G590 G798 G002,2B [G590] CRESC[C2p] 2A (open-record),R11+R12+R3+R6,1
 SSC:1000-1500:580,,G368 G061 G142 G400 G740,HOUSE[pennant]: [G061] PERSON[person+2] close[T2·tablet]·medial —CLOSE[T1],R10+R10b+R12+R8+R9,1
@@ -3084,8 +3084,8 @@ SSC:1500-2000:93,,G625 G317 G892 G590 G706,[G625] [G317] CRESC[C1] [G590] «vess
 SSC:1500-2000:94,,G142,PERSON[person+2] (open-record),R11+R9,0
 SSC:1500-2000:96,,G032 G904 G740,2B CRESC[C2] —CLOSE[T1],R10+R3+R6,0
 SSC:1500-2000:97,,G388,«pipal» (open-record),R11+R7,0
-SSC:1500-2000:99,,G575 G407,HOUSE[gate]: —CLOSE[T4·harrow],R10+R8,0
-SSC:1500-2000:100,,G575 G407 G746,HOUSE[gate]: close[T4·harrow]·medial [G746] (open-record),R10b+R11+R12+R8,1
+SSC:1500-2000:99,,G575 G407,[G575] —CLOSE[T4·harrow],R10+R12,1
+SSC:1500-2000:100,,G575 G407 G746,[G575] close[T4·harrow]·medial [G746] (open-record),R10b+R11+R12,2
 SSC:1500-2000:103,,G480 G336,[G480] [G336] (open-record),R11+R12,2
 SSC:1500-2000:112,,G418 G002 G240,[G418] 2A×fish·crossed (open-record),R11+R12+R4,1
 SSC:1500-2000:116,,G055 G255 G435,12G «block-1a» (open-record),R11+R2b+R3,0
@@ -3102,7 +3102,7 @@ SSC:1500-2000:173,,G798 G240 G233 G320,CRESC[C2p] «fish·crossed» «fish·scor
 SSC:1500-2000:175,,G233 G320 G920 G740 G400,«fish·scored» [G320] mark[boat] close[T1]·medial —CLOSE[T2·tablet],R10+R10b+R12+R7+R8b,1
 SSC:1500-2000:187,,G803 G235 G233 G705,«leaf·Y» «fish·roofed» «fish·scored» «vessel·a» (open-record),R11+R7,0
 SSC:1500-2000:192,,G711 G033 G700,[G711] 3B×vessel·c (open-record),R11+R12+R4,1
-SSC:1500-2000:193,,G413 G575 G335 G700 G034,[G413] mark[gate] [G335] vessel·c:2B(enum) (open-record),R11+R12+R5+R8b,2
+SSC:1500-2000:193,,G413 G575 G335 G700 G034,[G413] [G575] [G335] vessel·c:2B(enum) (open-record),R11+R12+R5,3
 SSC:1500-2000:209,,G176,[G176] (open-record),R11+R12,1
 SSC:1500-2000:238,,G370 G455,[G370] [G455] (open-record),R11+R12,2
 SSC:1500-2000:240,,G832,[G832] (open-record),R11+R12,1
@@ -3154,7 +3154,7 @@ SSC:2000-2500:29,,G861 G002 G003,EMBLEM[diamond-2] 3A (open-record),R11+R2d+R3,0
 SSC:2000-2500:32,,G861 G002 G240,EMBLEM[diamond-2] «fish·crossed» (open-record),R11+R2d+R7,0
 SSC:2000-2500:52,,G820 G595 G001 G719,HOUSE[wheel]: [G595] 1A [G719] (open-record),R11+R12+R3+R8,2
 SSC:2000-2500:53,,G111,[G111] (open-record),R11+R12,1
-SSC:2000-2500:60,,G575 G740,HOUSE[gate]: —CLOSE[T1],R10+R8,0
+SSC:2000-2500:60,,G575 G740,[G575] —CLOSE[T1],R10+R12,1
 SSC:2000-2500:67,,G550,HOUSE[hourglass]: (open-record),R11+R8,0
 SSC:2000-2500:80,,G002 G220 G002,2A×fish 2A (open-record),R11+R3+R4,0
 SSC:2000-2500:81,,G861 G002,EMBLEM[diamond-2] (open-record),R11+R2d,0
@@ -3182,7 +3182,7 @@ SSC:2000-2500:134,,G055,12G (open-record),R11+R3,0
 SSC:2000-2500:137,,G617 G220,close[T5·plot]·medial «fish» (open-record),R10b+R11+R7,0
 SSC:2000-2500:138,,G240,«fish·crossed» (open-record),R11+R7,0
 SSC:2000-2500:140,,G220 G590 G390,«fish» [G590] —CLOSE[T4],R10+R12+R7,1
-SSC:2000-2500:141,,G575,HOUSE[gate]: (open-record),R11+R8,0
+SSC:2000-2500:141,,G575,[G575] (open-record),R11+R12,1
 SSC:2000-2500:142,,G002 G803 G798 G740,2A×leaf·Y CRESC[C2p] —CLOSE[T1],R10+R4+R6,0
 SSC:2000-2500:143,,G760 G740,CLOSE[T1·authority],R2a,0
 SSC:2000-2500:147,,G820 G002 G220 G002 G220 G002,EMBLEM[wheel-2] fish:2A(enum) fish:2A(enum) (open-record),R11+R2d+R5,0
@@ -3193,7 +3193,7 @@ SSC:2000-2500:151,,G002 G220 G233 G388 G740,2A×fish «fish·scored» «pipal» 
 SSC:2000-2500:152,,G240 G335 G760 G740,«fish·crossed» [G335] CLOSE[T1·authority],R12+R2a+R7,1
 SSC:2000-2500:154,,G900 G840 G368 G002 G220,CRESC[C1] «lens-pair» mark[pennant] 2A×fish (open-record),R11+R4+R6+R7+R8b,0
 SSC:2000-2500:155,,G235 G255,«fish·roofed» «bird» (open-record),R11+R7,0
-SSC:2000-2500:160,,G575 G220 G060 G032 G002 G220 G002 G233,HOUSE[gate]: «fish» [G060] 2B 2A×fish 2A×fish·scored (open-record),R11+R12+R3+R4+R7+R8,1
+SSC:2000-2500:160,,G575 G220 G060 G032 G002 G220 G002 G233,[G575] «fish» [G060] 2B 2A×fish 2A×fish·scored (open-record),R11+R12+R3+R4+R7,2
 SSC:2000-2500:161,,G861 G002 G031 G100,EMBLEM[diamond-2] 1B PERSON[person·2] (open-record),R11+R2d+R3+R9,0
 SSC:2000-2500:162,,G118 G154,[G118] PERSON[elder·2] (open-record),R11+R12+R9,1
 SSC:2000-2500:165,,G495,[G495] (open-record),R11+R12,1
@@ -3234,7 +3234,7 @@ SSC:2000-2500:483,,G820 G002 G001 G474 G806 G154,EMBLEM[wheel-2] 1A [G474] «lea
 SSC:2000-2500:491,,G762 G741 G031 G350 G400 G520,[G762] close[T1·marked]·medial 1B [G350] close[T2·tablet]·medial —CLOSE[T3·noun-class],R10+R10b+R12+R3,2
 SSC:2000-2500:500,,G235 G220 G927 G740,«fish·roofed» «fish» [G927] —CLOSE[T1],R10+R12+R7,1
 SSC:2000-2500:504,,G791 G252 G741 G510 G460 G740 G033 G617 G450,[G791] [G252] close[T1·marked]·medial [G510] [G460] close[T1]·medial 3B close[T5·plot]·medial [G450] (open-record),R10b+R11+R12+R3,5
-SSC:2000-2500:525,,G575 G740 G061 G407,HOUSE[gate]: close[T1]·medial [G061] —CLOSE[T4·harrow],R10+R10b+R12+R8,1
+SSC:2000-2500:525,,G575 G740 G061 G407,[G575] close[T1]·medial [G061] —CLOSE[T4·harrow],R10+R10b+R12,2
 SSC:2000-2500:534,,G808 G530,[G808] [G530] (open-record),R11+R12,2
 SSC:2000-2500:540,,G350 G460 G353 G705 G585 G176 G740,[G350] [G460] [G353] «vessel·a» [G585] [G176] —CLOSE[T1],R10+R12+R7,5
 SSC:2500-3000:9,,G297 G532,[G297] [G532] (open-record),R11+R12,2
@@ -3280,7 +3280,7 @@ SSC:3000-3500:83,,G820 G001 G220 G233 G706 G033,HOUSE[wheel]: 1A×fish «fish·s
 SSC:3000-3500:86,,G255 G435 G741 G176 G740,«block-1a» close[T1·marked]·medial [G176] —CLOSE[T1],R10+R10b+R12+R2b,1
 SSC:3000-3500:92,,G556 G442 G746 G798 G415 G220,[G556] [G442] [G746] CRESC[C2p] «rake» «fish» (open-record),R11+R12+R6+R7,3
 SSC:3000-3500:96,,G638 G740,[G638] —CLOSE[T1],R10+R12,1
-SSC:3000-3500:114,,G575 G374 G002 G350 G460 G798 G740 G637 G740 G871,HOUSE[gate]: [G374] 2A [G350] [G460] CRESC[C2p] close[T1]·medial [G637] close[T1]·medial [G871] (open-record),R10b+R11+R12+R3+R6+R8,5
+SSC:3000-3500:114,,G575 G374 G002 G350 G460 G798 G740 G637 G740 G871,[G575] [G374] 2A [G350] [G460] CRESC[C2p] close[T1]·medial [G637] close[T1]·medial [G871] (open-record),R10b+R11+R12+R3+R6,6
 SSC:3000-3500:116,,G803 G140 G850 G679,«leaf·Y» PERSON[whisk-bearer] mark[diamond·2] [G679] (open-record),R11+R12+R7+R8b+R9,1
 SSC:3000-3500:117,,G070 G746 G017,[G070] [G746] 7S (open-record),R11+R12+R3,2
 SSC:3000-3500:118,,G368 G090,HOUSE[pennant]: PERSON[person] (open-record),R11+R8+R9,0
@@ -3321,7 +3321,7 @@ SSC:3000-3500:275,,G544 G690 G817 G002 G590 G390 G832 G260 G856,[G544] [G690] EM
 SSC:3000-3500:278,,G240 G636,«fish·crossed» [G636] (open-record),R11+R12+R7,1
 SSC:3000-3500:283,,G632 G705,[G632] «vessel·a» (open-record),R11+R12+R7,1
 SSC:3000-3500:316,,G140 G844 G390,PERSON[whisk-bearer] [G844] —CLOSE[T4],R10+R12+R9,1
-SSC:3000-3500:317,,G575 G741 G004 G390,HOUSE[gate]: close[T1·marked]·medial 4A —CLOSE[T4],R10+R10b+R3+R8,0
+SSC:3000-3500:317,,G575 G741 G004 G390,[G575] close[T1·marked]·medial 4A —CLOSE[T4],R10+R10b+R12+R3,1
 SSC:3000-3500:322,,G861 G002 G872 G390,EMBLEM[diamond-2] [G872] —CLOSE[T4],R10+R12+R2d,1
 SSC:3000-3500:326,,G003 G550,3A mark[hourglass] (open-record),R11+R3+R8b,0
 SSC:3000-3500:343,,G861 G002 G031 G240 G636,EMBLEM[diamond-2] 1B×fish·crossed [G636] (open-record),R11+R12+R2d+R4,1
@@ -3530,7 +3530,7 @@ SSC:4000-4500:221,,G360,[G360] (open-record),R11+R12,1
 SSC:4000-4500:223,,G861,HOUSE[diamond]: (open-record),R11+R8,0
 SSC:4000-4500:226,,G220 G740 G382 G760 G740,«fish» close[T1]·medial [G382] CLOSE[T1·authority],R10b+R12+R2a+R7,1
 SSC:4000-4500:229,,G806 G455 G220 G002 G001 G472 G806 G154,«leaf·veined» [G455] fish:2A(enum) 1A [G472] «leaf·veined» PERSON[elder·2] (open-record),R11+R12+R3+R5+R7+R9,2
-SSC:4000-4500:235,,G231 G002 G220 G002 G002 G031 G575,fish·dotted:2A(enum) fish:2A(enum) 2A 1B mark[gate] (open-record),R11+R3+R5+R8b,0
+SSC:4000-4500:235,,G231 G002 G220 G002 G002 G031 G575,fish·dotted:2A(enum) fish:2A(enum) 2A 1B [G575] (open-record),R11+R12+R3+R5,1
 SSC:4000-4500:236,,G547 G001 G002 G140 G832,[G547] 1A 2A PERSON[whisk-bearer] [G832] (open-record),R11+R12+R3+R9,2
 SSC:4000-4500:239,,G611,[G611] (open-record),R11+R12,1
 SSC:4000-4500:241,,G134 G595,[G134] [G595] (open-record),R11+R12,2
@@ -3588,7 +3588,7 @@ SSC:4000-4500:382,,G741,—CLOSE[T1·marked],R10,0
 SSC:4000-4500:383,,G803,«leaf·Y» (open-record),R11+R7,0
 SSC:4000-4500:384,,G630,[G630] (open-record),R11+R12,1
 SSC:4000-4500:385,,G032,2B (open-record),R11+R3,0
-SSC:4000-4500:386,,G575,HOUSE[gate]: (open-record),R11+R8,0
+SSC:4000-4500:386,,G575,[G575] (open-record),R11+R12,1
 SSC:4000-4500:388,,G317,[G317] (open-record),R11+R12,1
 SSC:4500-5000:1,,G176,[G176] (open-record),R11+R12,1
 SSC:4500-5000:4,,G035,6B (open-record),R11+R3,0

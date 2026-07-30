@@ -311,7 +311,16 @@ kg = {
                     f"{masked_acc:.3f}+-{masked_std:.3f} vs degree-preserving null "
                     f"{null_acc:.3f} (positional-prior-only baseline {prior_only_acc:.3f}; "
                     f"chance {1/len(ROLES):.3f})"),
-        "approved_relations_implemented": [r["type"] for r in gr.APPROVED["approved_relations"]],
+        "approved_relations_implemented": [r["type"] for r in gr.APPROVED["approved_relations"]
+                                           if gr.gate_active(r["type"])],
+        "ejected_relations": [r["type"] for r in gr.APPROVED["approved_relations"]
+                              if not gr.gate_active(r["type"])],
+        **({"paradigm_ejection": (
+            f"PARADIGM voided by round-10 Test C (first curation ejection): the union-find "
+            f"class partition was a transitivity artifact. PARA = {etype_counts.get('PARA', 0)} "
+            f"pairwise frame-alternation links (w=0.9); CLASS nodes and IN-CLASS edges removed. "
+            f"The pairwise alternation signal stands (54 pairs vs 9 token-bag null, z=12.5).")}
+           if gr.PARADIGM_EJECTED else {}),
         "tab_phonography_watch": "TAB subgraph flagged (dAlt +0.90, underpowered); annotation only",
         "twin_frames": sorted(TWIN_FRAME_IDS),
         "board_reading": "Dholavira board = two records headed by emblem G820 (worked example, wiki INDEX)",
@@ -412,7 +421,15 @@ idx = ["# Round-9 sign wiki (top 100 by frequency)", "",
        f"**Honesty**: {len(gained)} previously-unlabeled signs gained *graph-inferred roles* "
        f"at p>={PROMOTE_P}. Masked-recovery accuracy {masked_acc:.1%} (degree-preserving null "
        f"{null_acc:.1%}). These are structural role inferences, not decipherments.",
-       "",
+       ""] + ([
+       f"**Ejection (first exercised, round-10 Test C)**: the PARADIGM class partition in "
+       f"`approved_findings.json` is VOIDED — P1–P6 were union-find transitivity artifacts "
+       f"(P1: one 35-sign blob spanning all 7 roles). PARA edges are now the "
+       f"{etype_counts.get('PARA', 0)} pairwise frame-alternation links only (w=0.9); the 6 "
+       f"CLASS nodes and all IN-CLASS edges are removed. The pairwise alternation signal "
+       f"itself stands (54 pairs vs 9 expected under the token-bag null, z=12.5) — the "
+       f"transitive classes do not.",
+       ""] if gr.PARADIGM_EJECTED else []) + [
        "**Worked example (approved)**: the Dholavira board reads as two records headed by "
        "the same emblem [[G820]] — the logographic reading passed 3 sub-predictions.",
        "",

@@ -32,7 +32,7 @@
 "status": "READ",
 "shape": "plain fish",
 "graph_role": "COMMODITY",
-"graph_prob": 0.912,
+"graph_prob": 0.934,
 "graph_seed": true
 },
 {
@@ -56,7 +56,7 @@
 "status": "READ",
 "shape": "E-comb vertical spine 5 teeth",
 "graph_role": "CLOSE",
-"graph_prob": 0.945,
+"graph_prob": 0.958,
 "graph_seed": true
 },
 {
@@ -68,7 +68,7 @@
 "status": "READ",
 "shape": "crossed fish (X overlay)",
 "graph_role": "COMMODITY",
-"graph_prob": 0.88,
+"graph_prob": 0.892,
 "graph_seed": true
 },
 {
@@ -92,7 +92,7 @@
 "status": "READ",
 "shape": "Y three-branch",
 "graph_role": "CLOSE",
-"graph_prob": 0.912,
+"graph_prob": 0.854,
 "graph_seed": true
 },
 {
@@ -104,7 +104,7 @@
 "status": "READ",
 "shape": "arrow pointing up",
 "graph_role": "CLOSE",
-"graph_prob": 0.848,
+"graph_prob": 0.874,
 "graph_seed": true
 },
 {
@@ -116,7 +116,7 @@
 "status": "READ",
 "shape": "lens w/ 6 spokes",
 "graph_role": "EMBLEM",
-"graph_prob": 0.981,
+"graph_prob": 0.997,
 "graph_seed": true
 },
 {
@@ -152,7 +152,7 @@
 "status": "READ",
 "shape": "jar w/ interior marks",
 "graph_role": "CLOSE",
-"graph_prob": 0.95,
+"graph_prob": 0.959,
 "graph_seed": true
 },
 {
@@ -164,7 +164,7 @@
 "status": "READ",
 "shape": "diamond w/ top notch",
 "graph_role": "EMBLEM",
-"graph_prob": 0.997,
+"graph_prob": 1.0,
 "graph_seed": true
 },
 {
@@ -176,7 +176,7 @@
 "status": "PARTIAL",
 "shape": "single curved stroke w/ hook",
 "graph_role": "LINK",
-"graph_prob": 0.926,
+"graph_prob": 0.944,
 "graph_seed": true
 },
 {
@@ -188,7 +188,7 @@
 "status": "READ",
 "shape": "fish under caret/roof",
 "graph_role": "COMMODITY",
-"graph_prob": 0.842,
+"graph_prob": 0.858,
 "graph_seed": true
 },
 {
@@ -200,7 +200,7 @@
 "status": "PARTIAL",
 "shape": "square on pole (lollipop)",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.402,
+"graph_prob": 0.406,
 "graph_seed": false
 },
 {
@@ -212,7 +212,7 @@
 "status": "READ",
 "shape": "U w/ hanging dot",
 "graph_role": "COMMODITY",
-"graph_prob": 0.85,
+"graph_prob": 0.847,
 "graph_seed": true
 },
 {
@@ -224,7 +224,7 @@
 "status": "READ",
 "shape": "oval w/ top notch",
 "graph_role": "EMBLEM",
-"graph_prob": 0.998,
+"graph_prob": 1.0,
 "graph_seed": true
 },
 {
@@ -236,7 +236,7 @@
 "status": "READ",
 "shape": "fish with interior slash",
 "graph_role": "COMMODITY",
-"graph_prob": 0.909,
+"graph_prob": 0.923,
 "graph_seed": true
 },
 {
@@ -248,7 +248,7 @@
 "status": "READ",
 "shape": "standing man",
 "graph_role": "PERSON",
-"graph_prob": 0.93,
+"graph_prob": 0.939,
 "graph_seed": true
 },
 {
@@ -259,8 +259,8 @@
 "confidence": 45,
 "status": "READ",
 "shape": "two crescents back-to-back",
-"graph_role": "NUMERAL",
-"graph_prob": 0.665,
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.448,
 "graph_seed": false
 },
 {
@@ -271,8 +271,8 @@
 "confidence": 35,
 "status": "PARTIAL",
 "shape": "upright rake 5-tooth",
-"graph_role": "NUMERAL",
-"graph_prob": 0.548,
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.472,
 "graph_seed": false
 },
 {
@@ -296,7 +296,7 @@
 "status": "READ",
 "shape": "lens on curve",
 "graph_role": "EMBLEM",
-"graph_prob": 0.995,
+"graph_prob": 0.994,
 "graph_seed": true
 },
 {
@@ -308,7 +308,7 @@
 "status": "READ",
 "shape": "jar with pronged handles (trident jar)",
 "graph_role": "CLOSE",
-"graph_prob": 0.918,
+"graph_prob": 0.966,
 "graph_seed": true
 },
 {
@@ -320,7 +320,7 @@
 "status": "PARTIAL",
 "shape": "double loop with tail",
 "graph_role": "LINK",
-"graph_prob": 0.758,
+"graph_prob": 0.964,
 "graph_seed": true
 },
 {
@@ -332,7 +332,7 @@
 "status": "READ",
 "shape": "man holding whisks both hands",
 "graph_role": "PERSON",
-"graph_prob": 0.846,
+"graph_prob": 0.937,
 "graph_seed": true
 },
 {
@@ -344,7 +344,7 @@
 "status": "READ",
 "shape": "U w/ interior stroke",
 "graph_role": "COMMODITY",
-"graph_prob": 0.816,
+"graph_prob": 0.79,
 "graph_seed": true
 },
 {
@@ -356,7 +356,7 @@
 "status": "READ",
 "shape": "lens w/ Y vein",
 "graph_role": "COMMODITY",
-"graph_prob": 0.805,
+"graph_prob": 0.847,
 "graph_seed": true
 },
 {
@@ -368,7 +368,7 @@
 "status": "READ",
 "shape": "man with crook arms (dancer?)",
 "graph_role": "PERSON",
-"graph_prob": 0.81,
+"graph_prob": 0.97,
 "graph_seed": true
 },
 {
@@ -379,8 +379,8 @@
 "confidence": 40,
 "status": "PARTIAL",
 "shape": "hatched pennant",
-"graph_role": "NUMERAL",
-"graph_prob": 0.609,
+"graph_role": "EMBLEM",
+"graph_prob": 0.616,
 "graph_seed": false
 },
 {
@@ -392,7 +392,7 @@
 "status": "PARTIAL",
 "shape": "two overlapping lenses",
 "graph_role": "BLOCK-PART",
-"graph_prob": 0.854,
+"graph_prob": 0.885,
 "graph_seed": true
 },
 {
@@ -404,7 +404,7 @@
 "status": "READ",
 "shape": "large open bowtie",
 "graph_role": "EMBLEM",
-"graph_prob": 0.774,
+"graph_prob": 0.78,
 "graph_seed": true
 },
 {
@@ -416,7 +416,7 @@
 "status": "READ",
 "shape": "hatched bird",
 "graph_role": "COMMODITY",
-"graph_prob": 0.963,
+"graph_prob": 0.942,
 "graph_seed": true
 },
 {
@@ -428,7 +428,7 @@
 "status": "READ",
 "shape": "lens w/ branch vein",
 "graph_role": "COMMODITY",
-"graph_prob": 0.996,
+"graph_prob": 0.997,
 "graph_seed": true
 },
 {
@@ -440,7 +440,7 @@
 "status": "READ",
 "shape": "open crescent )",
 "graph_role": "NUMERAL",
-"graph_prob": 0.53,
+"graph_prob": 0.551,
 "graph_seed": false
 },
 {
@@ -452,7 +452,7 @@
 "status": "READ",
 "shape": "fish with interior vertical stroke",
 "graph_role": "COMMODITY",
-"graph_prob": 0.858,
+"graph_prob": 0.852,
 "graph_seed": true
 },
 {
@@ -464,7 +464,7 @@
 "status": "PARTIAL",
 "shape": "plain X",
 "graph_role": "BLOCK-PART",
-"graph_prob": 0.802,
+"graph_prob": 0.984,
 "graph_seed": true
 },
 {
@@ -476,7 +476,7 @@
 "status": "READ",
 "shape": "U w/ interior loop-stroke",
 "graph_role": "COMMODITY",
-"graph_prob": 0.895,
+"graph_prob": 0.888,
 "graph_seed": true
 },
 {
@@ -488,7 +488,7 @@
 "status": "PARTIAL",
 "shape": "heavy outline X",
 "graph_role": "EMBLEM",
-"graph_prob": 0.994,
+"graph_prob": 0.995,
 "graph_seed": true
 },
 {
@@ -500,7 +500,7 @@
 "status": "PARTIAL",
 "shape": "rake head slanted",
 "graph_role": "CLOSE",
-"graph_prob": 0.955,
+"graph_prob": 0.919,
 "graph_seed": true
 },
 {
@@ -512,7 +512,7 @@
 "status": "PARTIAL",
 "shape": "robed figure w/ leg loops",
 "graph_role": "PERSON",
-"graph_prob": 0.828,
+"graph_prob": 0.874,
 "graph_seed": true
 },
 {
@@ -536,7 +536,7 @@
 "status": "PARTIAL",
 "shape": "man + 2 long strokes",
 "graph_role": "PERSON",
-"graph_prob": 0.774,
+"graph_prob": 0.778,
 "graph_seed": true
 },
 {
@@ -548,19 +548,19 @@
 "status": "PARTIAL",
 "shape": "Y-stem rake",
 "graph_role": "CLOSE",
-"graph_prob": 0.959,
+"graph_prob": 0.955,
 "graph_seed": true
 },
 {
 "sign": "G575",
 "freq": 61,
-"gloss": "GATE-MARK",
-"assumption": "A8",
-"confidence": 35,
-"status": "PARTIAL",
+"gloss": "",
+"assumption": "",
+"confidence": 0,
+"status": "UNDECIPHERED",
 "shape": "arrow under open gable",
 "graph_role": "BLOCK-PART",
-"graph_prob": 0.772,
+"graph_prob": 0.775,
 "graph_seed": true
 },
 {
@@ -572,7 +572,7 @@
 "status": "PARTIAL",
 "shape": "3x3 grid variant",
 "graph_role": "CLOSE",
-"graph_prob": 0.902,
+"graph_prob": 0.905,
 "graph_seed": true
 },
 {
@@ -596,7 +596,7 @@
 "status": "PARTIAL",
 "shape": "triangle-head archer figure",
 "graph_role": "PERSON",
-"graph_prob": 0.908,
+"graph_prob": 0.909,
 "graph_seed": true
 },
 {
@@ -608,7 +608,7 @@
 "status": "PARTIAL",
 "shape": "forked-leg stroke (walking legs?)",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.268,
+"graph_prob": 0.274,
 "graph_seed": false
 },
 {
@@ -631,8 +631,8 @@
 "confidence": 50,
 "status": "READ",
 "shape": "double crescent ))",
-"graph_role": "NUMERAL",
-"graph_prob": 0.659,
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.241,
 "graph_seed": false
 },
 {
@@ -644,7 +644,7 @@
 "status": "PARTIAL",
 "shape": "lightning hook",
 "graph_role": "BLOCK-PART",
-"graph_prob": 0.905,
+"graph_prob": 0.943,
 "graph_seed": true
 },
 {
@@ -656,7 +656,7 @@
 "status": "READ",
 "shape": "half-moon w/ hatch + fork",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.242,
+"graph_prob": 0.247,
 "graph_seed": false
 },
 {
@@ -668,7 +668,7 @@
 "status": "READ",
 "shape": "stacked (4 over 3 or 2x2)",
 "graph_role": "NUMERAL",
-"graph_prob": 0.803,
+"graph_prob": 0.798,
 "graph_seed": true
 },
 {
@@ -680,7 +680,7 @@
 "status": "READ",
 "shape": "veined pipal leaf w/ stem",
 "graph_role": "COMMODITY",
-"graph_prob": 0.886,
+"graph_prob": 0.871,
 "graph_seed": true
 },
 {
@@ -704,7 +704,7 @@
 "status": "PARTIAL",
 "shape": "banded horn",
 "graph_role": "NUMERAL",
-"graph_prob": 0.711,
+"graph_prob": 0.69,
 "graph_seed": false
 },
 {
@@ -716,7 +716,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "lined box on pole",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.405,
+"graph_prob": 0.439,
 "graph_seed": false
 },
 {
@@ -728,7 +728,7 @@
 "status": "PARTIAL",
 "shape": "lens w/ 1 interior stroke",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.377,
+"graph_prob": 0.309,
 "graph_seed": false
 },
 {
@@ -740,7 +740,7 @@
 "status": "PARTIAL",
 "shape": "striped cone",
 "graph_role": "EMBLEM",
-"graph_prob": 0.923,
+"graph_prob": 0.922,
 "graph_seed": true
 },
 {
@@ -752,7 +752,7 @@
 "status": "PARTIAL",
 "shape": "post + triple-E",
 "graph_role": "CLOSE",
-"graph_prob": 0.915,
+"graph_prob": 0.917,
 "graph_seed": true
 },
 {
@@ -764,7 +764,7 @@
 "status": "PARTIAL",
 "shape": "trident-tail insect",
 "graph_role": "EMBLEM",
-"graph_prob": 0.576,
+"graph_prob": 0.545,
 "graph_seed": false
 },
 {
@@ -776,7 +776,7 @@
 "status": "READ",
 "shape": "jar w/ interior teeth",
 "graph_role": "CLOSE",
-"graph_prob": 0.754,
+"graph_prob": 0.755,
 "graph_seed": true
 },
 {
@@ -788,7 +788,7 @@
 "status": "PARTIAL",
 "shape": "3x3 grid",
 "graph_role": "CLOSE",
-"graph_prob": 0.736,
+"graph_prob": 0.747,
 "graph_seed": true
 },
 {
@@ -800,7 +800,7 @@
 "status": "PARTIAL",
 "shape": "plain ellipse",
 "graph_role": "EMBLEM",
-"graph_prob": 0.773,
+"graph_prob": 0.821,
 "graph_seed": true
 },
 {
@@ -811,8 +811,8 @@
 "confidence": 30,
 "status": "PARTIAL",
 "shape": "double rake crossbar",
-"graph_role": "NUMERAL",
-"graph_prob": 0.53,
+"graph_role": "COMMODITY",
+"graph_prob": 0.512,
 "graph_seed": false
 },
 {
@@ -836,7 +836,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.335,
+"graph_prob": 0.326,
 "graph_seed": false
 },
 {
@@ -848,7 +848,7 @@
 "status": "PARTIAL",
 "shape": "4-branch pole (X on stem)",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.459,
+"graph_prob": 0.436,
 "graph_seed": false
 },
 {
@@ -860,7 +860,7 @@
 "status": "PARTIAL",
 "shape": "7-shape hook",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.471,
+"graph_prob": 0.293,
 "graph_seed": false
 },
 {
@@ -872,7 +872,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "triangle bowtie right",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.348,
+"graph_prob": 0.351,
 "graph_seed": false
 },
 {
@@ -884,7 +884,7 @@
 "status": "PARTIAL",
 "shape": "robed figure variant",
 "graph_role": "PERSON",
-"graph_prob": 0.791,
+"graph_prob": 0.793,
 "graph_seed": true
 },
 {
@@ -908,7 +908,7 @@
 "status": "PARTIAL",
 "shape": "box w/ 4 teeth",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.399,
+"graph_prob": 0.409,
 "graph_seed": false
 },
 {
@@ -920,7 +920,7 @@
 "status": "PARTIAL",
 "shape": "plain diamond",
 "graph_role": "EMBLEM",
-"graph_prob": 0.702,
+"graph_prob": 0.715,
 "graph_seed": false
 },
 {
@@ -932,7 +932,7 @@
 "status": "READ",
 "shape": "short strokes two rows (2 over 1)",
 "graph_role": "NUMERAL",
-"graph_prob": 0.853,
+"graph_prob": 0.843,
 "graph_seed": true
 },
 {
@@ -944,7 +944,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "plain gable",
 "graph_role": "NUMERAL",
-"graph_prob": 0.782,
+"graph_prob": 0.772,
 "graph_seed": false
 },
 {
@@ -956,7 +956,7 @@
 "status": "READ",
 "shape": "stacked (3 over 3)",
 "graph_role": "NUMERAL",
-"graph_prob": 0.79,
+"graph_prob": 0.791,
 "graph_seed": true
 },
 {
@@ -980,7 +980,7 @@
 "status": "PARTIAL",
 "shape": "jar + E-flag",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.447,
+"graph_prob": 0.45,
 "graph_seed": false
 },
 {
@@ -992,7 +992,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "open loop w/ hook",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.395,
+"graph_prob": 0.386,
 "graph_seed": false
 },
 {
@@ -1016,7 +1016,7 @@
 "status": "PARTIAL",
 "shape": "box w/ interior teeth",
 "graph_role": "EMBLEM",
-"graph_prob": 0.568,
+"graph_prob": 0.617,
 "graph_seed": false
 },
 {
@@ -1028,7 +1028,7 @@
 "status": "PARTIAL",
 "shape": "hatched tusk/horn",
 "graph_role": "EMBLEM",
-"graph_prob": 0.673,
+"graph_prob": 0.674,
 "graph_seed": false
 },
 {
@@ -1040,7 +1040,7 @@
 "status": "PARTIAL",
 "shape": "curved band",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.303,
+"graph_prob": 0.306,
 "graph_seed": false
 },
 {
@@ -1052,7 +1052,7 @@
 "status": "PARTIAL",
 "shape": "budding twig",
 "graph_role": "BLOCK-PART",
-"graph_prob": 0.57,
+"graph_prob": 0.581,
 "graph_seed": false
 },
 {
@@ -1064,7 +1064,7 @@
 "status": "PARTIAL",
 "shape": "M/W crown open",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.291,
+"graph_prob": 0.26,
 "graph_seed": false
 },
 {
@@ -1076,7 +1076,7 @@
 "status": "PARTIAL",
 "shape": "double-line gable",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.391,
+"graph_prob": 0.397,
 "graph_seed": false
 },
 {
@@ -1088,7 +1088,7 @@
 "status": "PARTIAL",
 "shape": "winged robed figure",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.442,
+"graph_prob": 0.421,
 "graph_seed": false
 },
 {
@@ -1100,7 +1100,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "bent hook",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.268,
+"graph_prob": 0.203,
 "graph_seed": false
 },
 {
@@ -1112,7 +1112,7 @@
 "status": "PARTIAL",
 "shape": "man with three-branch head",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.344,
+"graph_prob": 0.314,
 "graph_seed": false
 },
 {
@@ -1136,7 +1136,7 @@
 "status": "PARTIAL",
 "shape": "crossed bowtie",
 "graph_role": "NUMERAL",
-"graph_prob": 0.621,
+"graph_prob": 0.606,
 "graph_seed": false
 },
 {
@@ -1148,7 +1148,7 @@
 "status": "PARTIAL",
 "shape": "X w/ corner dots",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.497,
+"graph_prob": 0.484,
 "graph_seed": false
 },
 {
@@ -1160,7 +1160,7 @@
 "status": "PARTIAL",
 "shape": "two joined figures",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.44,
+"graph_prob": 0.474,
 "graph_seed": false
 },
 {
@@ -1172,7 +1172,7 @@
 "status": "PARTIAL",
 "shape": "box with partitions",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.499,
+"graph_prob": 0.484,
 "graph_seed": false
 },
 {
@@ -1195,8 +1195,8 @@
 "confidence": 35,
 "status": "PARTIAL",
 "shape": "pennant flag",
-"graph_role": "UNRESOLVED",
-"graph_prob": 0.368,
+"graph_role": "EMBLEM",
+"graph_prob": 0.542,
 "graph_seed": false
 },
 {
@@ -1208,7 +1208,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.27,
+"graph_prob": 0.269,
 "graph_seed": false
 },
 {
@@ -1220,7 +1220,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.763,
+"graph_prob": 0.784,
 "graph_seed": false
 },
 {
@@ -1232,7 +1232,7 @@
 "status": "PARTIAL",
 "shape": "crossed double lens",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.274,
+"graph_prob": 0.275,
 "graph_seed": false
 },
 {
@@ -1256,7 +1256,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "x-legged table",
 "graph_role": "NUMERAL",
-"graph_prob": 0.643,
+"graph_prob": 0.626,
 "graph_seed": false
 },
 {
@@ -1268,7 +1268,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.191,
+"graph_prob": 0.266,
 "graph_seed": false
 },
 {
@@ -1280,7 +1280,7 @@
 "status": "PARTIAL",
 "shape": "bowtie + X",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.274,
+"graph_prob": 0.271,
 "graph_seed": false
 },
 {
@@ -1304,7 +1304,7 @@
 "status": "PARTIAL",
 "shape": "trident on bar",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.364,
+"graph_prob": 0.376,
 "graph_seed": false
 },
 {
@@ -1316,7 +1316,7 @@
 "status": "PARTIAL",
 "shape": "jar w/ wheel inside",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.367,
+"graph_prob": 0.369,
 "graph_seed": false
 },
 {
@@ -1328,7 +1328,7 @@
 "status": "PARTIAL",
 "shape": "facing crescents )(",
 "graph_role": "NUMERAL",
-"graph_prob": 0.522,
+"graph_prob": 0.521,
 "graph_seed": false
 },
 {
@@ -1340,7 +1340,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "small lens on curve",
 "graph_role": "EMBLEM",
-"graph_prob": 0.911,
+"graph_prob": 0.912,
 "graph_seed": true
 },
 {
@@ -1388,7 +1388,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "lens w/ stem down",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.415,
+"graph_prob": 0.416,
 "graph_seed": false
 },
 {
@@ -1400,7 +1400,7 @@
 "status": "PARTIAL",
 "shape": "winged bowtie + claws",
 "graph_role": "PERSON",
-"graph_prob": 0.548,
+"graph_prob": 0.546,
 "graph_seed": false
 },
 {
@@ -1412,7 +1412,7 @@
 "status": "PARTIAL",
 "shape": "capsule w/ strokes",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.491,
+"graph_prob": 0.258,
 "graph_seed": false
 },
 {
@@ -1423,8 +1423,8 @@
 "confidence": 25,
 "status": "PARTIAL",
 "shape": "lens pair w/ interior strokes",
-"graph_role": "PERSON",
-"graph_prob": 0.5,
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.498,
 "graph_seed": false
 },
 {
@@ -1436,7 +1436,7 @@
 "status": "PARTIAL",
 "shape": "diamond w/ inner cross",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.399,
+"graph_prob": 0.395,
 "graph_seed": false
 },
 {
@@ -1448,7 +1448,7 @@
 "status": "PARTIAL",
 "shape": "Y-fork variant",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.298,
+"graph_prob": 0.3,
 "graph_seed": false
 },
 {
@@ -1472,7 +1472,7 @@
 "status": "PARTIAL",
 "shape": "upright scaled fish",
 "graph_role": "COMMODITY",
-"graph_prob": 0.795,
+"graph_prob": 0.792,
 "graph_seed": true
 },
 {
@@ -1484,7 +1484,7 @@
 "status": "PARTIAL",
 "shape": "rake variant",
 "graph_role": "NUMERAL",
-"graph_prob": 0.541,
+"graph_prob": 0.54,
 "graph_seed": false
 },
 {
@@ -1496,7 +1496,7 @@
 "status": "PARTIAL",
 "shape": "split triangle",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.313,
+"graph_prob": 0.318,
 "graph_seed": false
 },
 {
@@ -1508,7 +1508,7 @@
 "status": "PARTIAL",
 "shape": "plain rectangle",
 "graph_role": "EMBLEM",
-"graph_prob": 0.638,
+"graph_prob": 0.679,
 "graph_seed": false
 },
 {
@@ -1520,7 +1520,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "hatched bent band + fork",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.355,
+"graph_prob": 0.358,
 "graph_seed": false
 },
 {
@@ -1544,7 +1544,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "stick figure with round head",
 "graph_role": "LINK",
-"graph_prob": 0.516,
+"graph_prob": 0.532,
 "graph_seed": false
 },
 {
@@ -1580,7 +1580,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "variant",
 "graph_role": "EMBLEM",
-"graph_prob": 0.706,
+"graph_prob": 0.705,
 "graph_seed": false
 },
 {
@@ -1592,7 +1592,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "NUMERAL",
-"graph_prob": 0.685,
+"graph_prob": 0.67,
 "graph_seed": false
 },
 {
@@ -1616,7 +1616,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.464,
+"graph_prob": 0.466,
 "graph_seed": false
 },
 {
@@ -1628,7 +1628,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "H shape",
 "graph_role": "LINK",
-"graph_prob": 0.508,
+"graph_prob": 0.515,
 "graph_seed": false
 },
 {
@@ -1652,7 +1652,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "bowtie + wave",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.395,
+"graph_prob": 0.361,
 "graph_seed": false
 },
 {
@@ -1676,7 +1676,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "jar + hatch slashes",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.382,
+"graph_prob": 0.273,
 "graph_seed": false
 },
 {
@@ -1688,7 +1688,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "lens w/ X flanks",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.303,
+"graph_prob": 0.289,
 "graph_seed": false
 },
 {
@@ -1700,7 +1700,7 @@
 "status": "PARTIAL",
 "shape": "Y upside fork",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.448,
+"graph_prob": 0.462,
 "graph_seed": false
 },
 {
@@ -1712,7 +1712,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "man inside post frame",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.468,
+"graph_prob": 0.474,
 "graph_seed": false
 },
 {
@@ -1736,7 +1736,7 @@
 "status": "PARTIAL",
 "shape": "squared arch (pi shape)",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -1772,7 +1772,7 @@
 "status": "PARTIAL",
 "shape": "lens w/ 6 spokes narrow",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.427,
+"graph_prob": 0.43,
 "graph_seed": false
 },
 {
@@ -1820,7 +1820,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "Y w/ caret",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.256,
+"graph_prob": 0.262,
 "graph_seed": false
 },
 {
@@ -1832,7 +1832,7 @@
 "status": "PARTIAL",
 "shape": "A + dotted slash",
 "graph_role": "COMMODITY",
-"graph_prob": 0.678,
+"graph_prob": 0.684,
 "graph_seed": false
 },
 {
@@ -1844,7 +1844,7 @@
 "status": "PARTIAL",
 "shape": "measuring rod w/ box",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.28,
+"graph_prob": 0.277,
 "graph_seed": false
 },
 {
@@ -1856,7 +1856,7 @@
 "status": "PARTIAL",
 "shape": "jar banded",
 "graph_role": "EMBLEM",
-"graph_prob": 0.762,
+"graph_prob": 0.777,
 "graph_seed": false
 },
 {
@@ -1868,7 +1868,7 @@
 "status": "PARTIAL",
 "shape": "hatched diamond w/ rays",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -1916,7 +1916,7 @@
 "status": "PARTIAL",
 "shape": "ladder 3-rung",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -1928,7 +1928,7 @@
 "status": "PARTIAL",
 "shape": "crown filled",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.42,
+"graph_prob": 0.424,
 "graph_seed": false
 },
 {
@@ -1952,7 +1952,7 @@
 "status": "PARTIAL",
 "shape": "boxed grid pole",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -1988,7 +1988,7 @@
 "status": "PARTIAL",
 "shape": "oval in oval",
 "graph_role": "EMBLEM",
-"graph_prob": 0.644,
+"graph_prob": 0.681,
 "graph_seed": false
 },
 {
@@ -2000,7 +2000,7 @@
 "status": "PARTIAL",
 "shape": "diamond w/ wheel center",
 "graph_role": "EMBLEM",
-"graph_prob": 0.665,
+"graph_prob": 0.692,
 "graph_seed": false
 },
 {
@@ -2012,7 +2012,7 @@
 "status": "PARTIAL",
 "shape": "double wave S",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.428,
+"graph_prob": 0.306,
 "graph_seed": false
 },
 {
@@ -2036,7 +2036,7 @@
 "status": "PARTIAL",
 "shape": "man + comb overhead",
 "graph_role": "CLOSE",
-"graph_prob": 0.699,
+"graph_prob": 0.718,
 "graph_seed": false
 },
 {
@@ -2048,7 +2048,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.186,
+"graph_prob": 0.187,
 "graph_seed": false
 },
 {
@@ -2060,7 +2060,7 @@
 "status": "PARTIAL",
 "shape": "crested bird",
 "graph_role": "EMBLEM",
-"graph_prob": 0.738,
+"graph_prob": 0.701,
 "graph_seed": false
 },
 {
@@ -2084,7 +2084,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2096,7 +2096,7 @@
 "status": "PARTIAL",
 "shape": "bowtie + spur",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2108,7 +2108,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2132,7 +2132,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "oval w/ center hole",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.263,
+"graph_prob": 0.26,
 "graph_seed": false
 },
 {
@@ -2204,7 +2204,7 @@
 "status": "PARTIAL",
 "shape": "double-winged creature",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.388,
+"graph_prob": 0.391,
 "graph_seed": false
 },
 {
@@ -2228,7 +2228,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.347,
+"graph_prob": 0.344,
 "graph_seed": false
 },
 {
@@ -2240,7 +2240,7 @@
 "status": "PARTIAL",
 "shape": "crown hatched",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.415,
+"graph_prob": 0.41,
 "graph_seed": false
 },
 {
@@ -2252,7 +2252,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2264,7 +2264,7 @@
 "status": "PARTIAL",
 "shape": "pole with dot bead",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2276,7 +2276,7 @@
 "status": "PARTIAL",
 "shape": "pole with eye bead",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2300,7 +2300,7 @@
 "status": "PARTIAL",
 "shape": "small double bowtie",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.393,
+"graph_prob": 0.266,
 "graph_seed": false
 },
 {
@@ -2312,7 +2312,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.268,
+"graph_prob": 0.267,
 "graph_seed": false
 },
 {
@@ -2324,7 +2324,7 @@
 "status": "PARTIAL",
 "shape": "plain U",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.358,
+"graph_prob": 0.38,
 "graph_seed": false
 },
 {
@@ -2347,8 +2347,8 @@
 "confidence": 25,
 "status": "PARTIAL",
 "shape": "pronged jar + comb",
-"graph_role": "NUMERAL",
-"graph_prob": 0.591,
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.451,
 "graph_seed": false
 },
 {
@@ -2372,7 +2372,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.581,
+"graph_prob": 0.994,
 "graph_seed": false
 },
 {
@@ -2384,7 +2384,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.437,
+"graph_prob": 0.419,
 "graph_seed": false
 },
 {
@@ -2396,7 +2396,7 @@
 "status": "PARTIAL",
 "shape": "crescent pair w/ hook",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.359,
+"graph_prob": 0.356,
 "graph_seed": false
 },
 {
@@ -2468,7 +2468,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.411,
+"graph_prob": 0.436,
 "graph_seed": false
 },
 {
@@ -2540,7 +2540,7 @@
 "status": "PARTIAL",
 "shape": "Y-fork wide",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.442,
+"graph_prob": 0.437,
 "graph_seed": false
 },
 {
@@ -2552,7 +2552,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "NUMERAL",
-"graph_prob": 0.64,
+"graph_prob": 0.638,
 "graph_seed": false
 },
 {
@@ -2564,7 +2564,7 @@
 "status": "PARTIAL",
 "shape": "Z-hook",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.497,
+"graph_prob": 0.321,
 "graph_seed": false
 },
 {
@@ -2600,7 +2600,7 @@
 "status": "PARTIAL",
 "shape": "A + dots",
 "graph_role": "NUMERAL",
-"graph_prob": 0.597,
+"graph_prob": 0.594,
 "graph_seed": false
 },
 {
@@ -2696,7 +2696,7 @@
 "status": "PARTIAL",
 "shape": "diamond w/ stem",
 "graph_role": "EMBLEM",
-"graph_prob": 0.62,
+"graph_prob": 0.651,
 "graph_seed": false
 },
 {
@@ -2708,7 +2708,7 @@
 "status": "PARTIAL",
 "shape": "diamond hatched",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.421,
+"graph_prob": 0.422,
 "graph_seed": false
 },
 {
@@ -2720,7 +2720,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "CLOSE",
-"graph_prob": 0.583,
+"graph_prob": 0.584,
 "graph_seed": false
 },
 {
@@ -2828,7 +2828,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.431,
+"graph_prob": 0.424,
 "graph_seed": false
 },
 {
@@ -2840,7 +2840,7 @@
 "status": "READ",
 "shape": "fish with fins up",
 "graph_role": "COMMODITY",
-"graph_prob": 0.754,
+"graph_prob": 0.751,
 "graph_seed": true
 },
 {
@@ -2864,7 +2864,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2888,7 +2888,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2900,7 +2900,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.755,
+"graph_prob": 0.778,
 "graph_seed": false
 },
 {
@@ -2936,7 +2936,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.652,
+"graph_prob": 0.68,
 "graph_seed": false
 },
 {
@@ -2984,7 +2984,7 @@
 "status": "PARTIAL",
 "shape": "sickle",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.428,
+"graph_prob": 0.425,
 "graph_seed": false
 },
 {
@@ -2996,7 +2996,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.761,
+"graph_prob": 0.76,
 "graph_seed": false
 },
 {
@@ -3031,8 +3031,8 @@
 "confidence": 44,
 "status": "NEW-PROPOSAL",
 "shape": "dotted box pole",
-"graph_role": "NUMERAL",
-"graph_prob": 0.602,
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.444,
 "graph_seed": false
 },
 {
@@ -3056,7 +3056,7 @@
 "status": "PARTIAL",
 "shape": "narrow U",
 "graph_role": "NUMERAL",
-"graph_prob": 0.64,
+"graph_prob": 0.638,
 "graph_seed": false
 },
 {
@@ -3068,7 +3068,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "U + X band",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.301,
+"graph_prob": 0.283,
 "graph_seed": false
 },
 {
@@ -3092,7 +3092,7 @@
 "status": "PARTIAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.452,
+"graph_prob": 0.442,
 "graph_seed": false
 },
 {
@@ -3200,7 +3200,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "EMBLEM",
-"graph_prob": 0.53,
+"graph_prob": 0.552,
 "graph_seed": false
 },
 {
@@ -3260,7 +3260,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "table with 5 legs",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.424,
+"graph_prob": 0.413,
 "graph_seed": false
 },
 {
@@ -3380,7 +3380,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "bowtie filled",
 "graph_role": "NUMERAL",
-"graph_prob": 0.516,
+"graph_prob": 0.514,
 "graph_seed": false
 },
 {
@@ -3404,7 +3404,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "banded box pole",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.341,
+"graph_prob": 0.326,
 "graph_seed": false
 },
 {
@@ -3440,7 +3440,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "arrowhead sprouting",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.452,
+"graph_prob": 0.442,
 "graph_seed": false
 },
 {
@@ -3728,7 +3728,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.428,
+"graph_prob": 0.425,
 "graph_seed": false
 },
 {
@@ -3860,7 +3860,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "NUMERAL",
-"graph_prob": 0.544,
+"graph_prob": 0.541,
 "graph_seed": false
 },
 {
@@ -3920,7 +3920,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "fenced crop row",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.432,
+"graph_prob": 0.424,
 "graph_seed": false
 },
 {
@@ -4052,7 +4052,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "UNRESOLVED",
-"graph_prob": 0.428,
+"graph_prob": 0.427,
 "graph_seed": false
 },
 {
@@ -4232,7 +4232,7 @@
 "status": "NEW-PROPOSAL",
 "shape": "",
 "graph_role": "NUMERAL",
-"graph_prob": 0.593,
+"graph_prob": 0.591,
 "graph_seed": false
 },
 {
@@ -6626,9 +6626,9 @@
 {
 "sign": "G571",
 "freq": 1,
-"gloss": "GATE_ARROW·RARE?",
-"assumption": "A15",
-"confidence": 20,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
 "status": "UNDECIPHERED",
 "shape": "",
 "graph_role": "UNRESOLVED",
@@ -6638,9 +6638,9 @@
 {
 "sign": "G573",
 "freq": 1,
-"gloss": "GATE_ARROW·RARE?",
-"assumption": "A15",
-"confidence": 20,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
 "status": "UNDECIPHERED",
 "shape": "",
 "graph_role": "UNRESOLVED",
@@ -6650,9 +6650,9 @@
 {
 "sign": "G577",
 "freq": 1,
-"gloss": "GATE_ARROW·RARE?",
-"assumption": "A15",
-"confidence": 20,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
 "status": "UNDECIPHERED",
 "shape": "",
 "graph_role": "UNRESOLVED",
@@ -6662,9 +6662,9 @@
 {
 "sign": "G578",
 "freq": 1,
-"gloss": "GATE_ARROW·RARE?",
-"assumption": "A15",
-"confidence": 20,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
 "status": "UNDECIPHERED",
 "shape": "",
 "graph_role": "UNRESOLVED",
@@ -6674,9 +6674,9 @@
 {
 "sign": "G579",
 "freq": 1,
-"gloss": "GATE_ARROW·RARE?",
-"assumption": "A15",
-"confidence": 20,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
 "status": "UNDECIPHERED",
 "shape": "",
 "graph_role": "UNRESOLVED",
@@ -8066,9 +8066,9 @@
 {
 "sign": "G576",
 "freq": 0,
-"gloss": "GATE_ARROW·RARE?",
-"assumption": "A15",
-"confidence": 20,
+"gloss": "",
+"assumption": "",
+"confidence": 0,
 "status": "UNDECIPHERED",
 "shape": "",
 "graph_role": "UNRESOLVED",

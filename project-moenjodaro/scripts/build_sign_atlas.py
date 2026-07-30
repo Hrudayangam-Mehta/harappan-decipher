@@ -15,6 +15,27 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_decipherments import LEX
 
+LEX = dict(LEX)
+LEX["G575"] = ("", "A8", 0)  # excluded-list enforcement: retracted reading stripped
+
+# Curation-gate excluded-list enforcement (decipherments/approved_findings.json):
+# any gloss carrying retracted/refuted semantics is stripped at record creation,
+# whatever source (LEX/A13/A15/A16) it came from. Same token list as the
+# round-9 banned-token scan (scripts/graph_ratchet.py BANNED_TOKENS).
+BANNED_GLOSS_TOKENS = [
+    "aracan", "nalvar", "uzhavan", "villavan",
+    "cargo-boat", "balance-pan", "fishhook",
+    "asterism", "star/", "rebus",
+    "gate", "checkpoint", "tariff", "fee",
+    "signature", "certif", "corporation",
+    "calendar",
+]
+
+def enforce_exclusions(gloss, aid, conf, status):
+    if gloss and any(tok in gloss.lower() for tok in BANNED_GLOSS_TOKENS):
+        return "", "", 0, "UNDECIPHERED"
+    return gloss, aid, conf, status
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = os.path.join(ROOT, "data", "raw", "indus-website", "src", "assets", "fonts", "sk_indus_script-webfont.ttf")
 ATLAS = os.path.join(ROOT, "data", "derived", "sign_atlas")
@@ -77,7 +98,7 @@ for _, r in signs.iterrows():
 
     n = freq.get(g, 0)
     gloss, aid, conf, status = "", "", 0, "UNDECIPHERED"
-    if g in LEX:
+    if g in LEX and LEX[g][0]:
         gloss, aid, conf = LEX[g]
         status = "READ" if conf >= 45 else "PARTIAL"
     elif g in ind_map:
@@ -90,6 +111,7 @@ for _, r in signs.iterrows():
         r3 = lex3_map[g]
         gloss, aid, conf = r3["gloss"], "A15", int(float(r3["confidence"] or 0))
         status = "UNDECIPHERED" if r3["role"] == "RARE" else "NEW-PROPOSAL"
+    gloss, aid, conf, status = enforce_exclusions(gloss, aid, conf, status)
     shape = tax_map.get(g, {}).get("Shape_Description", "") if g in tax_map else ""
     records.append({"sign": g, "freq": n, "gloss": gloss, "assumption": aid,
                     "confidence": conf, "status": status, "shape": shape})

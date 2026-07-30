@@ -28,8 +28,10 @@ NOUN = {"G220":"fish","G240":"fish·crossed","G235":"fish·roofed","G233":"fish�
         "G231":"fish·dotted","G219":"fish·finned","G242":"fish·horned","G243":"fish·scaled",
         "G255":"bird","G803":"leaf·Y","G806":"leaf·veined","G388":"pipal","G384":"pipal·bud",
         "G415":"rake","G416":"rake·double","G840":"lens-pair","G705":"vessel·a","G706":"vessel·b","G700":"vessel·c"}
+# G575 carries NO gloss: its retracted reading is on the curation exclusion list
+# (approved_findings.json "excluded"); it renders untranslated [G575] by design.
 EMB = {"G817":"oval","G820":"wheel","G861":"diamond","G920":"boat","G921":"boat·small",
-       "G550":"hourglass","G692":"X-heavy","G503":"cone","G790":"ring","G368":"pennant","G850":"diamond·2","G575":"gate"}
+       "G550":"hourglass","G692":"X-heavy","G503":"cone","G790":"ring","G368":"pennant","G850":"diamond·2"}
 PERS = {"G090":"person","G100":"person·2","G140":"whisk-bearer","G151":"elder·1","G154":"elder·2","G156":"elder·3","G125":"bowman","G142":"person+2"}
 CLOSE = {"G740":"T1","G741":"T1·marked","G742":"T1·toothed","G400":"T2·tablet","G520":"T3·noun-class","G390":"T4","G405":"T4·rake","G407":"T4·harrow","G617":"T5·plot","G615":"T5","G527":"T6"}
 BONDS = [("G760","G740","CLOSE[T1·authority]","R2a"),("G255","G435","«block-1a»","R2b"),
