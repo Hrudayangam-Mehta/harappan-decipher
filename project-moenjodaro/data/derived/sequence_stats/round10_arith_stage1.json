@@ -1,0 +1,47 @@
+{
+ "_written_before_p_pre_was_computed": true,
+ "n_pre_close_positions_primary_close_set": 101,
+ "n_pre_dedup": 73,
+ "p_payload": {
+  "1": 0.19009433962264152,
+  "2": 0.5004716981132076,
+  "3": 0.19245283018867926,
+  "4": 0.029716981132075472,
+  "5": 0.015566037735849057,
+  "6": 0.02688679245283019,
+  "7": 0.020754716981132074,
+  "8": 0.0033018867924528303,
+  "9": 0.0023584905660377358,
+  "12": 0.01839622641509434
+ },
+ "payload_n": 2120,
+ "payload_mass_on_S": 0.0580188679245283,
+ "pre_close_register_census_counts_not_values": {
+  "LONG": 52,
+  "SHORT": 14,
+  "STACKED": 17,
+  "GRID": 18
+ },
+ "pre_close_genre_census": {
+  "TAB": 19,
+  "SEAL": 52,
+  "OTHER": 30
+ },
+ "power_curve": {
+  "alpha_one_sided": 0.01,
+  "power_target": 0.8,
+  "binomial_critical_count": 13,
+  "min_detectable_MS_enrichment": 2.7
+ },
+ "gate_OP5_strict": {
+  "predicted_effect_floor": 2.0,
+  "pass": false,
+  "consequence_if_this_gate_governs": "appellative half NOT SCORED -> B-4 INDETERMINATE"
+ },
+ "gate_OP5v2_amended_RA1": {
+  "predicted_concentration_floor": 4.0,
+  "rationale": "H_app predicts pre-close values CONCENTRATE on group numerals; >=4.0x enrichment under a dilution-tolerant reading (half of pre-close positions are titles), ~8.6x literal. See RA-1.",
+  "pass": true,
+  "extra_B7_robustness_bar_MS_proportion": 0.1567
+ }
+}

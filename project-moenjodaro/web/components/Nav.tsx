@@ -7,18 +7,12 @@ import { useState } from "react";
 const LINKS = [
   { href: "/", label: "Overview" },
   { href: "/corpus", label: "Corpus" },
-  { href: "/signs", label: "Signs" },
   { href: "/atlas", label: "Atlas" },
   { href: "/deciphered", label: "Texts Deciphered" },
-  { href: "/astral", label: "Astral" },
-  { href: "/simulation", label: "Simulation" },
   { href: "/network", label: "Network" },
-  { href: "/novelty", label: "Novelty" },
-  { href: "/visualizations", label: "Visualizations" },
-  { href: "/hypotheses", label: "Hypotheses" },
   { href: "/decipherment", label: "Decipherment" },
-  { href: "/experimental", label: "Experimental" },
-  { href: "/methodology", label: "Methodology" },
+  { href: "/hypotheses", label: "Hypotheses" },
+  { href: "/appendix", label: "Appendix" },
   { href: "/about", label: "About" },
 ];
 
