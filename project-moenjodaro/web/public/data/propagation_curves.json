@@ -1,7 +1,7 @@
 {
  "masked_validation": {
   "design": "5 replicates x 5-fold, 20% of seeds masked per fold; accuracy = argmax-role recovery; fold seeds differ from dev-time model selection",
-  "model": "log-domain excess-belief message passing; per-edge-type role-coupling kernels estimated from unmasked seed pairs; positional-profile prior; gains: syntagmatic x4.0, coupled x1.0, context x1.0 on TYPE_MULT weights",
+  "model": "log-domain excess-belief message passing under ratcheted config 961317d7d15d (see decipherments/graph_config_best.json + graph_ratchet_ledger.jsonl); gains: syntagmatic x4.0, coupled x1.0, context x1.0 on TYPE_MULT weights",
   "per_fold_final": [
    0.4667,
    0.4286,
@@ -414,13 +414,15 @@
   "note": "identity-kernel ablation = the naive 'neighbors share roles' reading; it lands at the null because NEXT/BOND/CO-TEXT edges are syntagmatic (they connect DIFFERENT roles), which is why edge types carry learned coupling kernels instead"
  },
  "null": {
-  "model": "degree-preserving rewiring per edge group (directed target swaps for NEXT/FORMULA, double-edge swaps for BOND/PARA/CO-TEXT, sign-endpoint permutation for context edges); kernels and prior kept — null isolates graph topology",
+  "model": "degree-preserving rewiring per edge group (directed target swaps for NEXT/FORMULA, double-edge swaps for BOND/PARA/CO-TEXT, sign-endpoint permutation for context edges); kernels and prior kept — null isolates graph topology; 5 rewiring replicates",
   "per_rep": [
-   0.2248,
-   0.2952,
-   0.28
+   0.239,
+   0.3543,
+   0.2667,
+   0.281,
+   0.3257
   ],
-  "mean_accuracy": 0.2667
+  "mean_accuracy": 0.2933
  },
  "auto_loop": {
   "rounds": [
@@ -452,6 +454,11 @@
    }
   ],
   "n_rounds": 2,
-  "total_promotions": 3
+  "total_promotions": 3,
+  "promotion_threshold": 0.85
+ },
+ "config": {
+  "hash": "961317d7d15d",
+  "source": "graph_config_best.json (ratcheted)"
  }
 }

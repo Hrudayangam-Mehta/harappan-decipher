@@ -6,6 +6,14 @@ decipherment, a sound value, or a reading.
 
 Usage:
     .venv/Scripts/python.exe scripts/round10_tab_test.py [--quick]
+        [--cache-dir DIR] [--max-minutes M] [--fresh]
+
+The run is resumable: every expensive block (controls, null draws, cluster
+bootstrap) draws its randomness from per-index seeds, checkpoints raw values to
+--cache-dir, and the script exits with code 3 ("suspended") when --max-minutes
+is exhausted. Re-invoking resumes; the completed run is arithmetically
+identical to a single monolithic execution. Exit 0 = finished and outputs
+written.
 
 Outputs:
     data/derived/sequence_stats/round10_tab.json      (primary, per orchestrator)
@@ -711,7 +719,7 @@ def rewire_pairs(pairs_unit, rng, sweeps=20):
 
 
 # --------------------------------------------------------------------------- #
-#  JSON helpers                                                               #
+#  JSON / cache helpers                                                       #
 # --------------------------------------------------------------------------- #
 
 def jclean(o):
@@ -736,6 +744,36 @@ def qtile(vals, q):
     return float(np.percentile(np.asarray(vals, float), q)) if len(vals) else None
 
 
+class Cache:
+    def __init__(self, cdir, tag):
+        self.cdir = cdir
+        self.tag = tag
+        os.makedirs(cdir, exist_ok=True)
+
+    def path(self, name):
+        return os.path.join(self.cdir, f"{self.tag}_{name}.json")
+
+    def load(self, name):
+        p = self.path(name)
+        if os.path.exists(p):
+            try:
+                return json.load(open(p, encoding="utf-8"))
+            except Exception:
+                return None
+        return None
+
+    def save(self, name, obj):
+        p = self.path(name)
+        tmp = p + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(jclean(obj), f)
+        os.replace(tmp, p)
+
+
+class Suspend(Exception):
+    pass
+
+
 # --------------------------------------------------------------------------- #
 #  Main                                                                       #
 # --------------------------------------------------------------------------- #
@@ -743,6 +781,13 @@ def qtile(vals, q):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true", help="reduced draws, smoke test")
+    ap.add_argument("--cache-dir", default=os.path.join(
+        ROOT, "data", "derived", "sequence_stats", ".round10_tab_cache"))
+    ap.add_argument("--max-minutes", type=float, default=0.0,
+                    help="wall-clock budget; 0 = unlimited. On exhaustion the "
+                         "run checkpoints and exits with code 3 (resume by "
+                         "re-invoking).")
+    ap.add_argument("--fresh", action="store_true", help="ignore existing cache")
     args = ap.parse_args()
     t_start = time.time()
 
@@ -756,8 +801,19 @@ def main():
     SA_RESTARTS = 20
     SA_ITERS = 12000
 
+    cache = Cache(args.cache_dir, "quick" if QUICK else "full")
+    if args.fresh:
+        for f in glob.glob(os.path.join(args.cache_dir,
+                                        ("quick" if QUICK else "full") + "_*.json")):
+            os.remove(f)
+
     log = lambda *a: (print(*a), sys.stdout.flush())
-    log(f"[round10-A] start quick={QUICK}")
+
+    def out_of_time():
+        return args.max_minutes > 0 and (time.time() - t_start) > args.max_minutes * 60
+
+    log(f"[round10-A] start quick={QUICK} budget={args.max_minutes}min "
+        f"cache={args.cache_dir}")
 
     # ---------------------------------------------------------------- load
     wdf, tab, core_order, wfreq_all = load_corpora()
@@ -778,10 +834,10 @@ def main():
             core = set(core_order[:K])
             runs, wts, _ = cluster_runs(seq_list, mult_arr, core)
             pr = wpairs(runs, wts)
-            out[K] = {
+            out[str(K)] = {
                 "pairs": float(sum(wt for *_, wt in pr)),
                 "tokens": float(sum(len(r) * wt for r, wt in zip(runs, wts))),
-                "runs": float(wts.sum() if False else sum(wt for wt in wts)),
+                "runs": float(sum(wt for wt in wts)),
                 "N_unicity": n_unicity(K),
                 "gate_1p5x": 1.5 * n_unicity(K),
                 "ratio": float(sum(wt for *_, wt in pr)) / n_unicity(K),
@@ -797,20 +853,20 @@ def main():
     pseqs = list(prim["_seq"])
     lad_primary = pooled_ladder(pseqs, np.ones(len(pseqs)))
 
-    census["K67_pooled_pairs"] = {"expected": 2637, "observed": lad_pooled[67]["pairs"]}
-    census["K40_pooled_pairs"] = {"expected": 2076, "observed": lad_pooled[40]["pairs"]}
-    census["K26_pooled_pairs"] = {"expected": 1648, "observed": lad_pooled[26]["pairs"]}
-    census["K26_distinct_pairs"] = {"expected": 500, "observed": lad_distinct[26]["pairs"]}
-    census["K67_primary_pairs"] = {"expected": 524, "observed": lad_primary[67]["pairs"]}
+    census["K67_pooled_pairs"] = {"expected": 2637, "observed": lad_pooled["67"]["pairs"]}
+    census["K40_pooled_pairs"] = {"expected": 2076, "observed": lad_pooled["40"]["pairs"]}
+    census["K26_pooled_pairs"] = {"expected": 1648, "observed": lad_pooled["26"]["pairs"]}
+    census["K26_distinct_pairs"] = {"expected": 500, "observed": lad_distinct["26"]["pairs"]}
+    census["K67_primary_pairs"] = {"expected": 524, "observed": lad_primary["67"]["pairs"]}
     census["primary_texts"] = {"expected": 684, "observed": len(pseqs)}
     census_ok = all(abs(v["expected"] - v["observed"]) < 1e-9 for v in census.values()
                     if isinstance(v, dict) and "expected" in v)
     log(f"[census] reproduced={census_ok}")
 
     # ------------------------------------------------------------- gates 1-4
-    gA1 = lad_pooled[67]["pairs"] >= 1.5 * n_unicity(67)
+    gA1 = lad_pooled["67"]["pairs"] >= 1.5 * n_unicity(67)
     k_primary = max((K for K in K_GATE_SET
-                     if lad_pooled[K]["pairs"] >= 1.5 * n_unicity(K)), default=None)
+                     if lad_pooled[str(K)]["pairs"] >= 1.5 * n_unicity(K)), default=None)
     gA2 = (k_primary == K_PRIMARY_EXPECT)
 
     core40 = set(core_order[:K_T7])
@@ -822,20 +878,29 @@ def main():
 
     gA4 = {
         "L2_cleared_K": [K for K in K_LADDER
-                         if lad_distinct[K]["pairs"] >= 1.5 * n_unicity(K)],
+                         if lad_distinct[str(K)]["pairs"] >= 1.5 * n_unicity(K)],
         "L3_cleared_K": [K for K in K_LADDER
-                         if lad_primary[K]["pairs"] >= 1.5 * n_unicity(K)],
+                         if lad_primary[str(K)]["pairs"] >= 1.5 * n_unicity(K)],
     }
     log(f"[gates] G-A1={gA1} K*={k_primary} G-A3={gA3} (open {t7_open}, int {t7_int}) "
         f"L2 clears {gA4['L2_cleared_K']} L3 clears {gA4['L3_cleared_K']}")
 
-    # -------------------------------------------------- control generation
-    # LEN profile: TAB distinct-level K=67-restricted run lengths + weights.
+    # shared structures
     core67 = set(core_order[:67])
     runs67, w67, cid67 = cluster_runs(seqs, mults, core67)
     LENS = [(len(r), wt) for r, wt in zip(runs67, w67)]
     T7_SIZES = (int(round(t7_open)), int(round(t7_int)))
+    core26 = set(core_order[:K_FOLD])
+    runs26, w26, cid26 = cluster_runs(seqs, mults, core26)
 
+    fr67 = wfreq(runs67, w67)
+    types67 = sorted(fr67)
+    tidx67 = {t: i for i, t in enumerate(types67)}
+    fvec67 = np.array([fr67[t] for t in types67])
+    runs67_idx = [np.array([tidx67[t] for t in r]) for r in runs67]
+    pr67 = wpairs(runs67, w67)
+
+    # -------------------------------------------------- PHASE 1: controls
     letters = english_letters()
     classes = lex_slot_classes()
     zipf_w = {}
@@ -843,36 +908,52 @@ def main():
         members.sort(key=lambda g: (-wfreq_all.get(g, 0), g))
         wv = np.array([1.0 / (i + 1) for i in range(len(members))])
         zipf_w[cl] = wv / wv.sum()
-
-    log(f"[controls] letters={len(letters)} slot classes="
-        f"{ {k: len(v) for k, v in classes.items()} }")
-
-    ctrl = {"X1": [], "X2_3": [], "X2_7": [], "X3": [], "X4": []}
-    t0 = time.time()
-    for r in range(N_CTRL_REPS):
-        rng = np.random.default_rng([SEED, 1, r])
-        x1 = gen_x1(letters, LENS, rng)
-        ctrl["X1"].append(battery(x1, w67, T7_SIZES, rng, hmm_restarts=HMM_RESTARTS))
-        rng2 = np.random.default_rng([SEED, 2, r])
-        ctrl["X2_3"].append(battery(gen_x2(x1, 3, rng2), w67, T7_SIZES, rng2,
-                                    hmm_restarts=HMM_RESTARTS))
-        rng3 = np.random.default_rng([SEED, 3, r])
-        ctrl["X2_7"].append(battery(gen_x2(x1, 7, rng3), w67, T7_SIZES, rng3,
-                                    hmm_restarts=HMM_RESTARTS))
-        rng4 = np.random.default_rng([SEED, 4, r])
-        ctrl["X3"].append(battery(gen_x3(letters, LENS, rng4), w67, T7_SIZES, rng4,
-                                  hmm_restarts=HMM_RESTARTS))
-        log(f"[controls] rep {r + 1}/{N_CTRL_REPS} done ({time.time() - t0:.0f}s)")
     x4_grid = list(itertools.product([0.3, 0.55, 0.8], [0.3, 0.55, 0.8],
                                      [0.0, 0.15, 0.3]))
-    for gi, (pE, pC, jit) in enumerate(x4_grid):
-        for r in range(N_X4_REPS):
-            rng = np.random.default_rng([SEED, 5, gi, r])
-            x4 = gen_x4(LENS, pE, pC, jit, rng, classes, zipf_w)
-            st = battery(x4, w67, T7_SIZES, rng, hmm_restarts=HMM_RESTARTS)
-            st["params"] = {"p_emblem": pE, "p_close": pC, "jitter": jit, "rep": r}
-            ctrl["X4"].append(st)
-        log(f"[controls] X4 grid {gi + 1}/{len(x4_grid)} ({time.time() - t0:.0f}s)")
+
+    st = cache.load("controls") or {"reps_done": 0, "x4_done": 0,
+                                    "X1": [], "X2_3": [], "X2_7": [], "X3": [],
+                                    "X4": []}
+    try:
+        for r in range(st["reps_done"], N_CTRL_REPS):
+            if out_of_time():
+                raise Suspend(f"controls rep {r}")
+            rng = np.random.default_rng([SEED, 1, r])
+            x1 = gen_x1(letters, LENS, rng)
+            st["X1"].append(battery(x1, w67, T7_SIZES, rng, hmm_restarts=HMM_RESTARTS))
+            rng2 = np.random.default_rng([SEED, 2, r])
+            st["X2_3"].append(battery(gen_x2(x1, 3, rng2), w67, T7_SIZES, rng2,
+                                      hmm_restarts=HMM_RESTARTS))
+            rng3 = np.random.default_rng([SEED, 3, r])
+            st["X2_7"].append(battery(gen_x2(x1, 7, rng3), w67, T7_SIZES, rng3,
+                                      hmm_restarts=HMM_RESTARTS))
+            rng4 = np.random.default_rng([SEED, 4, r])
+            st["X3"].append(battery(gen_x3(letters, LENS, rng4), w67, T7_SIZES, rng4,
+                                    hmm_restarts=HMM_RESTARTS))
+            st["reps_done"] = r + 1
+            cache.save("controls", st)
+            log(f"[controls] rep {r + 1}/{N_CTRL_REPS} ({time.time() - t_start:.0f}s)")
+        for gi in range(st["x4_done"], len(x4_grid)):
+            if out_of_time():
+                raise Suspend(f"controls X4 cell {gi}")
+            pE, pC, jit = x4_grid[gi]
+            for rep in range(N_X4_REPS):
+                rng = np.random.default_rng([SEED, 5, gi, rep])
+                x4 = gen_x4(LENS, pE, pC, jit, rng, classes, zipf_w)
+                b = battery(x4, w67, T7_SIZES, rng, hmm_restarts=HMM_RESTARTS)
+                b["params"] = {"p_emblem": pE, "p_close": pC, "jitter": jit, "rep": rep}
+                st["X4"].append(b)
+            st["x4_done"] = gi + 1
+            cache.save("controls", st)
+            if (gi + 1) % 9 == 0:
+                log(f"[controls] X4 grid {gi + 1}/{len(x4_grid)} "
+                    f"({time.time() - t_start:.0f}s)")
+    except Suspend as s:
+        cache.save("controls", st)
+        log(f"[suspend] at {s} after {time.time() - t_start:.0f}s")
+        sys.exit(3)
+
+    ctrl = {k: st[k] for k in ["X1", "X2_3", "X2_7", "X3", "X4"]}
 
     def fam_interval(fam, key):
         vals = [c[key] for c in ctrl[fam] if key in c and c[key] is not None]
@@ -924,218 +1005,252 @@ def main():
                 "within_0.02": (abs(got["mean"] - anchor) <= 0.02) if got else None,
             }
 
-    # ---------------------------------------------------- Harappan legs
-    # L1 pooled (weights = multiplicities), frozen core K=67
-    fr67 = wfreq(runs67, w67)
-    types67 = sorted(fr67)
-    tidx67 = {t: i for i, t in enumerate(types67)}
-    fvec67 = np.array([fr67[t] for t in types67])
-    runs67_idx = [np.array([tidx67[t] for t in r]) for r in runs67]
-    pr67 = wpairs(runs67, w67)
+    # -------------------------------------------------- PHASE 2: Harappan legs
+    legs = cache.load("legs")
+    if legs is None:
+        if out_of_time():
+            log("[suspend] before legs")
+            sys.exit(3)
+        lab_suk, nV, V_ratio, Vmass, J_suk = sukhotin_pairs(pr67, fr67)
+        gem67 = gem_rate(pr67)
+        log(f"[L1] Sukhotin K=67: nV={nV} V_ratio={V_ratio:.3f} Vmass={Vmass:.3f} "
+            f"J={J_suk:.4f} gem={gem67:.4f}")
 
-    lab_suk, nV, V_ratio, Vmass, J_suk = sukhotin_pairs(pr67, fr67)
-    gem67 = gem_rate(pr67)
-    log(f"[L1] Sukhotin K=67: nV={nV} V_ratio={V_ratio:.3f} Vmass={Vmass:.3f} "
-        f"J={J_suk:.4f} gem={gem67:.4f}")
+        pr67_idx = [(tidx67[a], tidx67[b], wt) for a, b, wt in pr67]
+        sa = sa_fit(pr67_idx, fvec67, len(types67), nrestart=SA_RESTARTS,
+                    niter=SA_ITERS)
+        log(f"[L1] SA: J_final={sa['J_final']:.4f} rho={sa['rho_final']:.3f} "
+            f"penalty_active={sa['penalty_active']}")
 
-    pr67_idx = [(tidx67[a], tidx67[b], wt) for a, b, wt in pr67]
-    sa = sa_fit(pr67_idx, fvec67, len(types67), nrestart=SA_RESTARTS,
-                niter=SA_ITERS)
-    log(f"[L1] SA: J_final={sa['J_final']:.4f} rho={sa['rho_final']:.3f} "
-        f"penalty_active={sa['penalty_active']}")
+        hmm = hmm_fit(runs67_idx, w67, len(types67), nrestart=HMM_RESTARTS,
+                      freq=fvec67, want_labels=True)
+        log(f"[L1] HMM: dAlt={hmm['dAlt']:+.4f} purity={hmm['purity']:.3f} "
+            f"logL={hmm['logL']:.1f} spread={hmm['logL_spread']:.2f} "
+            f"iters={hmm['iters']}")
 
-    hmm = hmm_fit(runs67_idx, w67, len(types67), nrestart=HMM_RESTARTS,
-                  freq=fvec67, want_labels=True)
-    log(f"[L1] HMM: dAlt={hmm['dAlt']:+.4f} purity={hmm['purity']:.3f} "
-        f"logL={hmm['logL']:.1f} spread={hmm['logL_spread']:.2f} iters={hmm['iters']}")
+        stab_sa, maj_sa = stability_from_restarts(sa["_labels_restarts"], fvec67)
+        stab_hmm, maj_hmm = stability_from_restarts(hmm["_labels_restarts"], fvec67)
+        lab_suk_vec = np.array([lab_suk.get(t, 0) for t in types67])
 
-    # per-sign stability (A-9, excluded from verdicts)
-    stab_sa, maj_sa = stability_from_restarts(sa["_labels_restarts"], fvec67)
-    stab_hmm, maj_hmm = stability_from_restarts(hmm["_labels_restarts"], fvec67)
-    lab_suk_vec = np.array([lab_suk.get(t, 0) for t in types67])
-    # orientation-align sukhotin & hmm majority to SA majority
-    def align(vec, ref):
-        F = fvec67.sum()
-        return vec if fvec67[vec == ref].sum() / F >= 0.5 else 1 - vec
-    lab_suk_al = align(lab_suk_vec, maj_sa)
-    maj_hmm_al = align(maj_hmm, maj_sa)
-    agree3 = (lab_suk_al == maj_sa) & (maj_hmm_al == maj_sa)
-    eligible = (stab_sa >= 0.95) & (stab_hmm >= 0.95) & agree3
-    per_sign = [{"sign": t, "freq": float(fvec67[i]),
-                 "suk": int(lab_suk_al[i]), "hmm": int(maj_hmm_al[i]),
-                 "sa": int(maj_sa[i]), "stability_sa": float(stab_sa[i]),
-                 "stability_hmm": float(stab_hmm[i]),
-                 "agree_all3": bool(agree3[i]), "eligible": bool(eligible[i])}
-                for i, t in enumerate(types67)]
-    F67 = fvec67.sum()
-    stab_summary = {
-        "stab_type_mean_sa": float(stab_sa.mean()),
-        "stab_token_mean_sa": float((stab_sa * fvec67).sum() / F67),
-        "stab_type_mean_hmm": float(stab_hmm.mean()),
-        "stab_token_mean_hmm": float((stab_hmm * fvec67).sum() / F67),
-        "frac_ge_090_sa": float((stab_sa >= 0.90).mean()),
-        "frac_ge_095_sa": float((stab_sa >= 0.95).mean()),
-        "frac_ge_090_hmm": float((stab_hmm >= 0.90).mean()),
-        "frac_ge_095_hmm": float((stab_hmm >= 0.95).mean()),
-        "n_eligible_downstream": int(eligible.sum()),
-    }
+        def align(vec, ref):
+            F = fvec67.sum()
+            return vec if fvec67[vec == ref].sum() / F >= 0.5 else 1 - vec
 
-    # T7 on the pooled stratum at frozen K=40 (+ K=26 sensitivity)
-    fr40 = wfreq(runs40, w40)
-    t7_40 = t7_stat(runs40, w40, fr40)
-    core26 = set(core_order[:K_FOLD])
-    runs26, w26, cid26 = cluster_runs(seqs, mults, core26)
-    fr26 = wfreq(runs26, w26)
-    t7_26 = t7_stat(runs26, w26, fr26)
-    log(f"[L1] T7 K=40: agree={t7_40['agree']:.3f} drop={t7_40['drop']:+.3f} | "
-        f"K=26: agree={t7_26['agree']:.3f} drop={t7_26['drop']:+.3f}")
+        lab_suk_al = align(lab_suk_vec, maj_sa)
+        maj_hmm_al = align(maj_hmm, maj_sa)
+        agree3 = (lab_suk_al == maj_sa) & (maj_hmm_al == maj_sa)
+        eligible = (stab_sa >= 0.95) & (stab_hmm >= 0.95) & agree3
+        per_sign = [{"sign": t, "freq": float(fvec67[i]),
+                     "suk": int(lab_suk_al[i]), "hmm": int(maj_hmm_al[i]),
+                     "sa": int(maj_sa[i]), "stability_sa": float(stab_sa[i]),
+                     "stability_hmm": float(stab_hmm[i]),
+                     "agree_all3": bool(agree3[i]), "eligible": bool(eligible[i])}
+                    for i, t in enumerate(types67)]
+        F67 = fvec67.sum()
+        stab_summary = {
+            "stab_type_mean_sa": float(stab_sa.mean()),
+            "stab_token_mean_sa": float((stab_sa * fvec67).sum() / F67),
+            "stab_type_mean_hmm": float(stab_hmm.mean()),
+            "stab_token_mean_hmm": float((stab_hmm * fvec67).sum() / F67),
+            "frac_ge_090_sa": float((stab_sa >= 0.90).mean()),
+            "frac_ge_095_sa": float((stab_sa >= 0.95).mean()),
+            "frac_ge_090_hmm": float((stab_hmm >= 0.90).mean()),
+            "frac_ge_095_hmm": float((stab_hmm >= 0.95).mean()),
+            "n_eligible_downstream": int(eligible.sum()),
+        }
 
-    # dAlt sensitivity at K=40 / K=26 / TAB-internal core-67
-    def dalt_at(runs_, w_):
-        f = wfreq(runs_, w_)
-        ty = sorted(f)
-        ti = {t: i for i, t in enumerate(ty)}
-        ridx = [np.array([ti[t] for t in r]) for r in runs_]
-        fv = np.array([f[t] for t in ty])
-        h = hmm_fit(ridx, w_, len(ty), nrestart=HMM_RESTARTS, freq=fv)
-        return h
+        fr40 = wfreq(runs40, w40)
+        t7_40 = t7_stat(runs40, w40, fr40)
+        fr26 = wfreq(runs26, w26)
+        t7_26 = t7_stat(runs26, w26, fr26)
+        log(f"[L1] T7 K=40: agree={t7_40['agree']:.3f} drop={t7_40['drop']:+.3f} | "
+            f"K=26: agree={t7_26['agree']:.3f} drop={t7_26['drop']:+.3f}")
 
-    h40 = dalt_at(runs40, w40)
-    h26 = dalt_at(runs26, w26)
-    tabruns_all = block_split([list(s) for s in seqs], NUMSET)  # distinct level
-    # TAB-internal core (sensitivity): top-67 of the pooled TAB stream
-    tabfreq = Counter()
-    for s, mu in zip(seqs, mults):
-        for r in block_split([list(s)], NUMSET):
-            for t in r:
-                tabfreq[t] += mu
-    tab_order = sorted(tabfreq, key=lambda t: (-tabfreq[t], t))
-    tabcore = set(tab_order[:67])
-    runs_ti, w_ti, _ = cluster_runs(seqs, mults, tabcore)
-    pr_ti = wpairs(runs_ti, w_ti)
-    h_ti = dalt_at(runs_ti, w_ti)
-    lab_ti, nV_ti, vr_ti, vm_ti, J_ti = sukhotin_pairs(pr_ti, wfreq(runs_ti, w_ti))
-    log(f"[L1] dAlt sensitivity: K40={h40['dAlt']:+.3f} K26={h26['dAlt']:+.3f} "
-        f"TAB-internal67={h_ti['dAlt']:+.3f} (pairs {sum(wt for *_, wt in pr_ti):.0f})")
+        def dalt_at(runs_, w_):
+            f = wfreq(runs_, w_)
+            ty = sorted(f)
+            ti = {t: i for i, t in enumerate(ty)}
+            ridx = [np.array([ti[t] for t in r]) for r in runs_]
+            fv = np.array([f[t] for t in ty])
+            return hmm_fit(ridx, w_, len(ty), nrestart=HMM_RESTARTS, freq=fv)
 
-    # L2 distinct (weights = 1). Scored only at cleared K (expected: 26).
-    l2 = {"ladder": lad_distinct}
-    for K in gA4["L2_cleared_K"]:
-        coreK = set(core_order[:K])
-        rK, wK, _ = cluster_runs(seqs, ones, coreK)
-        fK = wfreq(rK, wK)
-        prK = wpairs(rK, wK)
-        labK, nVK, vrK, vmK, JK = sukhotin_pairs(prK, fK)
-        hK = dalt_at(rK, wK)
-        l2[f"K{K}"] = {"pairs": float(sum(wt for *_, wt in prK)),
-                       "J_sukhotin": JK, "nV": nVK, "V_ratio": vrK,
-                       "Vmass": vmK, "gem_rate": gem_rate(prK),
-                       "hmm_dAlt": hK["dAlt"] if hK else None,
-                       "hmm_purity": hK.get("purity") if hK else None,
-                       "scored": True}
-    # L3 primaries: report-only (clears nowhere per gate arithmetic)
-    l3 = {"ladder": lad_primary, "scored": bool(gA4["L3_cleared_K"])}
-    rP, wP, _ = cluster_runs(pseqs, np.ones(len(pseqs)), core67)
-    hP = dalt_at(rP, wP)
-    l3["K67_report_only"] = {"pairs": lad_primary[67]["pairs"],
-                             "hmm_dAlt_NOT_SCORED": hP["dAlt"] if hP else None}
+        h40 = dalt_at(runs40, w40)
+        h26 = dalt_at(runs26, w26)
+        tabfreq = Counter()
+        for s, mu in zip(seqs, mults):
+            for rr in block_split([list(s)], NUMSET):
+                for t in rr:
+                    tabfreq[t] += mu
+        tab_order = sorted(tabfreq, key=lambda t: (-tabfreq[t], t))
+        tabcore = set(tab_order[:67])
+        runs_ti, w_ti, _ = cluster_runs(seqs, mults, tabcore)
+        pr_ti = wpairs(runs_ti, w_ti)
+        h_ti = dalt_at(runs_ti, w_ti)
+        _, nV_ti, vr_ti, vm_ti, J_ti = sukhotin_pairs(pr_ti, wfreq(runs_ti, w_ti))
+        log(f"[L1] dAlt sensitivity: K40={h40['dAlt']:+.3f} K26={h26['dAlt']:+.3f} "
+            f"TAB-internal67={h_ti['dAlt']:+.3f} "
+            f"(pairs {sum(wt for *_, wt in pr_ti):.0f})")
 
-    # L4 folds at K=26
-    def fold_leg(df_slice, name):
-        fs, fm = cluster_table(df_slice)
-        if not fs:
-            return {"name": name, "texts": 0, "pairs": 0.0, "ratio": 0.0,
-                    "scored": False, "dAlt": None}
-        rF, wF, _ = cluster_runs(fs, fm, core26)
-        prF = wpairs(rF, wF)
-        npF = float(sum(wt for *_, wt in prF))
-        ratio = npF / n_unicity(K_FOLD)
-        scored = ratio >= 1.5
-        out = {"name": name, "texts": int(fm.sum()), "distinct": len(fs),
-               "pairs": npF, "N_unicity": n_unicity(K_FOLD), "ratio": ratio,
-               "scored": bool(scored), "dAlt": None}
-        hF = dalt_at(rF, wF)
-        if hF:
-            out["dAlt"] = hF["dAlt"]
-            out["dAlt_note"] = "reported; enters A-5 only if scored"
-        return out
+        l2 = {"ladder": lad_distinct}
+        for K in gA4["L2_cleared_K"]:
+            coreK = set(core_order[:K])
+            rK, wK, _ = cluster_runs(seqs, ones, coreK)
+            fK = wfreq(rK, wK)
+            prK = wpairs(rK, wK)
+            labK, nVK, vrK, vmK, JK = sukhotin_pairs(prK, fK)
+            hK = dalt_at(rK, wK)
+            l2[f"K{K}"] = {"pairs": float(sum(wt for *_, wt in prK)),
+                           "J_sukhotin": JK, "nV": nVK, "V_ratio": vrK,
+                           "Vmass": vmK, "gem_rate": gem_rate(prK),
+                           "hmm_dAlt": hK["dAlt"] if hK else None,
+                           "hmm_purity": hK.get("purity") if hK else None,
+                           "scored": True}
+        l3 = {"ladder": lad_primary, "scored": bool(gA4["L3_cleared_K"])}
+        rP, wP, _ = cluster_runs(pseqs, np.ones(len(pseqs)), core67)
+        hP = dalt_at(rP, wP)
+        l3["K67_report_only"] = {"pairs": lad_primary["67"]["pairs"],
+                                 "hmm_dAlt_NOT_SCORED": hP["dAlt"] if hP else None}
 
-    folds = {"subtype": [], "site": []}
-    for sub in ["B", "I", "C"]:
-        folds["subtype"].append(fold_leg(tab[tab["_sub"] == sub], f"TAB:{sub}"))
-    site_counts = tab["Find_Spot"].value_counts()
-    top2 = [s for s in site_counts.index[:2]]
-    folds["site"].append(fold_leg(tab[tab["Find_Spot"] == top2[0]], f"site:{top2[0]}"))
-    folds["site"].append(fold_leg(tab[tab["Find_Spot"] == top2[1]], f"site:{top2[1]}"))
-    folds["site"].append(fold_leg(tab[~tab["Find_Spot"].isin(top2)], "site:rest"))
-    scored_folds = [f for g in folds.values() for f in g if f["scored"]]
-    fold_signs = [np.sign(f["dAlt"]) for f in scored_folds if f["dAlt"] is not None]
-    a5_evaluable = len(fold_signs) > 0
-    a5_agree = a5_evaluable and all(s == fold_signs[0] for s in fold_signs)
-    log(f"[L4] scored folds={[f['name'] for f in scored_folds]} signs={fold_signs}")
+        def fold_leg(df_slice, name):
+            fs, fm = cluster_table(df_slice)
+            if not fs:
+                return {"name": name, "texts": 0, "pairs": 0.0, "ratio": 0.0,
+                        "scored": False, "dAlt": None}
+            rF, wF, _ = cluster_runs(fs, fm, core26)
+            prF = wpairs(rF, wF)
+            npF = float(sum(wt for *_, wt in prF))
+            ratio = npF / n_unicity(K_FOLD)
+            scored = ratio >= 1.5
+            out = {"name": name, "texts": int(fm.sum()), "distinct": len(fs),
+                   "pairs": npF, "N_unicity": n_unicity(K_FOLD), "ratio": ratio,
+                   "scored": bool(scored), "dAlt": None}
+            hF = dalt_at(rF, wF)
+            if hF:
+                out["dAlt"] = hF["dAlt"]
+                out["dAlt_note"] = "reported; enters A-5 only if scored"
+            return out
 
-    # ----------------------------------------------------------- nulls X5
-    log("[nulls] J draws ...")
-    rng_master = np.random.default_rng([SEED, 9])
-    null_J = {k: [] for k in ["N1", "N2", "N3", "N4"]}
+        folds = {"subtype": [], "site": []}
+        for sub in ["B", "I", "C"]:
+            folds["subtype"].append(fold_leg(tab[tab["_sub"] == sub], f"TAB:{sub}"))
+        site_counts = tab["Find_Spot"].value_counts()
+        top2 = [s for s in site_counts.index[:2]]
+        folds["site"].append(fold_leg(tab[tab["Find_Spot"] == top2[0]],
+                                      f"site:{top2[0]}"))
+        folds["site"].append(fold_leg(tab[tab["Find_Spot"] == top2[1]],
+                                      f"site:{top2[1]}"))
+        folds["site"].append(fold_leg(tab[~tab["Find_Spot"].isin(top2)], "site:rest"))
+        scored_folds = [f for gp in folds.values() for f in gp if f["scored"]]
+        fold_signs = [float(np.sign(f["dAlt"])) for f in scored_folds
+                      if f["dAlt"] is not None]
+        a5_evaluable = len(fold_signs) > 0
+        a5_agree = a5_evaluable and all(s == fold_signs[0] for s in fold_signs)
+        log(f"[L4] scored folds={[f['name'] for f in scored_folds]} "
+            f"signs={fold_signs}")
+
+        legs = {
+            "sukhotin": {"nV": nV, "V_ratio": V_ratio, "Vmass": Vmass,
+                         "J_sukhotin": J_suk},
+            "gem67": gem67,
+            "sa": {k: v for k, v in sa.items() if not k.startswith("_")},
+            "hmm": {k: v for k, v in hmm.items() if not k.startswith("_")},
+            "stab_summary": stab_summary,
+            "per_sign": per_sign,
+            "t7_40": t7_40, "t7_26": t7_26,
+            "dalt_sens": {"K40": h40["dAlt"] if h40 else None,
+                          "K26": h26["dAlt"] if h26 else None,
+                          "TAB_internal_core67": h_ti["dAlt"] if h_ti else None,
+                          "TAB_internal_pairs": float(sum(wt for *_, wt in pr_ti)),
+                          "TAB_internal_J": J_ti},
+            "l2": l2, "l3": l3, "folds": folds,
+            "scored_fold_names": [f["name"] for f in scored_folds],
+            "fold_signs": fold_signs,
+            "a5_evaluable": bool(a5_evaluable),
+            "a5_agree": bool(a5_agree),
+        }
+        cache.save("legs", legs)
+    else:
+        log("[legs] loaded from cache")
+
+    # -------------------------------------------------- PHASE 3: J nulls
     pairs_unit67 = expand_int(pr67)          # pooled multiset for N4
-    for r in range(N_JNULL):
-        rg = np.random.default_rng([SEED, 10, r])
-        for nm, fn in [("N1", lambda: null_n1(runs67, w67, fr67, rg)),
-                       ("N2", lambda: null_n2(runs67, w67, rg)),
-                       ("N3", lambda: null_n3(runs67, w67, rg))]:
-            nr, nw = fn()
-            npr = wpairs(nr, nw)
-            nf = wfreq(nr, nw)
-            _, _, _, _, Jn = sukhotin_pairs(npr, nf)
-            null_J[nm].append(Jn)
-        rw = rewire_pairs(pairs_unit67, rg)
-        _, _, _, _, Jn4 = sukhotin_pairs(rw, fr67)
-        null_J["N4"].append(Jn4)
-        if (r + 1) % 50 == 0:
-            log(f"[nulls] J draw {r + 1}/{N_JNULL}")
+    nj = cache.load("null_J") or {"done": 0, "N1": [], "N2": [], "N3": [], "N4": []}
+    try:
+        for r in range(nj["done"], N_JNULL):
+            if out_of_time():
+                raise Suspend(f"null_J draw {r}")
+            rg = np.random.default_rng([SEED, 10, r])
+            for nm, fn in [("N1", lambda: null_n1(runs67, w67, fr67, rg)),
+                           ("N2", lambda: null_n2(runs67, w67, rg)),
+                           ("N3", lambda: null_n3(runs67, w67, rg))]:
+                nr, nw = fn()
+                npr = wpairs(nr, nw)
+                nf = wfreq(nr, nw)
+                _, _, _, _, Jn = sukhotin_pairs(npr, nf)
+                nj[nm].append(Jn)
+            rw = rewire_pairs(pairs_unit67, rg)
+            _, _, _, _, Jn4 = sukhotin_pairs(rw, fr67)
+            nj["N4"].append(Jn4)
+            nj["done"] = r + 1
+            if (r + 1) % 20 == 0:
+                cache.save("null_J", nj)
+                log(f"[nulls] J draw {r + 1}/{N_JNULL} ({time.time() - t_start:.0f}s)")
+        cache.save("null_J", nj)
+    except Suspend as s:
+        cache.save("null_J", nj)
+        log(f"[suspend] at {s} after {time.time() - t_start:.0f}s")
+        sys.exit(3)
+    J_suk = legs["sukhotin"]["J_sukhotin"]
     null_J_stats = {}
-    for nm, vals in null_J.items():
+    for nm in ["N1", "N2", "N3", "N4"]:
+        vals = nj[nm]
         mu, sd = float(np.mean(vals)), float(np.std(vals))
         null_J_stats[nm] = {"n": len(vals), "J_mean": mu, "J_sd": sd,
                             "dJ": J_suk - mu,
                             "z": (J_suk - mu) / sd if sd else None}
 
-    log("[nulls] dAlt draws (N2, N4) ...")
-    null_dalt = {"N2": [], "N4": []}
-    for r in range(N_DNULL):
-        rg = np.random.default_rng([SEED, 11, r])
-        nr, nw = null_n2(runs67, w67, rg)
-        ridx = [np.array([tidx67[t] for t in rr]) for rr in nr]
-        h = hmm_fit(ridx, nw, len(types67), nrestart=HMM_RESTARTS)
-        if h:
-            null_dalt["N2"].append(h["dAlt"])
-        rw = rewire_pairs(pairs_unit67, rg)
-        ridx4 = [np.array([tidx67[a], tidx67[b]]) for a, b, _ in rw]
-        h4 = hmm_fit(ridx4, np.ones(len(ridx4)), len(types67),
-                     nrestart=HMM_RESTARTS)
-        if h4:
-            null_dalt["N4"].append(h4["dAlt"])
-        if (r + 1) % 10 == 0:
-            log(f"[nulls] dAlt draw {r + 1}/{N_DNULL} ({time.time() - t0:.0f}s)")
-    null_dalt_stats = {nm: {"n": len(v), "mean": float(np.mean(v)),
-                            "sd": float(np.std(v)), "q975": qtile(v, 97.5),
-                            "q025": qtile(v, 2.5)}
-                       for nm, v in null_dalt.items()}
+    # -------------------------------------------------- PHASE 4: dAlt nulls
+    nd = cache.load("null_dalt") or {"done": 0, "N2": [], "N4": []}
+    try:
+        for r in range(nd["done"], N_DNULL):
+            if out_of_time():
+                raise Suspend(f"null_dalt draw {r}")
+            rg = np.random.default_rng([SEED, 11, r])
+            nr, nw = null_n2(runs67, w67, rg)
+            ridx = [np.array([tidx67[t] for t in rr]) for rr in nr]
+            h = hmm_fit(ridx, nw, len(types67), nrestart=HMM_RESTARTS)
+            if h:
+                nd["N2"].append(h["dAlt"])
+            rw = rewire_pairs(pairs_unit67, rg)
+            ridx4 = [np.array([tidx67[a], tidx67[b]]) for a, b, _ in rw]
+            h4 = hmm_fit(ridx4, np.ones(len(ridx4)), len(types67),
+                         nrestart=HMM_RESTARTS)
+            if h4:
+                nd["N4"].append(h4["dAlt"])
+            nd["done"] = r + 1
+            if (r + 1) % 5 == 0:
+                cache.save("null_dalt", nd)
+            if (r + 1) % 10 == 0:
+                log(f"[nulls] dAlt draw {r + 1}/{N_DNULL} "
+                    f"({time.time() - t_start:.0f}s)")
+        cache.save("null_dalt", nd)
+    except Suspend as s:
+        cache.save("null_dalt", nd)
+        log(f"[suspend] at {s} after {time.time() - t_start:.0f}s")
+        sys.exit(3)
+    null_dalt_stats = {nm: {"n": len(nd[nm]), "mean": float(np.mean(nd[nm])),
+                            "sd": float(np.std(nd[nm])),
+                            "q975": qtile(nd[nm], 97.5), "q025": qtile(nd[nm], 2.5)}
+                       for nm in ["N2", "N4"]}
 
-    # -------------------------------------------- cluster bootstrap (1.1)
-    log(f"[boot] cluster bootstrap dAlt / T7 / J, {N_BOOT} resamples ...")
-    # precompute index arrays
+    # ---------------------------------------- PHASE 5: cluster bootstrap
     run_cid67 = cid67
-    pr40 = [(a, b, wt) for a, b, wt in wpairs(runs40, w40)]
-    # per-pair cluster ids for K=40 strata
     P0_40, P1_40 = [], []
     for r, wt, ci in zip(runs40, w40, cid40):
         if len(r) >= 2:
             P0_40.append((r[0], r[1], ci))
         for i in range(1, len(r) - 1):
             P1_40.append((r[i], r[i + 1], ci))
-    # K=67 pair cluster ids for J bootstrap + freq matrix
     pr67_cid = []
     for r, wt, ci in zip(runs67, w67, cid67):
         for a, b in zip(r, r[1:]):
@@ -1144,50 +1259,62 @@ def main():
     for r, ci in zip(runs67, cid67):
         for t in r:
             Fmat[tidx67[t], ci] += 1
-    fr40_types = sorted(wfreq(runs40, w40))
+    fr40 = wfreq(runs40, w40)
+    fr40_types = sorted(fr40)
     F40mat = np.zeros((len(fr40_types), C))
     ti40 = {t: i for i, t in enumerate(fr40_types)}
     for r, ci in zip(runs40, cid40):
         for t in r:
             F40mat[ti40[t], ci] += 1
 
-    boot_dalt, boot_agree, boot_drop, boot_J = [], [], [], []
-    tb = time.time()
-    for r in range(N_BOOT):
-        rg = np.random.default_rng(SEED + r)          # prereg: seeds 20260729+r
-        counts = np.bincount(rg.integers(0, C, C), minlength=C).astype(float)
-        cw = counts * mults
-        # dAlt
-        keep = cw[run_cid67] > 0
-        ridx = [runs67_idx[i] for i in range(len(runs67_idx)) if keep[i]]
-        rwts = cw[run_cid67][keep]
-        h = hmm_fit(ridx, rwts, len(types67), nrestart=HMM_RESTARTS)
-        if h:
-            boot_dalt.append(h["dAlt"])
-        # J (Sukhotin re-induced on the resample)
-        prb = [(a, b, cw[ci]) for a, b, ci in pr67_cid if cw[ci] > 0]
-        fb = Counter({t: float((Fmat[i] * cw).sum()) for t, i in tidx67.items()})
-        _, _, _, _, Jb = sukhotin_pairs(prb, fb)
-        boot_J.append(Jb)
-        # T7
-        P0b = [(a, b, cw[ci]) for a, b, ci in P0_40 if cw[ci] > 0]
-        P1b = [(a, b, cw[ci]) for a, b, ci in P1_40 if cw[ci] > 0]
-        if P0b and P1b:
-            f40b = Counter({t: float((F40mat[i] * cw).sum()) for t, i in ti40.items()})
-            L0b, *_ = sukhotin_pairs(P0b, f40b)
-            L1b, *_ = sukhotin_pairs(P1b, f40b)
-            u0 = {a for a, b, _ in P0b} | {b for a, b, _ in P0b}
-            u1 = {a for a, b, _ in P1b} | {b for a, b, _ in P1b}
-            common = sorted(u0 & u1)
-            fc = sum(f40b.get(t, 0.0) for t in common) or 1.0
-            match = sum(f40b.get(t, 0.0) for t in common
-                        if L0b.get(t, 0) == L1b.get(t, 0)) / fc
-            boot_agree.append(max(match, 1 - match))
-            boot_drop.append(J_of(P1b, L1b) - J_of(P1b, L0b))
-        if (r + 1) % 100 == 0:
-            el = time.time() - tb
-            log(f"[boot] {r + 1}/{N_BOOT} ({el:.0f}s, ~{el / (r + 1) * (N_BOOT - r - 1):.0f}s left)")
+    bo = cache.load("boot") or {"done": 0, "dalt": [], "agree": [], "drop": [],
+                                "J": []}
+    try:
+        for r in range(bo["done"], N_BOOT):
+            if out_of_time():
+                raise Suspend(f"boot resample {r}")
+            rg = np.random.default_rng(SEED + r)      # prereg: seeds 20260729+r
+            counts = np.bincount(rg.integers(0, C, C), minlength=C).astype(float)
+            cw = counts * mults
+            keep = cw[run_cid67] > 0
+            ridx = [runs67_idx[i] for i in range(len(runs67_idx)) if keep[i]]
+            rwts = cw[run_cid67][keep]
+            h = hmm_fit(ridx, rwts, len(types67), nrestart=HMM_RESTARTS)
+            if h:
+                bo["dalt"].append(h["dAlt"])
+            prb = [(a, b, cw[ci]) for a, b, ci in pr67_cid if cw[ci] > 0]
+            fb = Counter({t: float((Fmat[i] * cw).sum()) for t, i in tidx67.items()})
+            _, _, _, _, Jb = sukhotin_pairs(prb, fb)
+            bo["J"].append(Jb)
+            P0b = [(a, b, cw[ci]) for a, b, ci in P0_40 if cw[ci] > 0]
+            P1b = [(a, b, cw[ci]) for a, b, ci in P1_40 if cw[ci] > 0]
+            if P0b and P1b:
+                f40b = Counter({t: float((F40mat[i] * cw).sum())
+                                for t, i in ti40.items()})
+                L0b, *_ = sukhotin_pairs(P0b, f40b)
+                L1b, *_ = sukhotin_pairs(P1b, f40b)
+                u0 = {a for a, b, _ in P0b} | {b for a, b, _ in P0b}
+                u1 = {a for a, b, _ in P1b} | {b for a, b, _ in P1b}
+                common = sorted(u0 & u1)
+                fc = sum(f40b.get(t, 0.0) for t in common) or 1.0
+                match = sum(f40b.get(t, 0.0) for t in common
+                            if L0b.get(t, 0) == L1b.get(t, 0)) / fc
+                bo["agree"].append(max(match, 1 - match))
+                bo["drop"].append(J_of(P1b, L1b) - J_of(P1b, L0b))
+            bo["done"] = r + 1
+            if (r + 1) % 50 == 0:
+                cache.save("boot", bo)
+            if (r + 1) % 200 == 0:
+                log(f"[boot] {r + 1}/{N_BOOT} ({time.time() - t_start:.0f}s)")
+        cache.save("boot", bo)
+    except Suspend as s:
+        cache.save("boot", bo)
+        log(f"[suspend] at {s} after {time.time() - t_start:.0f}s "
+            f"(boot {bo['done']}/{N_BOOT})")
+        sys.exit(3)
 
+    boot_dalt, boot_agree, boot_drop, boot_J = (bo["dalt"], bo["agree"],
+                                                bo["drop"], bo["J"])
     ci_dalt = {"n": len(boot_dalt), "lo": qtile(boot_dalt, 2.5),
                "hi": qtile(boot_dalt, 97.5), "median": qtile(boot_dalt, 50),
                "frac_positive": float(np.mean(np.asarray(boot_dalt) > 0))
@@ -1206,7 +1333,15 @@ def main():
     x4_drop = ctrl_summary["X4"]["T7_drop"]
     x3_agree = ctrl_summary["X3"]["T7_agree"]
     x3_drop = ctrl_summary["X3"]["T7_drop"]
-    dAlt = hmm["dAlt"]
+    dAlt = legs["hmm"]["dAlt"]
+    t7_40 = legs["t7_40"]
+    sa = legs["sa"]
+    stab_summary = legs["stab_summary"]
+    V_ratio = legs["sukhotin"]["V_ratio"]
+    gem67 = legs["gem67"]
+    fold_signs = legs["fold_signs"]
+    a5_evaluable = legs["a5_evaluable"]
+    a5_agree = legs["a5_agree"]
 
     A1_left = (dAlt > 0 and x4_dalt and dAlt > x4_dalt["q975"]
                and null_dalt_stats["N2"]["q975"] is not None
@@ -1246,8 +1381,8 @@ def main():
                 "thresholds": {"X3_q975": x3_drop["q975"] if x3_drop else None,
                                "X4_q025": x4_drop["q025"] if x4_drop else None}},
         "A-5": {"stat": "fold sign agreement",
-                "observed": {"scored_folds": [f["name"] for f in scored_folds],
-                             "signs": [float(s) for s in fold_signs],
+                "observed": {"scored_folds": legs["scored_fold_names"],
+                             "signs": fold_signs,
                              "evaluable": bool(a5_evaluable)},
                 "left": bool(A5_left)},
         "A-6": {"stat": "V_ratio", "observed": V_ratio,
@@ -1318,11 +1453,11 @@ def main():
     }[verdict]
 
     unicity_statement = (
-        f"At K=67 the pooled TAB stratum provides {lad_pooled[67]['pairs']:.0f} pairs = "
-        f"{lad_pooled[67]['ratio']:.2f}x the alphabet-strength unicity distance "
-        f"({n_unicity(67):.0f} pairs) but only {lad_pooled[67]['ratio_syll']:.2f}x the "
-        f"syllabary-strength distance ({(67 - 1) / D_SYLL:.0f} pairs): this stratum can "
-        f"resolve an alphabet-strength partition only, never a syllabary-strength one."
+        f"at K=67 the pooled TAB stratum provides {lad_pooled['67']['pairs']:.0f} pairs = "
+        f"{lad_pooled['67']['ratio']:.2f}x the alphabet-strength unicity distance "
+        f"({n_unicity(67):.0f} pairs) but only {lad_pooled['67']['ratio_syll']:.2f}x the "
+        f"syllabary-strength distance ({(67 - 1) / D_SYLL:.0f} pairs), so this stratum "
+        f"can resolve an alphabet-strength partition only, never a syllabary-strength one"
     )
 
     result = {
@@ -1343,6 +1478,10 @@ def main():
                 "script named round10_tab_test.py per orchestrator (prereg freeze block "
                 "says round10_tab_phonography.py); JSON mirrored to the prereg path "
                 "reports/round10/A_tab_phonography.json",
+                "executed in resumable checkpointed slices (per-index seeds; "
+                "arithmetically identical to one monolithic run); an earlier "
+                "monolithic attempt was killed by the host at ~67 min with no "
+                "statistics lost or altered",
                 "N4 for the HMM leg: rewired pairs presented as length-2 runs (spec "
                 "defines N4 on pairs only)",
                 "N1/N2/N3 drawn at distinct-sequence level, weight-replicated "
@@ -1374,9 +1513,9 @@ def main():
             "gates": {
                 "G-A1": {"rule": "pooled pairs >= 1.5x N_unicity(K) at primary K",
                          "pass": bool(gA1),
-                         "detail": f"{lad_pooled[67]['pairs']:.0f} >= "
+                         "detail": f"{lad_pooled['67']['pairs']:.0f} >= "
                                    f"{1.5 * n_unicity(67):.0f} "
-                                   f"({lad_pooled[67]['ratio']:.2f}x)"},
+                                   f"({lad_pooled['67']['ratio']:.2f}x)"},
                 "G-A2": {"rule": "primary K = largest of {67,50,40,26} clearing G-A1",
                          "K_primary": k_primary, "pass": bool(gA2)},
                 "G-A3": {"rule": "T7 needs both strata >= 1.5x N_unicity(40)",
@@ -1389,12 +1528,12 @@ def main():
             },
         },
         "L1_pooled": {
-            "K67": {"pairs": lad_pooled[67]["pairs"], "tokens": lad_pooled[67]["tokens"],
+            "K67": {"pairs": lad_pooled["67"]["pairs"],
+                    "tokens": lad_pooled["67"]["tokens"],
                     "types": len(types67),
-                    "sukhotin": {"nV": nV, "V_ratio": V_ratio, "Vmass": Vmass,
-                                 "J_sukhotin": J_suk, "J_ci95_cluster": ci_J},
-                    "sa": {k: v for k, v in sa.items() if not k.startswith("_")},
-                    "hmm": {k: v for k, v in hmm.items() if not k.startswith("_")},
+                    "sukhotin": {**legs["sukhotin"], "J_ci95_cluster": ci_J},
+                    "sa": sa,
+                    "hmm": legs["hmm"],
                     "hmm_dAlt_cluster_ci95": ci_dalt,
                     "gem_rate": gem67,
                     "nulls_J": null_J_stats,
@@ -1402,22 +1541,18 @@ def main():
                     "stability_summary": stab_summary},
             "T7_K40": {**t7_40, "ci95_agree_cluster": ci_agree,
                        "ci95_drop_cluster": ci_drop},
-            "T7_K26_sensitivity": t7_26,
-            "dAlt_sensitivity": {"K40": h40["dAlt"] if h40 else None,
-                                 "K26": h26["dAlt"] if h26 else None,
-                                 "TAB_internal_core67": h_ti["dAlt"] if h_ti else None,
-                                 "TAB_internal_pairs": float(sum(wt for *_, wt in pr_ti)),
-                                 "TAB_internal_J": J_ti},
+            "T7_K26_sensitivity": legs["t7_26"],
+            "dAlt_sensitivity": legs["dalt_sens"],
         },
-        "L2_distinct": l2,
-        "L3_primary": l3,
-        "L4_folds": {"folds": folds,
-                     "scored": [f["name"] for f in scored_folds],
-                     "signs": [float(s) for s in fold_signs],
+        "L2_distinct": legs["l2"],
+        "L3_primary": legs["l3"],
+        "L4_folds": {"folds": legs["folds"],
+                     "scored": legs["scored_fold_names"],
+                     "signs": fold_signs,
                      "evaluable": bool(a5_evaluable),
                      "sign_agreement": bool(a5_agree),
                      "pooled_sign_matches_folds":
-                         bool(fold_signs and np.sign(dAlt) == fold_signs[0])},
+                         bool(fold_signs and float(np.sign(dAlt)) == fold_signs[0])},
         "controls": ctrl_summary,
         "controls_raw": ctrl,
         "control_separation_G_A5": separation,
@@ -1457,7 +1592,7 @@ def main():
                              "this is a statement about separability at threshold, "
                              "never an unconditional claim about the script."),
         },
-        "per_sign": per_sign,
+        "per_sign": legs["per_sign"],
     }
     result["meta"]["runtime_s"] = round(time.time() - t_start, 1)
 
@@ -1530,7 +1665,7 @@ def build_markdown(res):
     A(f"\n### Verdict\n")
     A(f"\n> **{v['outcome']}** — {v['reason']}.\n>\n> {v['statement']}\n")
     A(f"\n**Honesty legs, stated with the verdict (prereg §1.3, §2.1):** "
-      f"{res['power']['unicity_statement']} "
+      f"{res['power']['unicity_statement']}. "
       f"This run re-uses the data behind the round-8 anomaly; it is a power upgrade, "
       f"not an out-of-sample replication — §2.6 fold replication is the only held-out leg.\n")
     A(f"\n### Power gates (evaluated before any statistic)\n")
@@ -1542,14 +1677,14 @@ def build_markdown(res):
     A(f"| G-A4 | dedup legs | L2 clears at K={g['G-A4']['L2_cleared_K']}, L3 clears at K={g['G-A4']['L3_cleared_K']} |")
     A(f"| G-A5 | X3/X4 control separation | struck: {g['G-A5']['struck'] or 'none'} |")
     A(f"\nK-ladder (pooled): " + " · ".join(
-        f"K={K}: {lp[K]['pairs']:.0f} pairs ({lp[K]['ratio']:.2f}×)"
+        f"K={K}: {lp[str(K)]['pairs']:.0f} pairs ({lp[str(K)]['ratio']:.2f}×)"
         for K in [26, 40, 50, 67, 87]) + "\n")
     A(f"\n### Controls re-derived at TAB shape, duplicate-matched (mean [95% interval])\n")
     A("\n| control | T7_agree | T7_drop | hmm_dAlt | J_sukhotin | V_ratio | gem_rate |")
     A("|---|---|---|---|---|---|---|")
     for fam, label in [("X1", "X1 ENGLISH-26"), ("X2_3", "X2 ALPHA-ALLO ×3"),
                        ("X2_7", "X2 ALPHA-ALLO ×7"), ("X3", "X3 CV-SYLL (top-67)"),
-                       ("X4", "X4 SLOT-TEMPLATE (envelope, 27×5)")]:
+                       ("X4", "X4 SLOT-TEMPLATE (envelope, 27 params × reps)")]:
         A(f"| {label} | {ivl(fam, 'T7_agree')} | {ivl(fam, 'T7_drop')} | "
           f"{ivl(fam, 'hmm_dAlt')} | {ivl(fam, 'J_sukhotin')} | "
           f"{ivl(fam, 'V_ratio')} | {ivl(fam, 'gem_rate')} |")
@@ -1619,7 +1754,8 @@ def build_markdown(res):
     A(f"\n### Legs\n")
     A(f"\n- **L1 pooled (primary):** dAlt = {fmt(hm['dAlt'], 4, sign=True)} "
       f"(purity {fmt(hm['purity'], 3)}, logL spread {fmt(hm['logL_spread'], 2)}, "
-      f"{hm['iters']} EM iters, {hm['n_transitions']:.0f} weighted transitions); "
+      f"{hm['iters']} EM iters{' — hit cap, flagged' if hm.get('hit_cap') else ''}, "
+      f"{hm['n_transitions']:.0f} weighted transitions); "
       f"T7 K=40 agree = {fmt(t7['agree'], 3)} "
       f"[{fmt(L1['T7_K40']['ci95_agree_cluster']['lo'], 3)}, "
       f"{fmt(L1['T7_K40']['ci95_agree_cluster']['hi'], 3)}], "
@@ -1642,8 +1778,8 @@ def build_markdown(res):
           f"dAlt = {fmt(l2[k]['hmm_dAlt'], 3, sign=True)}, "
           f"J = {fmt(l2[k]['J_sukhotin'], 4)}, V_ratio = {fmt(l2[k]['V_ratio'], 3)}.")
     A(f"- **L3 primaries:** clears 1.5× at no K "
-      f"(K=67: {res['L3_primary']['ladder'][67]['pairs']:.0f} pairs = "
-      f"{res['L3_primary']['ladder'][67]['ratio']:.2f}×) → NOT SCORED; "
+      f"(K=67: {res['L3_primary']['ladder']['67']['pairs']:.0f} pairs = "
+      f"{res['L3_primary']['ladder']['67']['ratio']:.2f}×) → NOT SCORED; "
       f"descriptive dAlt {fmt(res['L3_primary']['K67_report_only']['hmm_dAlt_NOT_SCORED'], 3, sign=True)} "
       f"reported for transparency only.")
     A(f"\n### Fold replication (§2.6, K=26, gate {n_unicity(26) * 1.5:.0f} pairs)\n")

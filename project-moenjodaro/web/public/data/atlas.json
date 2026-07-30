@@ -6,7 +6,10 @@
 "assumption": "A6",
 "confidence": 70,
 "status": "READ",
-"shape": "two-handled jar (rim ears)"
+"shape": "two-handled jar (rim ears)",
+"graph_role": "CLOSE",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G002",
@@ -15,7 +18,10 @@
 "assumption": "A3",
 "confidence": 85,
 "status": "READ",
-"shape": "2 short strokes"
+"shape": "2 short strokes",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G220",
@@ -24,7 +30,10 @@
 "assumption": "A7",
 "confidence": 65,
 "status": "READ",
-"shape": "plain fish"
+"shape": "plain fish",
+"graph_role": "COMMODITY",
+"graph_prob": 0.912,
+"graph_seed": true
 },
 {
 "sign": "G032",
@@ -33,7 +42,10 @@
 "assumption": "A3",
 "confidence": 80,
 "status": "READ",
-"shape": "2 long strokes"
+"shape": "2 long strokes",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G400",
@@ -42,7 +54,10 @@
 "assumption": "A6",
 "confidence": 60,
 "status": "READ",
-"shape": "E-comb vertical spine 5 teeth"
+"shape": "E-comb vertical spine 5 teeth",
+"graph_role": "CLOSE",
+"graph_prob": 0.945,
+"graph_seed": true
 },
 {
 "sign": "G240",
@@ -51,7 +66,10 @@
 "assumption": "A7",
 "confidence": 60,
 "status": "READ",
-"shape": "crossed fish (X overlay)"
+"shape": "crossed fish (X overlay)",
+"graph_role": "COMMODITY",
+"graph_prob": 0.88,
+"graph_seed": true
 },
 {
 "sign": "G033",
@@ -60,7 +78,10 @@
 "assumption": "A3",
 "confidence": 80,
 "status": "READ",
-"shape": "3 long strokes"
+"shape": "3 long strokes",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G390",
@@ -69,7 +90,10 @@
 "assumption": "A6",
 "confidence": 45,
 "status": "READ",
-"shape": "Y three-branch"
+"shape": "Y three-branch",
+"graph_role": "CLOSE",
+"graph_prob": 0.912,
+"graph_seed": true
 },
 {
 "sign": "G520",
@@ -78,7 +102,10 @@
 "assumption": "A6",
 "confidence": 50,
 "status": "READ",
-"shape": "arrow pointing up"
+"shape": "arrow pointing up",
+"graph_role": "CLOSE",
+"graph_prob": 0.848,
+"graph_seed": true
 },
 {
 "sign": "G820",
@@ -87,7 +114,10 @@
 "assumption": "A8",
 "confidence": 55,
 "status": "READ",
-"shape": "lens w/ 6 spokes"
+"shape": "lens w/ 6 spokes",
+"graph_role": "EMBLEM",
+"graph_prob": 0.981,
+"graph_seed": true
 },
 {
 "sign": "G031",
@@ -96,7 +126,10 @@
 "assumption": "A3",
 "confidence": 80,
 "status": "READ",
-"shape": "1 long stroke"
+"shape": "1 long stroke",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G001",
@@ -105,7 +138,10 @@
 "assumption": "A3",
 "confidence": 85,
 "status": "READ",
-"shape": "1 short stroke between guide dots"
+"shape": "1 short stroke between guide dots",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G741",
@@ -114,7 +150,10 @@
 "assumption": "A6",
 "confidence": 55,
 "status": "READ",
-"shape": "jar w/ interior marks"
+"shape": "jar w/ interior marks",
+"graph_role": "CLOSE",
+"graph_prob": 0.95,
+"graph_seed": true
 },
 {
 "sign": "G861",
@@ -123,7 +162,10 @@
 "assumption": "A8",
 "confidence": 55,
 "status": "READ",
-"shape": "diamond w/ top notch"
+"shape": "diamond w/ top notch",
+"graph_role": "EMBLEM",
+"graph_prob": 0.997,
+"graph_seed": true
 },
 {
 "sign": "G060",
@@ -132,7 +174,10 @@
 "assumption": "A10",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "single curved stroke w/ hook"
+"shape": "single curved stroke w/ hook",
+"graph_role": "LINK",
+"graph_prob": 0.926,
+"graph_seed": true
 },
 {
 "sign": "G235",
@@ -141,7 +186,10 @@
 "assumption": "A7",
 "confidence": 60,
 "status": "READ",
-"shape": "fish under caret/roof"
+"shape": "fish under caret/roof",
+"graph_role": "COMMODITY",
+"graph_prob": 0.842,
+"graph_seed": true
 },
 {
 "sign": "G590",
@@ -150,7 +198,10 @@
 "assumption": "A10",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "square on pole (lollipop)"
+"shape": "square on pole (lollipop)",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.402,
+"graph_seed": false
 },
 {
 "sign": "G705",
@@ -159,7 +210,10 @@
 "assumption": "A7",
 "confidence": 45,
 "status": "READ",
-"shape": "U w/ hanging dot"
+"shape": "U w/ hanging dot",
+"graph_role": "COMMODITY",
+"graph_prob": 0.85,
+"graph_seed": true
 },
 {
 "sign": "G817",
@@ -168,7 +222,10 @@
 "assumption": "A8",
 "confidence": 55,
 "status": "READ",
-"shape": "oval w/ top notch"
+"shape": "oval w/ top notch",
+"graph_role": "EMBLEM",
+"graph_prob": 0.998,
+"graph_seed": true
 },
 {
 "sign": "G233",
@@ -177,7 +234,10 @@
 "assumption": "A7",
 "confidence": 55,
 "status": "READ",
-"shape": "fish with interior slash"
+"shape": "fish with interior slash",
+"graph_role": "COMMODITY",
+"graph_prob": 0.909,
+"graph_seed": true
 },
 {
 "sign": "G090",
@@ -186,7 +246,10 @@
 "assumption": "A9",
 "confidence": 50,
 "status": "READ",
-"shape": "standing man"
+"shape": "standing man",
+"graph_role": "PERSON",
+"graph_prob": 0.93,
+"graph_seed": true
 },
 {
 "sign": "G798",
@@ -195,7 +258,10 @@
 "assumption": "A4",
 "confidence": 45,
 "status": "READ",
-"shape": "two crescents back-to-back"
+"shape": "two crescents back-to-back",
+"graph_role": "NUMERAL",
+"graph_prob": 0.665,
+"graph_seed": false
 },
 {
 "sign": "G415",
@@ -204,7 +270,10 @@
 "assumption": "A7",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "upright rake 5-tooth"
+"shape": "upright rake 5-tooth",
+"graph_role": "NUMERAL",
+"graph_prob": 0.548,
+"graph_seed": false
 },
 {
 "sign": "G003",
@@ -213,7 +282,10 @@
 "assumption": "A3",
 "confidence": 85,
 "status": "READ",
-"shape": "3 short strokes"
+"shape": "3 short strokes",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G920",
@@ -222,7 +294,10 @@
 "assumption": "A8",
 "confidence": 45,
 "status": "READ",
-"shape": "lens on curve"
+"shape": "lens on curve",
+"graph_role": "EMBLEM",
+"graph_prob": 0.995,
+"graph_seed": true
 },
 {
 "sign": "G760",
@@ -231,7 +306,10 @@
 "assumption": "A6",
 "confidence": 45,
 "status": "READ",
-"shape": "jar with pronged handles (trident jar)"
+"shape": "jar with pronged handles (trident jar)",
+"graph_role": "CLOSE",
+"graph_prob": 0.918,
+"graph_seed": true
 },
 {
 "sign": "G176",
@@ -240,7 +318,10 @@
 "assumption": "A10",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "double loop with tail"
+"shape": "double loop with tail",
+"graph_role": "LINK",
+"graph_prob": 0.758,
+"graph_seed": true
 },
 {
 "sign": "G140",
@@ -249,7 +330,10 @@
 "assumption": "A9",
 "confidence": 45,
 "status": "READ",
-"shape": "man holding whisks both hands"
+"shape": "man holding whisks both hands",
+"graph_role": "PERSON",
+"graph_prob": 0.846,
+"graph_seed": true
 },
 {
 "sign": "G700",
@@ -258,7 +342,10 @@
 "assumption": "A6",
 "confidence": 45,
 "status": "READ",
-"shape": "U w/ interior stroke"
+"shape": "U w/ interior stroke",
+"graph_role": "COMMODITY",
+"graph_prob": 0.816,
+"graph_seed": true
 },
 {
 "sign": "G803",
@@ -267,7 +354,10 @@
 "assumption": "A7",
 "confidence": 45,
 "status": "READ",
-"shape": "lens w/ Y vein"
+"shape": "lens w/ Y vein",
+"graph_role": "COMMODITY",
+"graph_prob": 0.805,
+"graph_seed": true
 },
 {
 "sign": "G100",
@@ -276,7 +366,10 @@
 "assumption": "A9",
 "confidence": 45,
 "status": "READ",
-"shape": "man with crook arms (dancer?)"
+"shape": "man with crook arms (dancer?)",
+"graph_role": "PERSON",
+"graph_prob": 0.81,
+"graph_seed": true
 },
 {
 "sign": "G368",
@@ -285,7 +378,10 @@
 "assumption": "A8",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "hatched pennant"
+"shape": "hatched pennant",
+"graph_role": "NUMERAL",
+"graph_prob": 0.609,
+"graph_seed": false
 },
 {
 "sign": "G840",
@@ -294,7 +390,10 @@
 "assumption": "A7",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "two overlapping lenses"
+"shape": "two overlapping lenses",
+"graph_role": "BLOCK-PART",
+"graph_prob": 0.854,
+"graph_seed": true
 },
 {
 "sign": "G550",
@@ -303,7 +402,10 @@
 "assumption": "A8",
 "confidence": 45,
 "status": "READ",
-"shape": "large open bowtie"
+"shape": "large open bowtie",
+"graph_role": "EMBLEM",
+"graph_prob": 0.774,
+"graph_seed": true
 },
 {
 "sign": "G255",
@@ -312,7 +414,10 @@
 "assumption": "A7",
 "confidence": 50,
 "status": "READ",
-"shape": "hatched bird"
+"shape": "hatched bird",
+"graph_role": "COMMODITY",
+"graph_prob": 0.963,
+"graph_seed": true
 },
 {
 "sign": "G806",
@@ -321,7 +426,10 @@
 "assumption": "A7",
 "confidence": 45,
 "status": "READ",
-"shape": "lens w/ branch vein"
+"shape": "lens w/ branch vein",
+"graph_role": "COMMODITY",
+"graph_prob": 0.996,
+"graph_seed": true
 },
 {
 "sign": "G900",
@@ -330,7 +438,10 @@
 "assumption": "A4",
 "confidence": 55,
 "status": "READ",
-"shape": "open crescent )"
+"shape": "open crescent )",
+"graph_role": "NUMERAL",
+"graph_prob": 0.53,
+"graph_seed": false
 },
 {
 "sign": "G231",
@@ -339,7 +450,10 @@
 "assumption": "A7",
 "confidence": 55,
 "status": "READ",
-"shape": "fish with interior vertical stroke"
+"shape": "fish with interior vertical stroke",
+"graph_role": "COMMODITY",
+"graph_prob": 0.858,
+"graph_seed": true
 },
 {
 "sign": "G690",
@@ -348,7 +462,10 @@
 "assumption": "A8",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "plain X"
+"shape": "plain X",
+"graph_role": "BLOCK-PART",
+"graph_prob": 0.802,
+"graph_seed": true
 },
 {
 "sign": "G706",
@@ -357,7 +474,10 @@
 "assumption": "A7",
 "confidence": 45,
 "status": "READ",
-"shape": "U w/ interior loop-stroke"
+"shape": "U w/ interior loop-stroke",
+"graph_role": "COMMODITY",
+"graph_prob": 0.895,
+"graph_seed": true
 },
 {
 "sign": "G692",
@@ -366,7 +486,10 @@
 "assumption": "A8",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "heavy outline X"
+"shape": "heavy outline X",
+"graph_role": "EMBLEM",
+"graph_prob": 0.994,
+"graph_seed": true
 },
 {
 "sign": "G405",
@@ -375,7 +498,10 @@
 "assumption": "A6",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "rake head slanted"
+"shape": "rake head slanted",
+"graph_role": "CLOSE",
+"graph_prob": 0.955,
+"graph_seed": true
 },
 {
 "sign": "G151",
@@ -384,7 +510,10 @@
 "assumption": "A9",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "robed figure w/ leg loops"
+"shape": "robed figure w/ leg loops",
+"graph_role": "PERSON",
+"graph_prob": 0.828,
+"graph_seed": true
 },
 {
 "sign": "G004",
@@ -393,7 +522,10 @@
 "assumption": "A3",
 "confidence": 85,
 "status": "READ",
-"shape": "4 short strokes"
+"shape": "4 short strokes",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G142",
@@ -402,7 +534,10 @@
 "assumption": "A9",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "man + 2 long strokes"
+"shape": "man + 2 long strokes",
+"graph_role": "PERSON",
+"graph_prob": 0.774,
+"graph_seed": true
 },
 {
 "sign": "G407",
@@ -411,7 +546,10 @@
 "assumption": "A6",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "Y-stem rake"
+"shape": "Y-stem rake",
+"graph_role": "CLOSE",
+"graph_prob": 0.959,
+"graph_seed": true
 },
 {
 "sign": "G575",
@@ -420,7 +558,10 @@
 "assumption": "A8",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "arrow under open gable"
+"shape": "arrow under open gable",
+"graph_role": "BLOCK-PART",
+"graph_prob": 0.772,
+"graph_seed": true
 },
 {
 "sign": "G617",
@@ -429,7 +570,10 @@
 "assumption": "A6",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "3x3 grid variant"
+"shape": "3x3 grid variant",
+"graph_role": "CLOSE",
+"graph_prob": 0.902,
+"graph_seed": true
 },
 {
 "sign": "G460",
@@ -438,7 +582,10 @@
 "assumption": "A10",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "triple peaks"
+"shape": "triple peaks",
+"graph_role": "LINK",
+"graph_prob": 0.999,
+"graph_seed": false
 },
 {
 "sign": "G125",
@@ -447,7 +594,10 @@
 "assumption": "A9",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "triangle-head archer figure"
+"shape": "triangle-head archer figure",
+"graph_role": "PERSON",
+"graph_prob": 0.908,
+"graph_seed": true
 },
 {
 "sign": "G061",
@@ -456,7 +606,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "forked-leg stroke (walking legs?)"
+"shape": "forked-leg stroke (walking legs?)",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.268,
+"graph_seed": false
 },
 {
 "sign": "G055",
@@ -465,7 +618,10 @@
 "assumption": "A3",
 "confidence": 60,
 "status": "READ",
-"shape": "3x4 grid of short strokes (12)"
+"shape": "3x4 grid of short strokes (12)",
+"graph_role": "NUMERAL",
+"graph_prob": 0.908,
+"graph_seed": true
 },
 {
 "sign": "G904",
@@ -474,7 +630,10 @@
 "assumption": "A4",
 "confidence": 50,
 "status": "READ",
-"shape": "double crescent ))"
+"shape": "double crescent ))",
+"graph_role": "NUMERAL",
+"graph_prob": 0.659,
+"graph_seed": false
 },
 {
 "sign": "G435",
@@ -483,7 +642,10 @@
 "assumption": "A10",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "lightning hook"
+"shape": "lightning hook",
+"graph_role": "BLOCK-PART",
+"graph_prob": 0.905,
+"graph_seed": true
 },
 {
 "sign": "G892",
@@ -492,7 +654,10 @@
 "assumption": "A4",
 "confidence": 45,
 "status": "READ",
-"shape": "half-moon w/ hatch + fork"
+"shape": "half-moon w/ hatch + fork",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.242,
+"graph_seed": false
 },
 {
 "sign": "G017",
@@ -501,7 +666,10 @@
 "assumption": "A3",
 "confidence": 55,
 "status": "READ",
-"shape": "stacked (4 over 3 or 2x2)"
+"shape": "stacked (4 over 3 or 2x2)",
+"graph_role": "NUMERAL",
+"graph_prob": 0.803,
+"graph_seed": true
 },
 {
 "sign": "G388",
@@ -510,7 +678,10 @@
 "assumption": "A7",
 "confidence": 45,
 "status": "READ",
-"shape": "veined pipal leaf w/ stem"
+"shape": "veined pipal leaf w/ stem",
+"graph_role": "COMMODITY",
+"graph_prob": 0.886,
+"graph_seed": true
 },
 {
 "sign": "G034",
@@ -519,7 +690,10 @@
 "assumption": "A3",
 "confidence": 80,
 "status": "READ",
-"shape": "2 long strokes (narrow variant)"
+"shape": "2 long strokes (narrow variant)",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G717",
@@ -528,7 +702,10 @@
 "assumption": "A10",
 "confidence": 20,
 "status": "PARTIAL",
-"shape": "banded horn"
+"shape": "banded horn",
+"graph_role": "NUMERAL",
+"graph_prob": 0.711,
+"graph_seed": false
 },
 {
 "sign": "G595",
@@ -537,7 +714,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "lined box on pole"
+"shape": "lined box on pole",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.405,
+"graph_seed": false
 },
 {
 "sign": "G832",
@@ -546,7 +726,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "lens w/ 1 interior stroke"
+"shape": "lens w/ 1 interior stroke",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.377,
+"graph_seed": false
 },
 {
 "sign": "G503",
@@ -555,7 +738,10 @@
 "assumption": "A8",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "striped cone"
+"shape": "striped cone",
+"graph_role": "EMBLEM",
+"graph_prob": 0.923,
+"graph_seed": true
 },
 {
 "sign": "G527",
@@ -564,7 +750,10 @@
 "assumption": "A6",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "post + triple-E"
+"shape": "post + triple-E",
+"graph_role": "CLOSE",
+"graph_prob": 0.915,
+"graph_seed": true
 },
 {
 "sign": "G350",
@@ -573,7 +762,10 @@
 "assumption": "A10",
 "confidence": 20,
 "status": "PARTIAL",
-"shape": "trident-tail insect"
+"shape": "trident-tail insect",
+"graph_role": "EMBLEM",
+"graph_prob": 0.576,
+"graph_seed": false
 },
 {
 "sign": "G742",
@@ -582,7 +774,10 @@
 "assumption": "A6",
 "confidence": 50,
 "status": "READ",
-"shape": "jar w/ interior teeth"
+"shape": "jar w/ interior teeth",
+"graph_role": "CLOSE",
+"graph_prob": 0.754,
+"graph_seed": true
 },
 {
 "sign": "G615",
@@ -591,7 +786,10 @@
 "assumption": "A6",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "3x3 grid"
+"shape": "3x3 grid",
+"graph_role": "CLOSE",
+"graph_prob": 0.736,
+"graph_seed": true
 },
 {
 "sign": "G790",
@@ -600,7 +798,10 @@
 "assumption": "A8",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "plain ellipse"
+"shape": "plain ellipse",
+"graph_role": "EMBLEM",
+"graph_prob": 0.773,
+"graph_seed": true
 },
 {
 "sign": "G416",
@@ -609,7 +810,10 @@
 "assumption": "A7",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "double rake crossbar"
+"shape": "double rake crossbar",
+"graph_role": "NUMERAL",
+"graph_prob": 0.53,
+"graph_seed": false
 },
 {
 "sign": "G226",
@@ -618,7 +822,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "fish flanked by stroke pairs"
+"shape": "fish flanked by stroke pairs",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G585",
@@ -627,7 +834,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.335,
+"graph_seed": false
 },
 {
 "sign": "G070",
@@ -636,7 +846,10 @@
 "assumption": "A10",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "4-branch pole (X on stem)"
+"shape": "4-branch pole (X on stem)",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.459,
+"graph_seed": false
 },
 {
 "sign": "G440",
@@ -645,7 +858,10 @@
 "assumption": "A10",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "7-shape hook"
+"shape": "7-shape hook",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.471,
+"graph_seed": false
 },
 {
 "sign": "G455",
@@ -654,7 +870,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "triangle bowtie right"
+"shape": "triangle bowtie right",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.348,
+"graph_seed": false
 },
 {
 "sign": "G154",
@@ -663,7 +882,10 @@
 "assumption": "A9",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "robed figure variant"
+"shape": "robed figure variant",
+"graph_role": "PERSON",
+"graph_prob": 0.791,
+"graph_seed": true
 },
 {
 "sign": "G156",
@@ -672,7 +894,10 @@
 "assumption": "A9",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "robed figure w/ headbar"
+"shape": "robed figure w/ headbar",
+"graph_role": "PERSON",
+"graph_prob": 0.804,
+"graph_seed": true
 },
 {
 "sign": "G632",
@@ -681,7 +906,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "box w/ 4 teeth"
+"shape": "box w/ 4 teeth",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.399,
+"graph_seed": false
 },
 {
 "sign": "G850",
@@ -690,7 +918,10 @@
 "assumption": "A8",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "plain diamond"
+"shape": "plain diamond",
+"graph_role": "EMBLEM",
+"graph_prob": 0.702,
+"graph_seed": false
 },
 {
 "sign": "G013",
@@ -699,7 +930,10 @@
 "assumption": "A3",
 "confidence": 55,
 "status": "READ",
-"shape": "short strokes two rows (2 over 1)"
+"shape": "short strokes two rows (2 over 1)",
+"graph_role": "NUMERAL",
+"graph_prob": 0.853,
+"graph_seed": true
 },
 {
 "sign": "G480",
@@ -708,7 +942,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "plain gable"
+"shape": "plain gable",
+"graph_role": "NUMERAL",
+"graph_prob": 0.782,
+"graph_seed": false
 },
 {
 "sign": "G016",
@@ -717,7 +954,10 @@
 "assumption": "A3",
 "confidence": 55,
 "status": "READ",
-"shape": "stacked (3 over 3)"
+"shape": "stacked (3 over 3)",
+"graph_role": "NUMERAL",
+"graph_prob": 0.79,
+"graph_seed": true
 },
 {
 "sign": "G035",
@@ -726,7 +966,10 @@
 "assumption": "A3",
 "confidence": 80,
 "status": "READ",
-"shape": "6 long strokes"
+"shape": "6 long strokes",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G745",
@@ -735,7 +978,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "jar + E-flag"
+"shape": "jar + E-flag",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.447,
+"graph_seed": false
 },
 {
 "sign": "G165",
@@ -744,7 +990,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "open loop w/ hook"
+"shape": "open loop w/ hook",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.395,
+"graph_seed": false
 },
 {
 "sign": "G005",
@@ -753,7 +1002,10 @@
 "assumption": "A3",
 "confidence": 85,
 "status": "READ",
-"shape": "5 short strokes"
+"shape": "5 short strokes",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G630",
@@ -762,7 +1014,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "box w/ interior teeth"
+"shape": "box w/ interior teeth",
+"graph_role": "EMBLEM",
+"graph_prob": 0.568,
+"graph_seed": false
 },
 {
 "sign": "G495",
@@ -771,7 +1026,10 @@
 "assumption": "A10",
 "confidence": 20,
 "status": "PARTIAL",
-"shape": "hatched tusk/horn"
+"shape": "hatched tusk/horn",
+"graph_role": "EMBLEM",
+"graph_prob": 0.673,
+"graph_seed": false
 },
 {
 "sign": "G923",
@@ -780,7 +1038,10 @@
 "assumption": "A10",
 "confidence": 20,
 "status": "PARTIAL",
-"shape": "curved band"
+"shape": "curved band",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.303,
+"graph_seed": false
 },
 {
 "sign": "G413",
@@ -789,7 +1050,10 @@
 "assumption": "A10",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "budding twig"
+"shape": "budding twig",
+"graph_role": "BLOCK-PART",
+"graph_prob": 0.57,
+"graph_seed": false
 },
 {
 "sign": "G335",
@@ -798,7 +1062,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "M/W crown open"
+"shape": "M/W crown open",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.291,
+"graph_seed": false
 },
 {
 "sign": "G482",
@@ -807,7 +1074,10 @@
 "assumption": "A10",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "double-line gable"
+"shape": "double-line gable",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.391,
+"graph_seed": false
 },
 {
 "sign": "G158",
@@ -816,7 +1086,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "winged robed figure"
+"shape": "winged robed figure",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.442,
+"graph_seed": false
 },
 {
 "sign": "G175",
@@ -825,7 +1098,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "bent hook"
+"shape": "bent hook",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.268,
+"graph_seed": false
 },
 {
 "sign": "G095",
@@ -834,7 +1110,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "man with three-branch head"
+"shape": "man with three-branch head",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.344,
+"graph_seed": false
 },
 {
 "sign": "G384",
@@ -843,7 +1122,10 @@
 "assumption": "A7",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "budded leaf outline"
+"shape": "budded leaf outline",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.336,
+"graph_seed": false
 },
 {
 "sign": "G530",
@@ -852,7 +1134,10 @@
 "assumption": "A10",
 "confidence": 20,
 "status": "PARTIAL",
-"shape": "crossed bowtie"
+"shape": "crossed bowtie",
+"graph_role": "NUMERAL",
+"graph_prob": 0.621,
+"graph_seed": false
 },
 {
 "sign": "G645",
@@ -861,7 +1146,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "X w/ corner dots"
+"shape": "X w/ corner dots",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.497,
+"graph_seed": false
 },
 {
 "sign": "G091",
@@ -870,7 +1158,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "two joined figures"
+"shape": "two joined figures",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.44,
+"graph_seed": false
 },
 {
 "sign": "G621",
@@ -879,7 +1170,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "box with partitions"
+"shape": "box with partitions",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.499,
+"graph_seed": false
 },
 {
 "sign": "G236",
@@ -888,7 +1182,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "fish under caret + flanks"
+"shape": "fish under caret + flanks",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G365",
@@ -897,7 +1194,10 @@
 "assumption": "A8",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "pennant flag"
+"shape": "pennant flag",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.368,
+"graph_seed": false
 },
 {
 "sign": "G374",
@@ -906,7 +1206,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.27,
+"graph_seed": false
 },
 {
 "sign": "G824",
@@ -915,7 +1218,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.763,
+"graph_seed": false
 },
 {
 "sign": "G845",
@@ -924,7 +1230,10 @@
 "assumption": "A7",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "crossed double lens"
+"shape": "crossed double lens",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.274,
+"graph_seed": false
 },
 {
 "sign": "G104",
@@ -933,7 +1242,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "man + chevron legs"
+"shape": "man + chevron legs",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G320",
@@ -942,7 +1254,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "x-legged table"
+"shape": "x-legged table",
+"graph_role": "NUMERAL",
+"graph_prob": 0.643,
+"graph_seed": false
 },
 {
 "sign": "G382",
@@ -951,7 +1266,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.191,
+"graph_seed": false
 },
 {
 "sign": "G555",
@@ -960,7 +1278,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "bowtie + X"
+"shape": "bowtie + X",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.274,
+"graph_seed": false
 },
 {
 "sign": "G679",
@@ -969,7 +1290,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "X under bar frame"
+"shape": "X under bar frame",
+"graph_role": "PERSON",
+"graph_prob": 0.549,
+"graph_seed": false
 },
 {
 "sign": "G354",
@@ -978,7 +1302,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "trident on bar"
+"shape": "trident on bar",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.364,
+"graph_seed": false
 },
 {
 "sign": "G752",
@@ -987,7 +1314,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "jar w/ wheel inside"
+"shape": "jar w/ wheel inside",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.367,
+"graph_seed": false
 },
 {
 "sign": "G906",
@@ -996,7 +1326,10 @@
 "assumption": "A4",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "facing crescents )("
+"shape": "facing crescents )(",
+"graph_role": "NUMERAL",
+"graph_prob": 0.522,
+"graph_seed": false
 },
 {
 "sign": "G921",
@@ -1005,7 +1338,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "small lens on curve"
+"shape": "small lens on curve",
+"graph_role": "EMBLEM",
+"graph_prob": 0.911,
+"graph_seed": true
 },
 {
 "sign": "G297",
@@ -1014,7 +1350,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "3-prong bent claw"
+"shape": "3-prong bent claw",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.306,
+"graph_seed": false
 },
 {
 "sign": "G510",
@@ -1023,7 +1362,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "pole w/ square"
+"shape": "pole w/ square",
+"graph_role": "EMBLEM",
+"graph_prob": 0.999,
+"graph_seed": false
 },
 {
 "sign": "G831",
@@ -1032,7 +1374,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "lens w/ 3 slashes"
+"shape": "lens w/ 3 slashes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.389,
+"graph_seed": false
 },
 {
 "sign": "G838",
@@ -1041,7 +1386,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "lens w/ stem down"
+"shape": "lens w/ stem down",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.415,
+"graph_seed": false
 },
 {
 "sign": "G565",
@@ -1050,7 +1398,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "winged bowtie + claws"
+"shape": "winged bowtie + claws",
+"graph_role": "PERSON",
+"graph_prob": 0.548,
+"graph_seed": false
 },
 {
 "sign": "G636",
@@ -1059,7 +1410,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "capsule w/ strokes"
+"shape": "capsule w/ strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.491,
+"graph_seed": false
 },
 {
 "sign": "G844",
@@ -1068,7 +1422,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "lens pair w/ interior strokes"
+"shape": "lens pair w/ interior strokes",
+"graph_role": "PERSON",
+"graph_prob": 0.5,
+"graph_seed": false
 },
 {
 "sign": "G877",
@@ -1077,7 +1434,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "diamond w/ inner cross"
+"shape": "diamond w/ inner cross",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.399,
+"graph_seed": false
 },
 {
 "sign": "G063",
@@ -1086,7 +1446,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "Y-fork variant"
+"shape": "Y-fork variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.298,
+"graph_seed": false
 },
 {
 "sign": "G130",
@@ -1095,7 +1458,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "man + rake overhead"
+"shape": "man + rake overhead",
+"graph_role": "COMMODITY",
+"graph_prob": 0.636,
+"graph_seed": false
 },
 {
 "sign": "G243",
@@ -1104,7 +1470,10 @@
 "assumption": "A7",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "upright scaled fish"
+"shape": "upright scaled fish",
+"graph_role": "COMMODITY",
+"graph_prob": 0.795,
+"graph_seed": true
 },
 {
 "sign": "G406",
@@ -1113,7 +1482,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "rake variant"
+"shape": "rake variant",
+"graph_role": "NUMERAL",
+"graph_prob": 0.541,
+"graph_seed": false
 },
 {
 "sign": "G500",
@@ -1122,7 +1494,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "split triangle"
+"shape": "split triangle",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.313,
+"graph_seed": false
 },
 {
 "sign": "G625",
@@ -1131,7 +1506,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "plain rectangle"
+"shape": "plain rectangle",
+"graph_role": "EMBLEM",
+"graph_prob": 0.638,
+"graph_seed": false
 },
 {
 "sign": "G065",
@@ -1140,7 +1518,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "hatched bent band + fork"
+"shape": "hatched bent band + fork",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.355,
+"graph_seed": false
 },
 {
 "sign": "G066",
@@ -1149,7 +1530,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G072",
@@ -1158,7 +1542,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "stick figure with round head"
+"shape": "stick figure with round head",
+"graph_role": "LINK",
+"graph_prob": 0.516,
+"graph_seed": false
 },
 {
 "sign": "G171",
@@ -1167,7 +1554,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "pole with two loops"
+"shape": "pole with two loops",
+"graph_role": "EMBLEM",
+"graph_prob": 1.0,
+"graph_seed": false
 },
 {
 "sign": "G190",
@@ -1176,7 +1566,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "circle with radiating legs"
+"shape": "circle with radiating legs",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.407,
+"graph_seed": false
 },
 {
 "sign": "G353",
@@ -1185,7 +1578,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "variant"
+"shape": "variant",
+"graph_role": "EMBLEM",
+"graph_prob": 0.706,
+"graph_seed": false
 },
 {
 "sign": "G515",
@@ -1194,7 +1590,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "NUMERAL",
+"graph_prob": 0.685,
+"graph_seed": false
 },
 {
 "sign": "G519",
@@ -1203,7 +1602,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.389,
+"graph_seed": false
 },
 {
 "sign": "G257",
@@ -1212,7 +1614,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.464,
+"graph_seed": false
 },
 {
 "sign": "G315",
@@ -1221,7 +1626,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "H shape"
+"shape": "H shape",
+"graph_role": "LINK",
+"graph_prob": 0.508,
+"graph_seed": false
 },
 {
 "sign": "G484",
@@ -1230,7 +1638,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "hatched gable strip"
+"shape": "hatched gable strip",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.311,
+"graph_seed": false
 },
 {
 "sign": "G552",
@@ -1239,7 +1650,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "bowtie + wave"
+"shape": "bowtie + wave",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.395,
+"graph_seed": false
 },
 {
 "sign": "G703",
@@ -1248,7 +1662,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "U w/ 4 teeth"
+"shape": "U w/ 4 teeth",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.186,
+"graph_seed": false
 },
 {
 "sign": "G746",
@@ -1257,7 +1674,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "jar + hatch slashes"
+"shape": "jar + hatch slashes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.382,
+"graph_seed": false
 },
 {
 "sign": "G794",
@@ -1266,7 +1686,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "lens w/ X flanks"
+"shape": "lens w/ X flanks",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.303,
+"graph_seed": false
 },
 {
 "sign": "G064",
@@ -1275,7 +1698,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "Y upside fork"
+"shape": "Y upside fork",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.448,
+"graph_seed": false
 },
 {
 "sign": "G097",
@@ -1284,7 +1710,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "man inside post frame"
+"shape": "man inside post frame",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.468,
+"graph_seed": false
 },
 {
 "sign": "G161",
@@ -1293,7 +1722,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "robed figure in frame"
+"shape": "robed figure in frame",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.455,
+"graph_seed": false
 },
 {
 "sign": "G360",
@@ -1302,7 +1734,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "squared arch (pi shape)"
+"shape": "squared arch (pi shape)",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G540",
@@ -1311,7 +1746,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "plain bowtie"
+"shape": "plain bowtie",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.401,
+"graph_seed": false
 },
 {
 "sign": "G554",
@@ -1320,7 +1758,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "bowtie + chevron"
+"shape": "bowtie + chevron",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.339,
+"graph_seed": false
 },
 {
 "sign": "G821",
@@ -1329,7 +1770,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "lens w/ 6 spokes narrow"
+"shape": "lens w/ 6 spokes narrow",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.427,
+"graph_seed": false
 },
 {
 "sign": "G111",
@@ -1338,7 +1782,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "man + U vessel"
+"shape": "man + U vessel",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G222",
@@ -1347,7 +1794,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "fish in brackets"
+"shape": "fish in brackets",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G269",
@@ -1356,7 +1806,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "hatched bird in brackets"
+"shape": "hatched bird in brackets",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G391",
@@ -1365,7 +1818,10 @@
 "assumption": "A15",
 "confidence": 40,
 "status": "NEW-PROPOSAL",
-"shape": "Y w/ caret"
+"shape": "Y w/ caret",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.256,
+"graph_seed": false
 },
 {
 "sign": "G467",
@@ -1374,7 +1830,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "A + dotted slash"
+"shape": "A + dotted slash",
+"graph_role": "COMMODITY",
+"graph_prob": 0.678,
+"graph_seed": false
 },
 {
 "sign": "G605",
@@ -1383,7 +1842,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "measuring rod w/ box"
+"shape": "measuring rod w/ box",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.28,
+"graph_seed": false
 },
 {
 "sign": "G747",
@@ -1392,7 +1854,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "jar banded"
+"shape": "jar banded",
+"graph_role": "EMBLEM",
+"graph_prob": 0.762,
+"graph_seed": false
 },
 {
 "sign": "G853",
@@ -1401,7 +1866,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "hatched diamond w/ rays"
+"shape": "hatched diamond w/ rays",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G093",
@@ -1410,7 +1878,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "man with marked torso"
+"shape": "man with marked torso",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.283,
+"graph_seed": false
 },
 {
 "sign": "G204",
@@ -1419,7 +1890,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "double-circle insect"
+"shape": "double-circle insect",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G241",
@@ -1428,7 +1902,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "crossed fish + flanks"
+"shape": "crossed fish + flanks",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G317",
@@ -1437,7 +1914,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "ladder 3-rung"
+"shape": "ladder 3-rung",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G337",
@@ -1446,7 +1926,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "crown filled"
+"shape": "crown filled",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.42,
+"graph_seed": false
 },
 {
 "sign": "G504",
@@ -1455,7 +1938,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "cone under T"
+"shape": "cone under T",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G511",
@@ -1464,7 +1950,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "boxed grid pole"
+"shape": "boxed grid pole",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G626",
@@ -1473,7 +1962,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "box quartered dotted"
+"shape": "box quartered dotted",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.272,
+"graph_seed": false
 },
 {
 "sign": "G702",
@@ -1482,7 +1974,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "U w/ 3 interior teeth"
+"shape": "U w/ 3 interior teeth",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.283,
+"graph_seed": false
 },
 {
 "sign": "G808",
@@ -1491,7 +1986,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "oval in oval"
+"shape": "oval in oval",
+"graph_role": "EMBLEM",
+"graph_prob": 0.644,
+"graph_seed": false
 },
 {
 "sign": "G880",
@@ -1500,7 +1998,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "diamond w/ wheel center"
+"shape": "diamond w/ wheel center",
+"graph_role": "EMBLEM",
+"graph_prob": 0.665,
+"graph_seed": false
 },
 {
 "sign": "G927",
@@ -1509,7 +2010,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "double wave S"
+"shape": "double wave S",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.428,
+"graph_seed": false
 },
 {
 "sign": "G067",
@@ -1518,7 +2022,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.283,
+"graph_seed": false
 },
 {
 "sign": "G136",
@@ -1527,7 +2034,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "man + comb overhead"
+"shape": "man + comb overhead",
+"graph_role": "CLOSE",
+"graph_prob": 0.699,
+"graph_seed": false
 },
 {
 "sign": "G252",
@@ -1536,7 +2046,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.186,
+"graph_seed": false
 },
 {
 "sign": "G260",
@@ -1545,7 +2058,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "crested bird"
+"shape": "crested bird",
+"graph_role": "EMBLEM",
+"graph_prob": 0.738,
+"graph_seed": false
 },
 {
 "sign": "G423",
@@ -1554,7 +2070,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "fence 3-post"
+"shape": "fence 3-post",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.351,
+"graph_seed": false
 },
 {
 "sign": "G518",
@@ -1563,7 +2082,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G556",
@@ -1572,7 +2094,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "bowtie + spur"
+"shape": "bowtie + spur",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G604",
@@ -1581,7 +2106,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G611",
@@ -1590,7 +2118,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "T hammer"
+"shape": "T hammer",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.41,
+"graph_seed": false
 },
 {
 "sign": "G792",
@@ -1599,7 +2130,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "oval w/ center hole"
+"shape": "oval w/ center hole",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.263,
+"graph_seed": false
 },
 {
 "sign": "G018",
@@ -1608,7 +2142,10 @@
 "assumption": "A3",
 "confidence": 55,
 "status": "READ",
-"shape": "stacked (4 over 4)?"
+"shape": "stacked (4 over 4)?",
+"graph_role": "NUMERAL",
+"graph_prob": 0.829,
+"graph_seed": true
 },
 {
 "sign": "G019",
@@ -1617,7 +2154,10 @@
 "assumption": "A3",
 "confidence": 55,
 "status": "READ",
-"shape": "stacked many (5 over 4)?"
+"shape": "stacked many (5 over 4)?",
+"graph_role": "NUMERAL",
+"graph_prob": 0.829,
+"graph_seed": true
 },
 {
 "sign": "G029",
@@ -1626,7 +2166,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "diagonal chevron strokes <<<"
+"shape": "diagonal chevron strokes <<<",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.371,
+"graph_seed": false
 },
 {
 "sign": "G137",
@@ -1635,7 +2178,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "man + slashes"
+"shape": "man + slashes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G215",
@@ -1644,7 +2190,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "3 stacked circles"
+"shape": "3 stacked circles",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G244",
@@ -1653,7 +2202,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "double-winged creature"
+"shape": "double-winged creature",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.388,
+"graph_seed": false
 },
 {
 "sign": "G267",
@@ -1662,7 +2214,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "bird in brackets"
+"shape": "bird in brackets",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G292",
@@ -1671,7 +2226,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.347,
+"graph_seed": false
 },
 {
 "sign": "G336",
@@ -1680,7 +2238,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "crown hatched"
+"shape": "crown hatched",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.415,
+"graph_seed": false
 },
 {
 "sign": "G346",
@@ -1689,7 +2250,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G370",
@@ -1698,7 +2262,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "pole with dot bead"
+"shape": "pole with dot bead",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G371",
@@ -1707,7 +2274,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "pole with eye bead"
+"shape": "pole with eye bead",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G401",
@@ -1716,7 +2286,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "comb 4-tooth variant"
+"shape": "comb 4-tooth variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.455,
+"graph_seed": false
 },
 {
 "sign": "G545",
@@ -1725,7 +2298,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "small double bowtie"
+"shape": "small double bowtie",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.393,
+"graph_seed": false
 },
 {
 "sign": "G572",
@@ -1734,7 +2310,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.268,
+"graph_seed": false
 },
 {
 "sign": "G697",
@@ -1743,7 +2322,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "plain U"
+"shape": "plain U",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.358,
+"graph_seed": false
 },
 {
 "sign": "G710",
@@ -1752,7 +2334,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "U + interior fork"
+"shape": "U + interior fork",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G772",
@@ -1761,7 +2346,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "pronged jar + comb"
+"shape": "pronged jar + comb",
+"graph_role": "NUMERAL",
+"graph_prob": 0.591,
+"graph_seed": false
 },
 {
 "sign": "G773",
@@ -1770,7 +2358,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "pronged jar + comb variant"
+"shape": "pronged jar + comb variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.397,
+"graph_seed": false
 },
 {
 "sign": "G856",
@@ -1779,7 +2370,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.581,
+"graph_seed": false
 },
 {
 "sign": "G868",
@@ -1788,7 +2382,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.437,
+"graph_seed": false
 },
 {
 "sign": "G905",
@@ -1797,7 +2394,10 @@
 "assumption": "A4",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "crescent pair w/ hook"
+"shape": "crescent pair w/ hook",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.359,
+"graph_seed": false
 },
 {
 "sign": "G924",
@@ -1806,7 +2406,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "ribbed arc"
+"shape": "ribbed arc",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G036",
@@ -1815,7 +2418,10 @@
 "assumption": "A3",
 "confidence": 80,
 "status": "READ",
-"shape": "3 long strokes variant"
+"shape": "3 long strokes variant",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G049",
@@ -1824,7 +2430,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "dots row in ( )"
+"shape": "dots row in ( )",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G098",
@@ -1833,7 +2442,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "man variant"
+"shape": "man variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G150",
@@ -1842,7 +2454,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G160",
@@ -1851,7 +2466,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.411,
+"graph_seed": false
 },
 {
 "sign": "G232",
@@ -1860,7 +2478,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "fish + flanking strokes"
+"shape": "fish + flanking strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G250",
@@ -1869,7 +2490,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "angular figure"
+"shape": "angular figure",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G298",
@@ -1878,7 +2502,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "claw variant"
+"shape": "claw variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G326",
@@ -1887,7 +2514,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G380",
@@ -1896,7 +2526,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G408",
@@ -1905,7 +2538,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "Y-fork wide"
+"shape": "Y-fork wide",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.442,
+"graph_seed": false
 },
 {
 "sign": "G411",
@@ -1914,7 +2550,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "NUMERAL",
+"graph_prob": 0.64,
+"graph_seed": false
 },
 {
 "sign": "G436",
@@ -1923,7 +2562,10 @@
 "assumption": "A10",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "Z-hook"
+"shape": "Z-hook",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.497,
+"graph_seed": false
 },
 {
 "sign": "G442",
@@ -1932,7 +2574,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G456",
@@ -1941,7 +2586,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "boxed pinwheel"
+"shape": "boxed pinwheel",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G468",
@@ -1950,7 +2598,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "A + dots"
+"shape": "A + dots",
+"graph_role": "NUMERAL",
+"graph_prob": 0.597,
+"graph_seed": false
 },
 {
 "sign": "G472",
@@ -1959,7 +2610,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "A + rake"
+"shape": "A + rake",
+"graph_role": "NUMERAL",
+"graph_prob": 0.611,
+"graph_seed": false
 },
 {
 "sign": "G600",
@@ -1968,7 +2622,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G776",
@@ -1977,7 +2634,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "triple-bud pod tall"
+"shape": "triple-bud pod tall",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G804",
@@ -1986,7 +2646,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G812",
@@ -1995,7 +2658,10 @@
 "assumption": "A13",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "oval w/ interior square"
+"shape": "oval w/ interior square",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G825",
@@ -2004,7 +2670,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "netted cone"
+"shape": "netted cone",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G842",
@@ -2013,7 +2682,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "lens pair dotted flanks"
+"shape": "lens pair dotted flanks",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G849",
@@ -2022,7 +2694,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "diamond w/ stem"
+"shape": "diamond w/ stem",
+"graph_role": "EMBLEM",
+"graph_prob": 0.62,
+"graph_seed": false
 },
 {
 "sign": "G879",
@@ -2031,7 +2706,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "diamond hatched"
+"shape": "diamond hatched",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.421,
+"graph_seed": false
 },
 {
 "sign": "G930",
@@ -2040,7 +2718,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "CLOSE",
+"graph_prob": 0.583,
+"graph_seed": false
 },
 {
 "sign": "G007",
@@ -2049,7 +2730,10 @@
 "assumption": "A3",
 "confidence": 85,
 "status": "READ",
-"shape": "7 short strokes (wide)"
+"shape": "7 short strokes (wide)",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G014",
@@ -2058,7 +2742,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "stacked short strokes variant"
+"shape": "stacked short strokes variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G015",
@@ -2067,7 +2754,10 @@
 "assumption": "A3",
 "confidence": 55,
 "status": "READ",
-"shape": "stacked short strokes (3 over 2)"
+"shape": "stacked short strokes (3 over 2)",
+"graph_role": "NUMERAL",
+"graph_prob": 0.829,
+"graph_seed": true
 },
 {
 "sign": "G101",
@@ -2076,7 +2766,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.399,
+"graph_seed": false
 },
 {
 "sign": "G127",
@@ -2085,7 +2778,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G134",
@@ -2094,7 +2790,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G155",
@@ -2103,7 +2802,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.455,
+"graph_seed": false
 },
 {
 "sign": "G159",
@@ -2112,7 +2814,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G167",
@@ -2121,7 +2826,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.431,
+"graph_seed": false
 },
 {
 "sign": "G219",
@@ -2130,7 +2838,10 @@
 "assumption": "A7",
 "confidence": 45,
 "status": "READ",
-"shape": "fish with fins up"
+"shape": "fish with fins up",
+"graph_role": "COMMODITY",
+"graph_prob": 0.754,
+"graph_seed": true
 },
 {
 "sign": "G234",
@@ -2139,7 +2850,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "fish + side strokes"
+"shape": "fish + side strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G263",
@@ -2148,7 +2862,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G272",
@@ -2157,7 +2874,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "crab/scorpion in motion"
+"shape": "crab/scorpion in motion",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G279",
@@ -2166,7 +2886,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G285",
@@ -2175,7 +2898,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.755,
+"graph_seed": false
 },
 {
 "sign": "G300",
@@ -2184,7 +2910,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G302",
@@ -2193,7 +2922,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G322",
@@ -2202,7 +2934,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.652,
+"graph_seed": false
 },
 {
 "sign": "G392",
@@ -2211,7 +2946,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "slim fork"
+"shape": "slim fork",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G420",
@@ -2220,7 +2958,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G426",
@@ -2229,7 +2970,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "sprouts in fence"
+"shape": "sprouts in fence",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.388,
+"graph_seed": false
 },
 {
 "sign": "G490",
@@ -2238,7 +2982,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "sickle"
+"shape": "sickle",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.428,
+"graph_seed": false
 },
 {
 "sign": "G513",
@@ -2247,7 +2994,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.761,
+"graph_seed": false
 },
 {
 "sign": "G521",
@@ -2256,7 +3006,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "trident pole on stand"
+"shape": "trident pole on stand",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G564",
@@ -2265,7 +3018,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "bowtie + comb slashes"
+"shape": "bowtie + comb slashes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G592",
@@ -2274,7 +3030,10 @@
 "assumption": "A16",
 "confidence": 44,
 "status": "NEW-PROPOSAL",
-"shape": "dotted box pole"
+"shape": "dotted box pole",
+"graph_role": "NUMERAL",
+"graph_prob": 0.602,
+"graph_seed": false
 },
 {
 "sign": "G637",
@@ -2283,7 +3042,10 @@
 "assumption": "A13",
 "confidence": 25,
 "status": "PARTIAL",
-"shape": "capsule slashed"
+"shape": "capsule slashed",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.397,
+"graph_seed": false
 },
 {
 "sign": "G698",
@@ -2292,7 +3054,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "narrow U"
+"shape": "narrow U",
+"graph_role": "NUMERAL",
+"graph_prob": 0.64,
+"graph_seed": false
 },
 {
 "sign": "G711",
@@ -2301,7 +3066,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "U + X band"
+"shape": "U + X band",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.301,
+"graph_seed": false
 },
 {
 "sign": "G744",
@@ -2310,7 +3078,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": "jar + slashes left"
+"shape": "jar + slashes left",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G851",
@@ -2319,7 +3090,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.452,
+"graph_seed": false
 },
 {
 "sign": "G871",
@@ -2328,7 +3102,10 @@
 "assumption": "A13",
 "confidence": 30,
 "status": "PARTIAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G006",
@@ -2337,7 +3114,10 @@
 "assumption": "A3",
 "confidence": 85,
 "status": "READ",
-"shape": "6 short strokes"
+"shape": "6 short strokes",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G048",
@@ -2346,7 +3126,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "3 short strokes in ( )"
+"shape": "3 short strokes in ( )",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G073",
@@ -2355,7 +3138,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "figure between brackets"
+"shape": "figure between brackets",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G132",
@@ -2364,7 +3150,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G153",
@@ -2373,7 +3162,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G168",
@@ -2382,7 +3174,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.361,
+"graph_seed": false
 },
 {
 "sign": "G192",
@@ -2391,7 +3186,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G201",
@@ -2400,7 +3198,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "EMBLEM",
+"graph_prob": 0.53,
+"graph_seed": false
 },
 {
 "sign": "G242",
@@ -2409,7 +3210,10 @@
 "assumption": "A7",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "horned fish"
+"shape": "horned fish",
+"graph_role": "COMMODITY",
+"graph_prob": 0.778,
+"graph_seed": true
 },
 {
 "sign": "G264",
@@ -2418,7 +3222,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G278",
@@ -2427,7 +3234,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G308",
@@ -2436,7 +3246,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G318",
@@ -2445,7 +3258,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "table with 5 legs"
+"shape": "table with 5 legs",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.424,
+"graph_seed": false
 },
 {
 "sign": "G319",
@@ -2454,7 +3270,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G328",
@@ -2463,7 +3282,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G347",
@@ -2472,7 +3294,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "dog/goat on legs"
+"shape": "dog/goat on legs",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.27,
+"graph_seed": false
 },
 {
 "sign": "G367",
@@ -2481,7 +3306,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G443",
@@ -2490,7 +3318,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "open bent stroke"
+"shape": "open bent stroke",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.397,
+"graph_seed": false
 },
 {
 "sign": "G491",
@@ -2499,7 +3330,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "banded sickle"
+"shape": "banded sickle",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G492",
@@ -2508,7 +3342,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G502",
@@ -2517,7 +3354,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G517",
@@ -2526,7 +3366,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G543",
@@ -2535,7 +3378,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "bowtie filled"
+"shape": "bowtie filled",
+"graph_role": "NUMERAL",
+"graph_prob": 0.516,
+"graph_seed": false
 },
 {
 "sign": "G561",
@@ -2544,7 +3390,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G597",
@@ -2553,7 +3402,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "banded box pole"
+"shape": "banded box pole",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.341,
+"graph_seed": false
 },
 {
 "sign": "G622",
@@ -2562,7 +3414,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G634",
@@ -2571,7 +3426,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G681",
@@ -2580,7 +3438,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "arrowhead sprouting"
+"shape": "arrowhead sprouting",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.452,
+"graph_seed": false
 },
 {
 "sign": "G716",
@@ -2589,7 +3450,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G791",
@@ -2598,7 +3462,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "circle"
+"shape": "circle",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G807",
@@ -2607,7 +3474,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G828",
@@ -2616,7 +3486,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "berry w/ lashes"
+"shape": "berry w/ lashes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G834",
@@ -2625,7 +3498,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G870",
@@ -2634,7 +3510,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G922",
@@ -2643,7 +3522,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G931",
@@ -2652,7 +3534,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G012",
@@ -2661,7 +3546,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G045",
@@ -2670,7 +3558,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G046",
@@ -2679,7 +3570,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G056",
@@ -2688,7 +3582,10 @@
 "assumption": "A3",
 "confidence": 50,
 "status": "READ",
-"shape": "3x4 grid variant"
+"shape": "3x4 grid variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G080",
@@ -2697,7 +3594,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "X saltire"
+"shape": "X saltire",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G081",
@@ -2706,7 +3606,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G094",
@@ -2715,7 +3618,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "man in frame"
+"shape": "man in frame",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G096",
@@ -2724,7 +3630,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G103",
@@ -2733,7 +3642,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G105",
@@ -2742,7 +3654,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "man variant"
+"shape": "man variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G110",
@@ -2751,7 +3666,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G128",
@@ -2760,7 +3678,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G139",
@@ -2769,7 +3690,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G145",
@@ -2778,7 +3702,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G146",
@@ -2787,7 +3714,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G193",
@@ -2796,7 +3726,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.428,
+"graph_seed": false
 },
 {
 "sign": "G202",
@@ -2805,7 +3738,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G216",
@@ -2814,7 +3750,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "4 stacked circles"
+"shape": "4 stacked circles",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G221",
@@ -2823,7 +3762,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G227",
@@ -2832,7 +3774,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G268",
@@ -2841,7 +3786,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G281",
@@ -2850,7 +3798,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "strokes + hatched pod"
+"shape": "strokes + hatched pod",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G286",
@@ -2859,7 +3810,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G291",
@@ -2868,7 +3822,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G296",
@@ -2877,7 +3834,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G301",
@@ -2886,7 +3846,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G310",
@@ -2895,7 +3858,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "NUMERAL",
+"graph_prob": 0.544,
+"graph_seed": false
 },
 {
 "sign": "G352",
@@ -2904,7 +3870,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "variant"
+"shape": "variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G361",
@@ -2913,7 +3882,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G362",
@@ -2922,7 +3894,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G381",
@@ -2931,7 +3906,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G421",
@@ -2940,7 +3918,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "fenced crop row"
+"shape": "fenced crop row",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.432,
+"graph_seed": false
 },
 {
 "sign": "G425",
@@ -2949,7 +3930,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G452",
@@ -2958,7 +3942,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G501",
@@ -2967,7 +3954,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "triangle w/ bar"
+"shape": "triangle w/ bar",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G531",
@@ -2976,7 +3966,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G541",
@@ -2985,7 +3978,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G544",
@@ -2994,7 +3990,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "double bowtie"
+"shape": "double bowtie",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G547",
@@ -3003,7 +4002,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G551",
@@ -3012,7 +4014,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G596",
@@ -3021,7 +4026,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G603",
@@ -3030,7 +4038,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G639",
@@ -3039,7 +4050,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.428,
+"graph_seed": false
 },
 {
 "sign": "G688",
@@ -3048,7 +4062,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G704",
@@ -3057,7 +4074,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "U w/ dot-stroke"
+"shape": "U w/ dot-stroke",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G712",
@@ -3066,7 +4086,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "U + curl"
+"shape": "U + curl",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G748",
@@ -3075,7 +4098,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G762",
@@ -3084,7 +4110,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G785",
@@ -3093,7 +4122,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": "3-leaf sprig"
+"shape": "3-leaf sprig",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G797",
@@ -3102,7 +4134,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G805",
@@ -3111,7 +4146,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G823",
@@ -3120,7 +4158,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G852",
@@ -3129,7 +4170,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G893",
@@ -3138,7 +4182,10 @@
 "assumption": "A4",
 "confidence": 40,
 "status": "PARTIAL",
-"shape": "half-moon w/ slash"
+"shape": "half-moon w/ slash",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G898",
@@ -3147,7 +4194,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G903",
@@ -3156,7 +4206,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G910",
@@ -3165,7 +4218,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G928",
@@ -3174,7 +4230,10 @@
 "assumption": "A15",
 "confidence": 30,
 "status": "NEW-PROPOSAL",
-"shape": ""
+"shape": "",
+"graph_role": "NUMERAL",
+"graph_prob": 0.593,
+"graph_seed": false
 },
 {
 "sign": "G028",
@@ -3183,7 +4242,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "4 diagonal strokes"
+"shape": "4 diagonal strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G041",
@@ -3192,7 +4254,10 @@
 "assumption": "A3",
 "confidence": 80,
 "status": "READ",
-"shape": "3 long strokes variant"
+"shape": "3 long strokes variant",
+"graph_role": "NUMERAL",
+"graph_prob": 1.0,
+"graph_seed": true
 },
 {
 "sign": "G042",
@@ -3201,7 +4266,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "strokes + bracket + curve"
+"shape": "strokes + bracket + curve",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G044",
@@ -3210,7 +4278,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "3 hatched diagonals"
+"shape": "3 hatched diagonals",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G062",
@@ -3219,7 +4290,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "Y-fork"
+"shape": "Y-fork",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G075",
@@ -3228,7 +4302,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G092",
@@ -3237,7 +4314,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "trident-headed pole"
+"shape": "trident-headed pole",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G099",
@@ -3246,7 +4326,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "naturalistic person"
+"shape": "naturalistic person",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G113",
@@ -3255,7 +4338,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G115",
@@ -3264,7 +4350,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G117",
@@ -3273,7 +4362,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "man + oval"
+"shape": "man + oval",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G118",
@@ -3282,7 +4374,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "man + two wheels"
+"shape": "man + two wheels",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G121",
@@ -3291,7 +4386,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G133",
@@ -3300,7 +4398,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G135",
@@ -3309,7 +4410,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G148",
@@ -3318,7 +4422,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G200",
@@ -3327,7 +4434,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "figure-eight"
+"shape": "figure-eight",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G205",
@@ -3336,7 +4446,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "scorpion"
+"shape": "scorpion",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G217",
@@ -3345,7 +4458,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G223",
@@ -3354,7 +4470,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G229",
@@ -3363,7 +4482,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G251",
@@ -3372,7 +4494,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G277",
@@ -3381,7 +4506,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G287",
@@ -3390,7 +4518,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G294",
@@ -3399,7 +4530,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G299",
@@ -3408,7 +4542,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "claw variant"
+"shape": "claw variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G303",
@@ -3417,7 +4554,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G307",
@@ -3426,7 +4566,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G311",
@@ -3435,7 +4578,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G316",
@@ -3444,7 +4590,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G321",
@@ -3453,7 +4602,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "table slashed"
+"shape": "table slashed",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G323",
@@ -3462,7 +4614,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G324",
@@ -3471,7 +4626,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G342",
@@ -3480,7 +4638,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G343",
@@ -3489,7 +4650,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G345",
@@ -3498,7 +4662,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "horned ram"
+"shape": "horned ram",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G348",
@@ -3507,7 +4674,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G351",
@@ -3516,7 +4686,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G373",
@@ -3525,7 +4698,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G417",
@@ -3534,7 +4710,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "crossed comb"
+"shape": "crossed comb",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G418",
@@ -3543,7 +4722,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G422",
@@ -3552,7 +4734,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "crop w/ hooks"
+"shape": "crop w/ hooks",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G441",
@@ -3561,7 +4746,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G444",
@@ -3570,7 +4758,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G445",
@@ -3579,7 +4770,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G450",
@@ -3588,7 +4782,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "zigzag wave"
+"shape": "zigzag wave",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G454",
@@ -3597,7 +4794,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G470",
@@ -3606,7 +4806,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "A + comb"
+"shape": "A + comb",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G479",
@@ -3615,7 +4818,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G512",
@@ -3624,7 +4830,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G526",
@@ -3633,7 +4842,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "post + double-E"
+"shape": "post + double-E",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G532",
@@ -3642,7 +4854,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G533",
@@ -3651,7 +4866,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "bowtie + slash rays"
+"shape": "bowtie + slash rays",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G560",
@@ -3660,7 +4878,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G570",
@@ -3669,7 +4890,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G586",
@@ -3678,7 +4902,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G602",
@@ -3687,7 +4914,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G610",
@@ -3696,7 +4926,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G627",
@@ -3705,7 +4938,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G628",
@@ -3714,7 +4950,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G638",
@@ -3723,7 +4962,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G680",
@@ -3732,7 +4974,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G683",
@@ -3741,7 +4986,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "X w/ oval ends"
+"shape": "X w/ oval ends",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G685",
@@ -3750,7 +4998,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G689",
@@ -3759,7 +5010,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G709",
@@ -3768,7 +5022,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G715",
@@ -3777,7 +5034,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G719",
@@ -3786,7 +5046,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G721",
@@ -3795,7 +5058,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G727",
@@ -3804,7 +5070,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G728",
@@ -3813,7 +5082,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G732",
@@ -3822,7 +5094,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G733",
@@ -3831,7 +5106,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G735",
@@ -3840,7 +5118,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G749",
@@ -3849,7 +5130,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "jar + insect legs + lens"
+"shape": "jar + insect legs + lens",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G750",
@@ -3858,7 +5142,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G766",
@@ -3867,7 +5154,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G767",
@@ -3876,7 +5166,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "pronged jar tilted pair"
+"shape": "pronged jar tilted pair",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G786",
@@ -3885,7 +5178,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "3-bud stem comb"
+"shape": "3-bud stem comb",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G795",
@@ -3894,7 +5190,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G810",
@@ -3903,7 +5202,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G813",
@@ -3912,7 +5214,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G814",
@@ -3921,7 +5226,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G816",
@@ -3930,7 +5238,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G837",
@@ -3939,7 +5250,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G839",
@@ -3948,7 +5262,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G843",
@@ -3957,7 +5274,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G854",
@@ -3966,7 +5286,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G860",
@@ -3975,7 +5298,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G865",
@@ -3984,7 +5310,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G869",
@@ -3993,7 +5322,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G872",
@@ -4002,7 +5334,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G890",
@@ -4011,7 +5346,10 @@
 "assumption": "A4",
 "confidence": 45,
 "status": "READ",
-"shape": "D half-moon"
+"shape": "D half-moon",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.37,
+"graph_seed": false
 },
 {
 "sign": "G891",
@@ -4020,7 +5358,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G899",
@@ -4029,7 +5370,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G901",
@@ -4038,7 +5382,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G908",
@@ -4047,7 +5394,10 @@
 "assumption": "A4",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "quadruple crescents"
+"shape": "quadruple crescents",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G909",
@@ -4056,7 +5406,10 @@
 "assumption": "A4",
 "confidence": 35,
 "status": "PARTIAL",
-"shape": "3 stacked crescents vertical"
+"shape": "3 stacked crescents vertical",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G940",
@@ -4065,7 +5418,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "two fish + curl in brackets"
+"shape": "two fish + curl in brackets",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G950",
@@ -4074,7 +5430,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G956",
@@ -4083,7 +5442,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G025",
@@ -4092,7 +5454,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "diagonal stroke group"
+"shape": "diagonal stroke group",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G026",
@@ -4101,7 +5466,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "diagonal dots"
+"shape": "diagonal dots",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G027",
@@ -4110,7 +5478,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "5 scattered short strokes"
+"shape": "5 scattered short strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G039",
@@ -4119,7 +5490,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "3 long strokes variant"
+"shape": "3 long strokes variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G047",
@@ -4128,7 +5502,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G050",
@@ -4137,7 +5514,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "6 long strokes in ( )"
+"shape": "6 long strokes in ( )",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G058",
@@ -4146,7 +5526,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "1 long stroke variant"
+"shape": "1 long stroke variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G069",
@@ -4155,7 +5538,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "3-branch pole"
+"shape": "3-branch pole",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G071",
@@ -4164,7 +5550,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "cross-branch pole"
+"shape": "cross-branch pole",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G082",
@@ -4173,7 +5562,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G083",
@@ -4182,7 +5574,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G084",
@@ -4191,7 +5586,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G085",
@@ -4200,7 +5598,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G102",
@@ -4209,7 +5610,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G107",
@@ -4218,7 +5622,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G112",
@@ -4227,7 +5634,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G119",
@@ -4236,7 +5646,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G122",
@@ -4245,7 +5658,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G123",
@@ -4254,7 +5670,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G126",
@@ -4263,7 +5682,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G129",
@@ -4272,7 +5694,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G131",
@@ -4281,7 +5706,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G138",
@@ -4290,7 +5718,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G143",
@@ -4299,7 +5730,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G144",
@@ -4308,7 +5742,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G157",
@@ -4317,7 +5754,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G166",
@@ -4326,7 +5766,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G170",
@@ -4335,7 +5778,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G172",
@@ -4344,7 +5790,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G173",
@@ -4353,7 +5802,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G179",
@@ -4362,7 +5814,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G191",
@@ -4371,7 +5826,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G194",
@@ -4380,7 +5838,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G195",
@@ -4389,7 +5850,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G203",
@@ -4398,7 +5862,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G206",
@@ -4407,7 +5874,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G207",
@@ -4416,7 +5886,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G208",
@@ -4425,7 +5898,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G224",
@@ -4434,7 +5910,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G225",
@@ -4443,7 +5922,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G228",
@@ -4452,7 +5934,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G230",
@@ -4461,7 +5946,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G253",
@@ -4470,7 +5958,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G256",
@@ -4479,7 +5970,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G261",
@@ -4488,7 +5982,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G262",
@@ -4497,7 +5994,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G265",
@@ -4506,7 +6006,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G266",
@@ -4515,7 +6018,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G270",
@@ -4524,7 +6030,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "walking bird in brackets"
+"shape": "walking bird in brackets",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G271",
@@ -4533,7 +6042,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G275",
@@ -4542,7 +6054,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G280",
@@ -4551,7 +6066,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G290",
@@ -4560,7 +6078,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G293",
@@ -4569,7 +6090,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G295",
@@ -4578,7 +6102,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G305",
@@ -4587,7 +6114,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G306",
@@ -4596,7 +6126,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G309",
@@ -4605,7 +6138,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "claw + hook"
+"shape": "claw + hook",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G325",
@@ -4614,7 +6150,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G329",
@@ -4623,7 +6162,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G330",
@@ -4632,7 +6174,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G340",
@@ -4641,7 +6186,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G344",
@@ -4650,7 +6198,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G363",
@@ -4659,7 +6210,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G375",
@@ -4668,7 +6222,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G376",
@@ -4677,7 +6234,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G383",
@@ -4686,7 +6246,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G386",
@@ -4695,7 +6258,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G389",
@@ -4704,7 +6270,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "Y 3-twig"
+"shape": "Y 3-twig",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G393",
@@ -4713,7 +6282,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G394",
@@ -4722,7 +6294,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G409",
@@ -4731,7 +6306,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "flag-twig"
+"shape": "flag-twig",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G410",
@@ -4740,7 +6318,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "twig slashes"
+"shape": "twig slashes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G412",
@@ -4749,7 +6330,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G424",
@@ -4758,7 +6342,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G428",
@@ -4767,7 +6354,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G429",
@@ -4776,7 +6366,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G458",
@@ -4785,7 +6378,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G462",
@@ -4794,7 +6390,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G465",
@@ -4803,7 +6402,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "A shape"
+"shape": "A shape",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G466",
@@ -4812,7 +6414,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G471",
@@ -4821,7 +6426,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "A + strokes"
+"shape": "A + strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G474",
@@ -4830,7 +6438,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G475",
@@ -4839,7 +6450,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G481",
@@ -4848,7 +6462,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G483",
@@ -4857,7 +6474,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G493",
@@ -4866,7 +6486,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G494",
@@ -4875,7 +6498,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G505",
@@ -4884,7 +6510,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "cone under bar-frame"
+"shape": "cone under bar-frame",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G514",
@@ -4893,7 +6522,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G525",
@@ -4902,7 +6534,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "post + E flag"
+"shape": "post + E flag",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G528",
@@ -4911,7 +6546,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "L-square + bar"
+"shape": "L-square + bar",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G534",
@@ -4920,7 +6558,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G535",
@@ -4929,7 +6570,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "bowtie + hook"
+"shape": "bowtie + hook",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G542",
@@ -4938,7 +6582,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "bowtie w/ stroke"
+"shape": "bowtie w/ stroke",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G546",
@@ -4947,7 +6594,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G562",
@@ -4956,7 +6606,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G563",
@@ -4965,7 +6618,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "narrow bowtie framed"
+"shape": "narrow bowtie framed",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G571",
@@ -4974,7 +6630,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G573",
@@ -4983,7 +6642,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G577",
@@ -4992,7 +6654,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G578",
@@ -5001,7 +6666,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G579",
@@ -5010,7 +6678,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G593",
@@ -5019,7 +6690,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G599",
@@ -5028,7 +6702,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G601",
@@ -5037,7 +6714,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G606",
@@ -5046,7 +6726,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G620",
@@ -5055,7 +6738,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G623",
@@ -5064,7 +6750,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "box w/ U inside"
+"shape": "box w/ U inside",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G629",
@@ -5073,7 +6762,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "box combed"
+"shape": "box combed",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G631",
@@ -5082,7 +6774,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G633",
@@ -5091,7 +6786,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G635",
@@ -5100,7 +6798,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G640",
@@ -5109,7 +6810,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G642",
@@ -5118,7 +6822,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G646",
@@ -5127,7 +6834,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G647",
@@ -5136,7 +6846,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G678",
@@ -5145,7 +6858,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G682",
@@ -5154,7 +6870,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G684",
@@ -5163,7 +6882,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G686",
@@ -5172,7 +6894,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G687",
@@ -5181,7 +6906,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G693",
@@ -5190,7 +6918,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G708",
@@ -5199,7 +6930,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G713",
@@ -5208,7 +6942,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G714",
@@ -5217,7 +6954,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G720",
@@ -5226,7 +6966,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G723",
@@ -5235,7 +6978,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G725",
@@ -5244,7 +6990,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G729",
@@ -5253,7 +7002,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G734",
@@ -5262,7 +7014,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G743",
@@ -5271,7 +7026,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G761",
@@ -5280,7 +7038,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G763",
@@ -5289,7 +7050,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G764",
@@ -5298,7 +7062,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G765",
@@ -5307,7 +7074,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "pronged jar + interior strokes"
+"shape": "pronged jar + interior strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G768",
@@ -5316,7 +7086,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G770",
@@ -5325,7 +7098,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G775",
@@ -5334,7 +7110,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "triple-bud pod"
+"shape": "triple-bud pod",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G778",
@@ -5343,7 +7122,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "horns + lens arrows"
+"shape": "horns + lens arrows",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G780",
@@ -5352,7 +7134,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "plain paired horns"
+"shape": "plain paired horns",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G782",
@@ -5361,7 +7146,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G784",
@@ -5370,7 +7158,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G793",
@@ -5379,7 +7170,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G796",
@@ -5388,7 +7182,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G801",
@@ -5397,7 +7194,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G809",
@@ -5406,7 +7206,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G811",
@@ -5415,7 +7218,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G818",
@@ -5424,7 +7230,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G822",
@@ -5433,7 +7242,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G830",
@@ -5442,7 +7254,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G833",
@@ -5451,7 +7266,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G836",
@@ -5460,7 +7278,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G841",
@@ -5469,7 +7290,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G855",
@@ -5478,7 +7302,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G858",
@@ -5487,7 +7314,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G859",
@@ -5496,7 +7326,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G862",
@@ -5505,7 +7338,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G863",
@@ -5514,7 +7350,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G864",
@@ -5523,7 +7362,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G866",
@@ -5532,7 +7374,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G874",
@@ -5541,7 +7386,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G875",
@@ -5550,7 +7398,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G878",
@@ -5559,7 +7410,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G894",
@@ -5568,7 +7422,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G895",
@@ -5577,7 +7434,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G896",
@@ -5586,7 +7446,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "ribbed half-moon"
+"shape": "ribbed half-moon",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G897",
@@ -5595,7 +7458,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "banded half-moon"
+"shape": "banded half-moon",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G902",
@@ -5604,7 +7470,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G907",
@@ -5613,7 +7482,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G912",
@@ -5622,7 +7494,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G914",
@@ -5631,7 +7506,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G918",
@@ -5640,7 +7518,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G925",
@@ -5649,7 +7530,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G932",
@@ -5658,7 +7542,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G933",
@@ -5667,7 +7554,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G942",
@@ -5676,7 +7566,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G944",
@@ -5685,7 +7578,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "fish + table + strokes"
+"shape": "fish + table + strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G945",
@@ -5694,7 +7590,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G946",
@@ -5703,7 +7602,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G947",
@@ -5712,7 +7614,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G952",
@@ -5721,7 +7626,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "bird in egg"
+"shape": "bird in egg",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G953",
@@ -5730,7 +7638,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G958",
@@ -5739,7 +7650,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.403,
+"graph_seed": false
 },
 {
 "sign": "G037",
@@ -5748,7 +7662,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "5 long strokes"
+"shape": "5 long strokes",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G051",
@@ -5757,7 +7674,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "strokes under box lid"
+"shape": "strokes under box lid",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G057",
@@ -5766,7 +7686,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "grid in brackets"
+"shape": "grid in brackets",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G059",
@@ -5775,7 +7698,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G106",
@@ -5784,7 +7710,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G116",
@@ -5793,7 +7722,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G141",
@@ -5802,7 +7734,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G147",
@@ -5811,7 +7746,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G152",
@@ -5820,7 +7758,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G169",
@@ -5829,7 +7770,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G177",
@@ -5838,7 +7782,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G178",
@@ -5847,7 +7794,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G180",
@@ -5856,7 +7806,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G209",
@@ -5865,7 +7818,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G237",
@@ -5874,7 +7830,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G276",
@@ -5883,7 +7842,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G304",
@@ -5892,7 +7854,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G327",
@@ -5901,7 +7866,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G338",
@@ -5910,7 +7878,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G341",
@@ -5919,7 +7890,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "hatched quadruped (goat)"
+"shape": "hatched quadruped (goat)",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G372",
@@ -5928,7 +7902,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G385",
@@ -5937,7 +7914,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G387",
@@ -5946,7 +7926,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G402",
@@ -5955,7 +7938,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G404",
@@ -5964,7 +7950,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G427",
@@ -5973,7 +7962,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G430",
@@ -5982,7 +7974,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G451",
@@ -5991,7 +7986,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G457",
@@ -6000,7 +7998,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G461",
@@ -6009,7 +8010,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G469",
@@ -6018,7 +8022,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G473",
@@ -6027,7 +8034,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G506",
@@ -6036,7 +8046,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G516",
@@ -6045,7 +8058,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G576",
@@ -6054,7 +8070,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G591",
@@ -6063,7 +8082,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G694",
@@ -6072,7 +8094,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G699",
@@ -6081,7 +8106,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G707",
@@ -6090,7 +8118,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G718",
@@ -6099,7 +8130,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G731",
@@ -6108,7 +8142,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G736",
@@ -6117,7 +8154,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G751",
@@ -6126,7 +8166,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G753",
@@ -6135,7 +8178,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G777",
@@ -6144,7 +8190,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "paired horns w/ curl"
+"shape": "paired horns w/ curl",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G781",
@@ -6153,7 +8202,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "horns variant"
+"shape": "horns variant",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G783",
@@ -6162,7 +8214,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "horns + 3 buds"
+"shape": "horns + 3 buds",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G799",
@@ -6171,7 +8226,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G815",
@@ -6180,7 +8238,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G826",
@@ -6189,7 +8250,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G827",
@@ -6198,7 +8262,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G829",
@@ -6207,7 +8274,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G835",
@@ -6216,7 +8286,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G873",
@@ -6225,7 +8298,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G876",
@@ -6234,7 +8310,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G911",
@@ -6243,7 +8322,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G919",
@@ -6252,7 +8334,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G926",
@@ -6261,7 +8346,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G943",
@@ -6270,7 +8358,10 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": ""
+"shape": "",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 },
 {
 "sign": "G951",
@@ -6279,6 +8370,9 @@
 "assumption": "A15",
 "confidence": 20,
 "status": "UNDECIPHERED",
-"shape": "figure w/ headdress"
+"shape": "figure w/ headdress",
+"graph_role": "UNRESOLVED",
+"graph_prob": 0.0,
+"graph_seed": false
 }
 ]

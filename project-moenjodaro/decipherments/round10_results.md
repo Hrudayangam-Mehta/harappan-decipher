@@ -164,3 +164,142 @@ leg (flagged **circular** w.r.t. §3.4 additivity): pre-close group-sum enrichme
 - **Conditionality:** all of the above holds under a Dravidian-type substrate; the appellative
   outcome is a statement about a value distribution and Proto-Dravidian numeral+human-classifier
   formation type, nothing more.
+
+---
+
+## TEST C — dual membership (B6/B7) on the paradigm-linked signs
+
+**Runner:** `scripts/round10_dual_test.py` · run 2026-07-29 · seed 20260729 · runtime 2,127 s
+**JSON:** `data/derived/sequence_stats/round10_dual.json` (copy at
+`reports/round10/C_dual_membership.json`).
+
+**Question (§4, ROADMAP §B.4):** do the 45 signs linked by frame alternation carry **one**
+membership each (morphographic paradigms → graph of cliques) or **two cross-cutting** memberships
+(rows × columns of a syllabic grid → partially observed rook's graph)?
+
+### C.0 Verdict
+
+> **OUTCOME: NOT SCORED (underpowered at the observed sparsity).** Gate G-C1 failed on the
+> primary graph G2 *and* on the pre-registered G-C2 fallback G1f, so per §0.1 rule 3 the Harappan
+> test statistics were **never computed** — power first: a failed gate means the observed value
+> does not get read. Neither GRID nor SINGLE-MEMBERSHIP was declared; **F5 stays untriggered**.
+> Posterior multipliers: identity (1, 1, 1, 1) — the project posterior is unchanged at
+> mixed 0.50 / linguistic 0.25 / ID 0.20 / emblems 0.05. This is the outcome §4.6 pre-registered
+> as most likely, and it is the **direct quantitative confirmation of
+> `phonotactic_predictions.md` §8.5** ("the rook's-graph test is underpowered on this corpus, and
+> that is a result") and of the boundary theorem in `THE_DECIPHERMENT.md` §II.2. All statements
+> conditional on a Dravidian-type substrate.
+
+### C.1 Object under test — reproduction check
+
+Round-7 extraction reproduced exactly (working corpus, reading order, DECOMP applied, 1,859
+unique texts of length ≥3; frames = (length, position, left-context, right-context)):
+**G2 = 45 nodes / 54 edges** at ≥2 shared frames — mean degree 2.40, max degree 9, 9 nodes of
+degree ≥4, 6 of degree ≥6, components 35+2+2+2+2+2 — matching the §0.2 census cell for cell.
+Node set **identical** to the union of `paradigm_classes.csv` members (the only permitted use of
+that file; its class counts/sizes are union-find artefacts per §4.1 and were cited nowhere).
+Raw ≥1-frame graph G1: 179 nodes / 673 edges (sensitivity only, never scored).
+
+### C.2 Gate G-C1 on G2 (primary leg) — FAILED
+
+Controls per §4.5, 200 replicates each, identical extraction + estimation pipeline (SA 20
+restarts × 12,000 iters, seeds 20260729+r, T₀ calibrated to 0.8 acceptance), both tuned into the
+binding 45±10-node / 54±15-edge band:
+
+- **C-GRID** (signs really are cells of the pre-registered 5-column × 13-row grid; F = 97 frame
+  templates, within-class spread β = 0.58): mean 42.1 nodes / 53.1 edges — **sparsity-matched**.
+- **C-MORPH** (single-membership classes at the observed component profile 35+2+2+2+2+2; F = 87,
+  β = 0.25): mean 37.8 nodes / 59.9 edges — **sparsity-matched**.
+
+| statistic | C-GRID 95% interval | C-MORPH 95% interval | separated? |
+|---|---|---|---|
+| `ΔMDL` (headline) | [−51.1, +138.7] | [−89.6, +99.1] | **no — overlap** |
+| `frac_2comp` | [0.000, 0.376] | [0.000, 0.182] | **no — overlap** |
+| `open_triple_rate` | [0.600, 0.904] | [0.649, 0.920] | **no — overlap (and inverted)** |
+| `grid_cover` | [1.000, 1.000] | [1.000, 1.000] | degenerate |
+
+The `grid_cover` row is the whole story in one number: **at 54 edges the annealed rows×columns
+model covers 100% of edges on every replicate of both generators** — including graphs generated
+with no grid structure whatsoever. A statistic that is perfect on the negative control separates
+nothing. G-C1 requires non-overlapping 95% intervals on `ΔMDL` plus one of
+`frac_2comp`/`open_triple_rate`; every row overlaps → **fail**.
+
+### C.3 Gate G-C2 fallback G1f — FAILED
+
+G1f re-derived per §4.2: ≥1 shared frame, edge-level filtered against the re-derived token-bag
+null (B = 199 permutations, per-pair p-values, BH-FDR 0.05) → **555 of 673 raw pairs kept, 177
+nodes** (FDR threshold p ≤ 0.04). Controls re-tuned at G1f sparsity (tolerance ±20%: nodes ±35,
+edges ±111 — a documented implementation choice; the pre-registration fixes bands only for G2),
+identical FDR-in-the-loop extraction:
+
+- **C-GRID cannot be sparsity-matched, structurally.** Even the strongest pre-registered profile
+  (6 columns × 16 rows = 96 cells) with the within-class spread forced to its floor (β = 0.05)
+  saturates at ≈ 114 nodes (mean 113.6, 95% interval [105, 122]) against the required 177 ± 35.
+  A 4–6-vowel × 12–16-consonant grid **cannot emit a 177-node alternation graph**. Invalid per
+  §4.5 ("a control failing sparsity matching is invalid").
+- **C-MORPH** matched nodes (mean 164.3) but overshot edges (mean 784.6 vs 555 ± 111) — also
+  out of band.
+- Independently: where intervals *did* separate (`ΔMDL`: C-MORPH [6,873, 10,097] **above**
+  C-GRID [3,916, 5,654]; `open_triple_rate` [0.708, 0.780] vs [0.621, 0.702] — likewise
+  inverted), the separation runs **opposite** to the direction decision table §4.7 presupposes
+  (C-GRID above C-MORPH). The runner therefore implements G-C1 direction-aware (documented in
+  script + JSON): a wrong-direction separation is non-diagnostic. This addition is strictly
+  conservative — it can only turn a would-be pass into NOT SCORED, never the reverse — and it is
+  moot here because the sparsity requirement already fails on both controls.
+
+G1 (raw) may never be scored (§4.2). No scoring graph exists → **NOT SCORED**.
+
+### C.4 Decision table §4.7, quoted verbatim — no row scored
+
+Per §0.1 rule 3 the observed Harappan values were not computed once the gates failed.
+
+| # | statistic | GRID (syllabic) | SINGLE-MEMBERSHIP (morphographic) | observed |
+|---|---|---|---|---|
+| C-1 | `ΔMDL` | > q97.5(C-MORPH) | < q2.5(C-GRID) | *not computed — gate failed* |
+| C-2 | `frac_2comp` | ≥ q2.5(C-GRID) | ≤ q97.5(C-MORPH) | *not computed — gate failed* |
+| C-3 | `open_triple_rate` | ≥ q2.5(C-GRID) | ≤ q97.5(C-MORPH) | *not computed — gate failed* |
+| C-4 | `grid_cover` − `single_fit` (slot-matched) | > q97.5(N-rewire) **and** > q97.5(C-MORPH) | ≤ q97.5(C-MORPH) | *not computed — gate failed* |
+| C-5 | `max_intersection` | ≤ 1 | > 1 | *not computed — gate failed* |
+| C-6 | realised size profile | one group ≈ 5 (4–6), one ≈ 12–16 | no bifurcation | *not computed — gate failed* |
+| C-7 | `nbhd_components` mean | ≥ q2.5(C-GRID) | ≤ q97.5(C-MORPH) | *not computed — gate failed* |
+
+Implementation note (disclosed): the slot-match target for `single_fit` is the fitted grid's
+*realized* within-row/column pair-slot count, which equals the pre-registration's
+`r·C(c,2) + c·C(r,2)` exactly when the grid is complete with ≤1 sign per cell (the intended
+G2 regime) and generalizes it fairly when n ≠ r·c (the G1f regime, where the literal formula
+would have handicapped the single-membership comparator). Recorded per-replicate in the JSON.
+
+### C.5 The §4.6 power arithmetic, now measured rather than presumed
+
+| requirement | value |
+|---|---|
+| edges in a complete K₅□K₁₂ / K₅□K₁₃ / K₅□K₁₆ | 450 / 520 / 760 |
+| observed (G2) | **54** — 7–12% of required edge mass |
+| nodes of degree ≥4 (any local resolution at all) | **9** |
+| grid-model edge coverage on the **negative** control at G2 sparsity | **100%** |
+| max nodes any pre-registered grid profile can emit (G1f leg, β at floor) | **≈114** vs 177 observed |
+
+### C.6 Consequences
+
+- **Neither hypothesis died.** This outcome does **not** say the paradigm classes are
+  morphographic, and does **not** say they are a syllabic grid: neither column was scored, and
+  **F5 is not triggered** (the syllabary sub-hypothesis keeps its load-bearing prediction
+  untested, not refuted). Class counts/sizes from `paradigm_classes.csv` were cited as evidence
+  for nothing.
+- **What is now quantified:** at 54 confirmed alternation edges over 45 signs — and even at 555
+  FDR-filtered edges over 177 signs — no statistic in the pre-registered family separates the two
+  hypotheses, because (i) a two-membership grid model is flexible enough to cover *any* graph
+  this sparse, and (ii) no pre-registered grid profile (≤ 96 cells) can even reproduce the node
+  count of the wider alternation graph.
+- **Curation gate:** no change to `approved_findings.json`. `PARADIGM` (weight 0.9) stands as an
+  alternation-structure finding; `TWIN_FRAMES` untouched; no A16 `~class-of[]`, A13 or A15 gloss
+  was used or revived.
+- **The named unlock** is unchanged from `phonotactic_predictions.md` §8.5/row 19: more
+  multi-filler frames — new corpus material, or allograph consolidation that collapses the type
+  inventory — not a cleverer statistic on this data.
+- **Posterior:** identity multipliers (1, 1, 1, 1); combined-round arithmetic per §5 receives
+  the identity vector from Test C.
+- **Conditionality:** underpowering is itself conditional on the Dravidian-type substrate profile
+  (5 vowel qualities × 12–16 consonant series) that fixes the grid sizes under test; the verdict
+  reads "under a Dravidian-type substrate, grid vs single membership is not separable at this
+  corpus's sparsity," never as an unconditional claim about the script.

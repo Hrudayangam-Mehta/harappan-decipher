@@ -1,0 +1,91 @@
+{
+ "_meta": {
+  "purpose": "Operative configuration for the graph pipeline, selected by the graph ratchet (scripts/graph_ratchet.py). graph_refresh.py rebuilds all graph outputs with THIS config.",
+  "session": "2026-07-30T03:12:58Z",
+  "final": true,
+  "n_trials": 40,
+  "kept_trials": [
+   2
+  ],
+  "elapsed_s": 160.5,
+  "eval_protocol": "5x5-fold masked recovery, fold seeds 200+rep (dev seeds were 100+rep; confirmation family 900+rep scored once at the end)",
+  "keep_rule": "mean accuracy +>0.5 pts AND degree-preserving null gap not shrunk",
+  "confirmation_rule": "kept config must not score below baseline on the untouched 900+rep fold family, else revert to baseline"
+ },
+ "confirmation_verdict": "NOT-TRANSFERRED-REVERTED",
+ "config_hash": "961317d7d15d",
+ "config": {
+  "type_mult": {
+   "BOND": 1.0,
+   "PARA": 0.9,
+   "NEXT": 0.4,
+   "FORMULA": 0.4,
+   "CO-TEXT": 0.2,
+   "AT-SITE": 0.1,
+   "ON-OBJECT": 0.1,
+   "IN-CLASS": 0.1,
+   "IN-GROUP": 0.1,
+   "IN-BLOCK": 0.1
+  },
+  "fw_gain": 4.0,
+  "cp_gain": 1.0,
+  "cx_gain": 1.0,
+  "kernel_alpha": 0.5,
+  "prior_alpha": 0.5,
+  "prior_strength": 1.0,
+  "damp": 0.6,
+  "next_min_count": 3,
+  "next_min_pmi": 0.0,
+  "cotext_min_count": 5,
+  "cotext_min_lift": 2.0,
+  "promotion_threshold": 0.85
+ },
+ "score_eval_family_best": {
+  "masked_acc": 0.3859,
+  "masked_std": 0.137,
+  "prior_only": 0.3571,
+  "null_acc": 0.2962,
+  "null_gap": 0.0897
+ },
+ "score_confirm_family_best": {
+  "masked_acc": 0.3771,
+  "masked_std": 0.1132,
+  "prior_only": 0.3718,
+  "null_acc": 0.2912,
+  "null_gap": 0.0859
+ },
+ "score_confirm_family_baseline": {
+  "masked_acc": 0.3882,
+  "masked_std": 0.1023,
+  "prior_only": 0.3718,
+  "null_acc": 0.2962,
+  "null_gap": 0.092
+ },
+ "candidate_config": {
+  "type_mult": {
+   "BOND": 1.0,
+   "PARA": 1.8,
+   "NEXT": 0.4,
+   "FORMULA": 0.4,
+   "CO-TEXT": 0.2,
+   "AT-SITE": 0.1,
+   "ON-OBJECT": 0.1,
+   "IN-CLASS": 0.1,
+   "IN-GROUP": 0.1,
+   "IN-BLOCK": 0.1
+  },
+  "fw_gain": 4.0,
+  "cp_gain": 1.0,
+  "cx_gain": 1.0,
+  "kernel_alpha": 0.5,
+  "prior_alpha": 0.5,
+  "prior_strength": 1.0,
+  "damp": 0.6,
+  "next_min_count": 3,
+  "next_min_pmi": 0.0,
+  "cotext_min_count": 5,
+  "cotext_min_lift": 2.0,
+  "promotion_threshold": 0.85
+ },
+ "candidate_hash": "59f814eac21c"
+}

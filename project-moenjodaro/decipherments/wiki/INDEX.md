@@ -2,7 +2,9 @@
 
 Compiled knowledge graph: 672 nodes, 1332 typed edges (1332 exported). Roles are functional (round-8: non-phonographic leaning).
 
-**Honesty**: 2 previously-unlabeled signs gained *graph-inferred roles* at p>=0.85. Masked-recovery accuracy 38.1% (degree-preserving null 26.7%). These are structural role inferences, not decipherments.
+Rebuilt by `scripts/graph_refresh.py` under ratcheted config `961317d7d15d`.
+
+**Honesty**: 2 previously-unlabeled signs gained *graph-inferred roles* at p>=0.85. Masked-recovery accuracy 38.1% (degree-preserving null 29.3%). These are structural role inferences, not decipherments.
 
 **Worked example (approved)**: the Dholavira board reads as two records headed by the same emblem [[G820]] — the logographic reading passed 3 sub-predictions.
 
@@ -110,3 +112,62 @@ Compiled knowledge graph: 672 nodes, 1332 typed edges (1332 exported). Roles are
 | [[G365]] | BANNER | UNRESOLVED (0.37) | I | 19 |
 | [[G374]] | — | UNRESOLVED (0.27) | I | 19 |
 | [[G824]] | — | EMBLEM (0.76) | I | 19 |
+
+<!-- RATCHET:BEGIN -->
+## RATCHET — graph autoresearch loop
+
+The graph pipeline's own configuration is under the same keep-or-revert loop as
+everything else in this project: `scripts/graph_ratchet.py` (the loop) +
+`scripts/graph_refresh.py` (the auto-update artery).
+
+**The loop.** One session = up to 40 trials or 25 minutes. Each trial proposes
+ONE bounded mutation from a fixed operator menu — edge-type weights, message
+gains (syntagmatic / coupled / context), role-coupling kernel smoothing,
+positional-prior smoothing and strength, damping, NEXT and CO-TEXT admission
+cutoffs (count / PMI / lift), promotion threshold — states its hypothesis, and
+is scored by masked seed-recovery (5 replicates x 5-fold, 20% masked; fold seeds
+200+rep, held apart from the dev-time model-selection seeds 100+rep) plus the
+degree-preserving null gap. **Keep rule:** mean accuracy must improve by more
+than 0.5 pts AND the null gap must not shrink. **Confirmation guard:** a kept
+config must also not score below the baseline on an untouched fold family
+(900+rep), scored once at session end — a gain that exists only on the
+selection folds is fold-noise fit and is reverted.
+
+**Session 2026-07-30 (40 trials, 2.7 min), baseline 38.1% masked recovery:**
+
+- 39/40 mutations reverted by the accuracy rule; trial 15 (NEXT admission count
+  3->4) improved accuracy +0.51 pts but was rejected because it shrank the null
+  gap by 0.84 pts — the guard doing exactly its job.
+- 1 mutation kept on the selection folds: PARA edge weight 0.9->1.8
+  (+0.53 pts, 38.06% -> 38.59%, gap intact). It was then REVERTED by the
+  confirmation guard: on the untouched fold family it scored 37.7% vs the
+  baseline's 38.8%. Verdict: NOT-TRANSFERRED.
+- **Final operative config = the round-9 baseline; final accuracy = 38.1%.**
+  The negative result is the finding: with 71 seeds, the metric's noise floor
+  sits above the 0.5-pt keep threshold, so no single bounded mutation of this
+  config surface yields a transferable gain. This is the memo's §5 point made
+  empirical — the graph-vs-prior delta is ~1.7 signs out of 71, and a config
+  ratchet cannot manufacture signal the evidence does not contain.
+
+**The ledger** (`decipherments/graph_ratchet_ledger.jsonl`, append-only): one
+line per trial — trial id, parent config hash, config hash, mutation,
+hypothesis, score (masked acc, null acc, null gap, prior-only), kept/reverted +
+reason, edge census. Every config is a hash and every mutation names its
+parent: this is the commit-DAG element. The CONFIRMATION record closes each
+session.
+
+**The operative config** (`decipherments/graph_config_best.json`): the single
+file `graph_refresh.py` consumes; the ratchet only ever writes this file and
+the ledger — never the curated inputs, never prereg documents, never the
+held-out set.
+
+**Auto-ingest for future rounds:** when a round adds findings to
+`approved_findings.json` or updates the layer CSVs (bonds, paradigm classes,
+intents, constellations), run ONE command —
+`.venv/Scripts/python.exe scripts/graph_refresh.py` — to rebuild the graph
+JSON, this wiki, and the atlas records under the operative config, with a
+printed node/edge/label diff versus the previous artifacts. Re-running with
+unchanged inputs is a no-op (the idempotence check). After any material change
+to the corpus or layers, a new ratchet session may be run; its verdicts append
+to the same ledger.
+<!-- RATCHET:END -->
