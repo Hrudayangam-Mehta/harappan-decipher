@@ -12,6 +12,7 @@ const LINKS = [
   { href: "/deciphered", label: "Texts Deciphered" },
   { href: "/astral", label: "Astral" },
   { href: "/simulation", label: "Simulation" },
+  { href: "/network", label: "Network" },
   { href: "/novelty", label: "Novelty" },
   { href: "/visualizations", label: "Visualizations" },
   { href: "/hypotheses", label: "Hypotheses" },

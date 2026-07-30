@@ -1,0 +1,906 @@
+{
+ "inferred": {
+  "promotion_p": 0.85,
+  "n_previously_unlabeled": 532,
+  "n_promoted": 2,
+  "rows": [
+   {
+    "sign": "G171",
+    "role": "EMBLEM",
+    "prob": 1.0,
+    "promoted": true,
+    "freq": 13,
+    "pos_profile": "INITIAL",
+    "evidence": [
+     {
+      "ref": "G035",
+      "type": "BOND",
+      "w": 0.65
+     },
+     {
+      "ref": "G035",
+      "type": "NEXT",
+      "w": 0.23
+     },
+     {
+      "ref": "G035",
+      "type": "CO-TEXT",
+      "w": 0.11
+     }
+    ]
+   },
+   {
+    "sign": "G510",
+    "role": "EMBLEM",
+    "prob": 0.999,
+    "promoted": true,
+    "freq": 16,
+    "pos_profile": "INITIAL",
+    "evidence": [
+     {
+      "ref": "G460",
+      "type": "BOND",
+      "w": 0.12
+     },
+     {
+      "ref": "G460",
+      "type": "NEXT",
+      "w": 0.07
+     },
+     {
+      "ref": "G460",
+      "type": "CO-TEXT",
+      "w": 0.03
+     }
+    ]
+   },
+   {
+    "sign": "G480",
+    "role": "NUMERAL",
+    "prob": 0.782,
+    "promoted": false,
+    "freq": 31,
+    "pos_profile": "FLAT",
+    "evidence": [
+     {
+      "ref": "G850",
+      "type": "NEXT",
+      "w": 0.14
+     },
+     {
+      "ref": "OBJ:POT",
+      "type": "ON-OBJECT",
+      "w": 0.1
+     },
+     {
+      "ref": "G001",
+      "type": "NEXT",
+      "w": 0.05
+     }
+    ]
+   },
+   {
+    "sign": "G824",
+    "role": "EMBLEM",
+    "prob": 0.763,
+    "promoted": false,
+    "freq": 19,
+    "pos_profile": "INITIAL",
+    "evidence": [
+     {
+      "ref": "G002",
+      "type": "NEXT",
+      "w": 0.09
+     },
+     {
+      "ref": "G002",
+      "type": "CO-TEXT",
+      "w": 0.02
+     },
+     {
+      "ref": "OBJ:UC",
+      "type": "ON-OBJECT",
+      "w": 0.01
+     }
+    ]
+   },
+   {
+    "sign": "G747",
+    "role": "EMBLEM",
+    "prob": 0.762,
+    "promoted": false,
+    "freq": 10,
+    "pos_profile": "INITIAL",
+    "evidence": [
+     {
+      "ref": "G717",
+      "type": "NEXT",
+      "w": 0.15
+     },
+     {
+      "ref": "G717",
+      "type": "CO-TEXT",
+      "w": 0.07
+     },
+     {
+      "ref": "G001",
+      "type": "CO-TEXT",
+      "w": 0.05
+     }
+    ]
+   },
+   {
+    "sign": "G513",
+    "role": "EMBLEM",
+    "prob": 0.761,
+    "promoted": false,
+    "freq": 5,
+    "pos_profile": "FLAT",
+    "evidence": [
+     {
+      "ref": "G460",
+      "type": "NEXT",
+      "w": 0.07
+     }
+    ]
+   },
+   {
+    "sign": "G285",
+    "role": "EMBLEM",
+    "prob": 0.755,
+    "promoted": false,
+    "freq": 5,
+    "pos_profile": "INITIAL",
+    "evidence": [
+     {
+      "ref": "G002",
+      "type": "NEXT",
+      "w": 0.09
+     }
+    ]
+   },
+   {
+    "sign": "G260",
+    "role": "EMBLEM",
+    "prob": 0.738,
+    "promoted": false,
+    "freq": 8,
+    "pos_profile": "INITIAL",
+    "evidence": [
+     {
+      "ref": "G368",
+      "type": "NEXT",
+      "w": 0.09
+     },
+     {
+      "ref": "G002",
+      "type": "CO-TEXT",
+      "w": 0.03
+     }
+    ]
+   },
+   {
+    "sign": "G353",
+    "role": "EMBLEM",
+    "prob": 0.706,
+    "promoted": false,
+    "freq": 13,
+    "pos_profile": "FLAT",
+    "evidence": [
+     {
+      "ref": "G460",
+      "type": "NEXT",
+      "w": 0.06
+     }
+    ]
+   },
+   {
+    "sign": "G136",
+    "role": "CLOSE",
+    "prob": 0.699,
+    "promoted": false,
+    "freq": 8,
+    "pos_profile": "FINAL",
+    "evidence": [
+     {
+      "ref": "G140",
+      "type": "NEXT",
+      "w": 0.15
+     }
+    ]
+   },
+   {
+    "sign": "G515",
+    "role": "NUMERAL",
+    "prob": 0.685,
+    "promoted": false,
+    "freq": 13,
+    "pos_profile": "FLAT",
+    "evidence": [
+     {
+      "ref": "OBJ:POT",
+      "type": "ON-OBJECT",
+      "w": 0.1
+     },
+     {
+      "ref": "SITE:KALIBANGAN",
+      "type": "AT-SITE",
+      "w": 0.06
+     },
+     {
+      "ref": "G520",
+      "type": "NEXT",
+      "w": 0.04
+     }
+    ]
+   },
+   {
+    "sign": "G467",
+    "role": "COMMODITY",
+    "prob": 0.678,
+    "promoted": false,
+    "freq": 10,
+    "pos_profile": "INITIAL",
+    "evidence": [
+     {
+      "ref": "G806",
+      "type": "NEXT",
+      "w": 0.1
+     },
+     {
+      "ref": "G806",
+      "type": "CO-TEXT",
+      "w": 0.06
+     },
+     {
+      "ref": "G154",
+      "type": "CO-TEXT",
+      "w": 0.01
+     }
+    ]
+   }
+  ]
+ },
+ "anomalies": {
+  "corpus": 3593,
+  "total": 655,
+  "by_violation": {
+   "V1:CLOSE-initial": 212,
+   "V2:EMBLEM-final": 93,
+   "V3:noun-num-order": 381
+  },
+  "rules": {
+   "V1:CLOSE-initial": "a CLOSE operator opens the record (canonical grammar: CLOSE is terminal)",
+   "V2:EMBLEM-final": "an EMBLEM sits in the final slot of a text of length >= 3 (emblems head records)",
+   "V3:noun-num-order": "COMMODITY followed by a NUMERAL that serves no following noun (contradicts the approved 5:1 num-before-noun order)"
+  },
+  "texts": [
+   {
+    "id": "LIPI:2277.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL",
+    "seq": [
+     "G740",
+     "G760",
+     "G440",
+     "G240",
+     "G220",
+     "G002",
+     "G861"
+    ],
+    "role_path": "CLOSE>CLOSE>UNK>COMMODITY>COMMODITY>NUMERAL(2)>EMBLEM",
+    "gloss": "RECEIVED/DUE . RECEIVED-BY-AUTHORITY? . (hook) . FISH₂(crossed) . FISH₁ . 2₁ . OFFICE-DIAMOND",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "SSC:1500-2000:280",
+    "site": "unknown site",
+    "object": "SP",
+    "seq": [
+     "G740",
+     "G636",
+     "G240",
+     "G001",
+     "G692"
+    ],
+    "role_path": "CLOSE>UNK>COMMODITY>NUMERAL(1)>EMBLEM",
+    "gloss": "RECEIVED/DUE . <G636> . FISH₂(crossed) . 1₁ . OFFICE-X",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "SSC:1500-2000:282",
+    "site": "unknown site",
+    "object": "SP",
+    "seq": [
+     "G740",
+     "G636",
+     "G240",
+     "G001",
+     "G692"
+    ],
+    "role_path": "CLOSE>UNK>COMMODITY>NUMERAL(1)>EMBLEM",
+    "gloss": "RECEIVED/DUE . <G636> . FISH₂(crossed) . 1₁ . OFFICE-X",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:1882.1",
+    "site": "Kalibangan",
+    "object": "SEAL:S",
+    "seq": [
+     "G741",
+     "G530",
+     "G455",
+     "G220",
+     "G001",
+     "G838",
+     "G176",
+     "G100",
+     "G740"
+    ],
+    "role_path": "CLOSE>NUMERAL>UNK>COMMODITY>NUMERAL(1)>UNK>LINK>PERSON>CLOSE",
+    "gloss": "RECEIVED(marked) . (bowtie-x) . <G455> . FISH₁ . 1₁ . <G838> . (bond) . PERSON₂ . RECEIVED/DUE",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:1063.1",
+    "site": "Harappa",
+    "object": "SEAL:S",
+    "seq": [
+     "G617",
+     "G440",
+     "G745",
+     "G176",
+     "G740",
+     "G002",
+     "G231",
+     "G002"
+    ],
+    "role_path": "CLOSE>UNK>UNK>LINK>CLOSE>NUMERAL(2)>COMMODITY>NUMERAL(2)",
+    "gloss": "ALLOTMENT? . (hook) . <G745> . (bond) . RECEIVED/DUE . 2₁ . FISH₅(dotted) . 2₁",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "SSC:2000-2500:324",
+    "site": "unknown site",
+    "object": "UC",
+    "seq": [
+     "G520",
+     "G705",
+     "G033",
+     "G001",
+     "G806",
+     "G001",
+     "G388",
+     "G740"
+    ],
+    "role_path": "CLOSE>COMMODITY>NUMERAL(3)>NUMERAL(1)>COMMODITY>NUMERAL(1)>COMMODITY>CLOSE",
+    "gloss": "ISSUED? . JAR-OF-X₁ . 3₂ . 1₁ . LEAF₂ . 1₁ . PIPAL . RECEIVED/DUE",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:1665.1",
+    "site": "Harappa",
+    "object": "TAB:B",
+    "seq": [
+     "G741",
+     "G530",
+     "G390",
+     "G002",
+     "G803",
+     "G798",
+     "G740"
+    ],
+    "role_path": "CLOSE>NUMERAL>CLOSE>NUMERAL(2)>COMMODITY>NUMERAL>CLOSE",
+    "gloss": "RECEIVED(marked) . (bowtie-x) . CLOSED? . 2₁ . LEAF₁ . PAIRED-TEN? . RECEIVED/DUE",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:1985.1",
+    "site": "Lothal",
+    "object": "SEAL:S",
+    "seq": [
+     "G390",
+     "G060",
+     "G233",
+     "G550",
+     "G527",
+     "G001",
+     "G353"
+    ],
+    "role_path": "CLOSE>LINK>COMMODITY>EMBLEM>CLOSE>NUMERAL(1)>EMBLEM",
+    "gloss": "CLOSED? . (link) . FISH₄(marked) . OFFICE-HOURGLASS . FILED? . 1₁ . <G353:EMBLEM>",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:2431.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL:S",
+    "seq": [
+     "G260",
+     "G368",
+     "G002",
+     "G240",
+     "G002",
+     "G900",
+     "G817"
+    ],
+    "role_path": "EMBLEM>NUMERAL>NUMERAL(2)>COMMODITY>NUMERAL(2)>NUMERAL>EMBLEM",
+    "gloss": "<G260:EMBLEM> . BANNER . 2₁ . FISH₂(crossed) . 2₁ . TEN? . OFFICE-OVAL",
+    "violations": [
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:2480.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL:R",
+    "seq": [
+     "G742",
+     "G806",
+     "G415",
+     "G220",
+     "G717",
+     "G904",
+     "G100"
+    ],
+    "role_path": "CLOSE>COMMODITY>NUMERAL>COMMODITY>NUMERAL>NUMERAL>PERSON",
+    "gloss": "RECEIVED(marked) . LEAF₂ . RAKE-GOOD? . FISH₁ . (horn) . TWENTY? . PERSON₂",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:1139.1",
+    "site": "Harappa",
+    "object": "SEAL:S",
+    "seq": [
+     "G741",
+     "G455",
+     "G220",
+     "G002",
+     "G017",
+     "G390"
+    ],
+    "role_path": "CLOSE>UNK>COMMODITY>NUMERAL(2)>NUMERAL(7)>CLOSE",
+    "gloss": "RECEIVED(marked) . <G455> . FISH₁ . 2₁ . 7ₛ . CLOSED?",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:2360.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL:R",
+    "seq": [
+     "G798",
+     "G415",
+     "G220",
+     "G706",
+     "G033",
+     "G550"
+    ],
+    "role_path": "NUMERAL>NUMERAL>COMMODITY>COMMODITY>NUMERAL(3)>EMBLEM",
+    "gloss": "PAIRED-TEN? . RAKE-GOOD? . FISH₁ . JAR-OF-X₂ . 3₂ . OFFICE-HOURGLASS",
+    "violations": [
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:3412.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL:S",
+    "seq": [
+     "G741",
+     "G031",
+     "G415",
+     "G002",
+     "G220",
+     "G002"
+    ],
+    "role_path": "CLOSE>NUMERAL(1)>NUMERAL>NUMERAL(2)>COMMODITY>NUMERAL(2)",
+    "gloss": "RECEIVED(marked) . 1₂ . RAKE-GOOD? . 2₁ . FISH₁ . 2₁",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "SSC:1-100:75",
+    "site": "unknown site",
+    "object": "2L",
+    "seq": [
+     "G032",
+     "G002",
+     "G220",
+     "G002",
+     "G032",
+     "G817"
+    ],
+    "role_path": "NUMERAL(2)>NUMERAL(2)>COMMODITY>NUMERAL(2)>NUMERAL(2)>EMBLEM",
+    "gloss": "2₂ . 2₁ . FISH₁ . 2₁ . 2₂ . OFFICE-OVAL",
+    "violations": [
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:75.1",
+    "site": "Chanhu-daro",
+    "object": "SEAL:S",
+    "seq": [
+     "G002",
+     "G220",
+     "G002",
+     "G014",
+     "G817"
+    ],
+    "role_path": "NUMERAL(2)>COMMODITY>NUMERAL(2)>UNK>EMBLEM",
+    "gloss": "2₁ . FISH₁ . 2₁ . <G014> . OFFICE-OVAL",
+    "violations": [
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:2721.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL:S",
+    "seq": [
+     "G741",
+     "G836",
+     "G368",
+     "G495",
+     "G861"
+    ],
+    "role_path": "CLOSE>UNK>NUMERAL>EMBLEM>EMBLEM",
+    "gloss": "RECEIVED(marked) . <G836> . BANNER . (tusk) . OFFICE-DIAMOND",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final"
+    ],
+    "open_record": true,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:258.1",
+    "site": "Harappa",
+    "object": "TAB:B",
+    "seq": [
+     "G400",
+     "G520",
+     "G220",
+     "G016"
+    ],
+    "role_path": "CLOSE>CLOSE>COMMODITY>NUMERAL(6)",
+    "gloss": "RECORDED . ISSUED? . FISH₁ . 6ₛ",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:1919.1",
+    "site": "Kalibangan",
+    "object": "MISC",
+    "seq": [
+     "G740",
+     "G165",
+     "G060",
+     "G550"
+    ],
+    "role_path": "CLOSE>UNK>LINK>EMBLEM",
+    "gloss": "RECEIVED/DUE . <G165> . (link) . OFFICE-HOURGLASS",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:2049.1",
+    "site": "Lothal",
+    "object": "SEAL:R",
+    "seq": [
+     "G740",
+     "G175",
+     "G002",
+     "G880"
+    ],
+    "role_path": "CLOSE>UNK>NUMERAL(2)>EMBLEM",
+    "gloss": "RECEIVED/DUE . <G175> . 2₁ . <G880:EMBLEM>",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:3171.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL:S",
+    "seq": [
+     "G243",
+     "G798",
+     "G400",
+     "G790"
+    ],
+    "role_path": "COMMODITY>NUMERAL>CLOSE>EMBLEM",
+    "gloss": "FISH(scaled) . PAIRED-TEN? . RECORDED . OFFICE-RING",
+    "violations": [
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:3434.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL",
+    "seq": [
+     "G220",
+     "G320",
+     "G920",
+     "G550"
+    ],
+    "role_path": "COMMODITY>NUMERAL>EMBLEM>EMBLEM",
+    "gloss": "FISH₁ . <G320:NUMERAL> . OFFICE-CURVE . OFFICE-HOURGLASS",
+    "violations": [
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:3661.1",
+    "site": "Mohenjo-daro",
+    "object": "SEAL:R",
+    "seq": [
+     "G390",
+     "G070",
+     "G220",
+     "G032"
+    ],
+    "role_path": "CLOSE>UNK>COMMODITY>NUMERAL(2)",
+    "gloss": "CLOSED? . POLE-4 . FISH₁ . 2₂",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:3673.1",
+    "site": "Mohenjo-daro",
+    "object": "POT:T:s",
+    "seq": [
+     "G705",
+     "G033",
+     "G032",
+     "G790"
+    ],
+    "role_path": "COMMODITY>NUMERAL(3)>NUMERAL(2)>EMBLEM",
+    "gloss": "JAR-OF-X₁ . 3₂ . 2₂ . OFFICE-RING",
+    "violations": [
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "SSC:3000-3500:442",
+    "site": "unknown site",
+    "object": "SC",
+    "seq": [
+     "G220",
+     "G320",
+     "G920",
+     "G550"
+    ],
+    "role_path": "COMMODITY>NUMERAL>EMBLEM>EMBLEM",
+    "gloss": "FISH₁ . <G320:NUMERAL> . OFFICE-CURVE . OFFICE-HOURGLASS",
+    "violations": [
+     "V2:EMBLEM-final",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "SSC:3500-4000:174",
+    "site": "unknown site",
+    "object": "PP",
+    "seq": [
+     "G390",
+     "G070",
+     "G220",
+     "G032"
+    ],
+    "role_path": "CLOSE>UNK>COMMODITY>NUMERAL(2)",
+    "gloss": "CLOSED? . POLE-4 . FISH₁ . 2₂",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:1563.1",
+    "site": "Harappa",
+    "object": "SEAL:R",
+    "seq": [
+     "G740",
+     "G001",
+     "G353"
+    ],
+    "role_path": "CLOSE>NUMERAL(1)>EMBLEM",
+    "gloss": "RECEIVED/DUE . 1₁ . <G353:EMBLEM>",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "SSC:2500-3000:428",
+    "site": "unknown site",
+    "object": "SS",
+    "seq": [
+     "G405",
+     "G004",
+     "G747"
+    ],
+    "role_path": "CLOSE>NUMERAL(4)>EMBLEM",
+    "gloss": "CLOSED?(rake) . 4₁ . <G747:EMBLEM>",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V2:EMBLEM-final"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "SSC:4000-4500:205",
+    "site": "unknown site",
+    "object": "UC",
+    "seq": [
+     "G520",
+     "G220",
+     "G032"
+    ],
+    "role_path": "CLOSE>COMMODITY>NUMERAL(2)",
+    "gloss": "ISSUED? . FISH₁ . 2₂",
+    "violations": [
+     "V1:CLOSE-initial",
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:1020.1",
+    "site": "Harappa",
+    "object": "SEAL:S",
+    "seq": [
+     "G921",
+     "G690",
+     "G002",
+     "G032",
+     "G220",
+     "G235",
+     "G806",
+     "G003",
+     "G900",
+     "G032",
+     "G590",
+     "G405",
+     "G740"
+    ],
+    "role_path": "EMBLEM>BLOCK>NUMERAL(2)>NUMERAL(2)>COMMODITY>COMMODITY>COMMODITY>NUMERAL(3)>NUMERAL>NUMERAL(2)>UNK>CLOSE>CLOSE",
+    "gloss": "<G921:EMBLEM> . MARK-X . 2₁ . 2₂ . FISH₁ . FISH₃(roofed) . LEAF₂ . 3₁ . TEN? . 2₂ . STANDARD . CLOSED?(rake) . RECEIVED/DUE",
+    "violations": [
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   },
+   {
+    "id": "LIPI:5361.1",
+    "site": "Nausharo",
+    "object": "SEAL:R",
+    "seq": [
+     "G413",
+     "G125",
+     "G350",
+     "G297",
+     "G002",
+     "G798",
+     "G002",
+     "G235",
+     "G002",
+     "G176",
+     "G740",
+     "G063",
+     "G407"
+    ],
+    "role_path": "BLOCK>PERSON>EMBLEM>UNK>NUMERAL(2)>NUMERAL>NUMERAL(2)>COMMODITY>NUMERAL(2)>LINK>CLOSE>UNK>CLOSE",
+    "gloss": "TWIG . ARCHER? . (insect) . <G297> . 2₁ . PAIRED-TEN? . 2₁ . FISH₃(roofed) . 2₁ . (bond) . RECEIVED/DUE . <G063> . CLOSED?(rake)",
+    "violations": [
+     "V3:noun-num-order"
+    ],
+    "open_record": false,
+    "twin_frame": false
+   }
+  ]
+ }
+}
