@@ -1,4 +1,5 @@
 # ROADMAP — How To Learn This Language From Here
+> **STATUS UPDATE 2026-07-30 (binding):** Rounds 9–11 executed items 1/3/4 → all three NOT SCORED at pre-registered power gates (acquisition specs emitted in round10 reports); knowledge graph + v2 machinery implemented; **Rule-5 stop condition TRIGGERED (3 tooling-only rounds)**. The plan below is re-prioritized accordingly: computational items are FROZEN except item 2 (allograph consolidation — it is data-creating, over the 8,722 local photos) and item 5 (anomaly triage — also data-creating). Items 7 (external unlocks: RMRL email, museum digraphic sweep, Dholavira imagery) and 8 (preprint of the defensible core) are now FIRST. No further harness rounds until a domain claim survives.
 **2026-07-09 · Author: Fable (project lead), after full-project review of all 15 site pages, 9 analysis rounds, and the round-9 knowledge graph.**
 
 ## A · Where we actually stand (review verdict)

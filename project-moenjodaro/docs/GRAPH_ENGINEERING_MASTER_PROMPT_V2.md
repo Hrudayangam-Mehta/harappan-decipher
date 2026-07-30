@@ -49,6 +49,13 @@ Traceability contract as v1 (objective→plan→artifact→source→graph path�
 ### Module picker (from the ROL top-10, by expected gain here)
 1. Regression harness + mutation-tested evals · 2. ER-grade alias/allograph consolidation · 3. Masked-restoration metric · 4. Cheap→expensive promotion routing · 5. EIG experiment ranking · 6. Prompt optimizers (gated) · 7. Evidence-differentiated panels · 8. Failure-ledger swarm coordination · 9. Power-ladder design gates · 10. Harness-under-ratchet with hash-pinned holdouts.
 
+### v2.1 AMENDMENTS (2026-07-30, from the implementation loop itself)
+- **A. Expect metrics to fall when contamination is removed — budget for it.** Decontamination dropped our masked recovery 38.1→35.8 and fully-translated 1384→1359. A metric that only ever rises is being gamed; put "honest drops applied" in every round report.
+- **B. Enforce exclusions at GENERATION, not post-hoc scan.** Banned semantics leaked through two generators (translator, atlas) that predated the gate. Every artifact generator imports the gate and strips at write time; the scan is the backstop, not the mechanism.
+- **C. The stop condition must be machine-printed, not remembered.** Ours triggered only because the round ledger computes it. Wire stop conditions into the ledger generator.
+- **D. Self-analysis is a deliverable** (docs/SELF_ANALYSIS.md pattern): the operator writes their own flaw list in first person, separate from agent audits — the failure modes the operator caused are invisible to panels the operator designed.
+- **E. Numbers cited from memory are hearsay.** Any figure not re-derived by a script in the current round is marked (unverified) in prose. Two of ours didn't reproduce.
+
 ### One-line credo
 **From implicit state to explicit state, from volatile memory to durable memory, from estimation to evidence — and from tooling progress to domain progress, counted honestly.**
 
