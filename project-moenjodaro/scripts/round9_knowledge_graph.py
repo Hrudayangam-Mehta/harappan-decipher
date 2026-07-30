@@ -385,42 +385,124 @@ etype_counts = Counter(e["type"] for e in edges)
 print("edges:", dict(etype_counts), f"| concord-conditioned NEXT->CLOSE: {n_concord}, formula: {n_formula}")
 
 # ---------------------------------------------------------------- propagation
+# Role-aware message passing. Design note (dev experiments, scratchpad):
+# naive identity propagation over these edges recovers masked seeds at ~0.25
+# = degree-preserving null, because NEXT/BOND/CO-TEXT are SYNTAGMATIC — they
+# connect signs of DIFFERENT roles (EMBLEM>NUMERAL>COMMODITY>CLOSE). So each
+# edge type carries a ROLE-COUPLING KERNEL estimated from unmasked seed pairs
+# (identity is learned where real, not assumed), messages are passed in log
+# domain as EXCESS BELIEF over each node's positional prior (so uninformative
+# neighbors contribute zero and the prior cannot echo), and a positional-
+# profile prior P(role | INITIAL/MEDIAL/FINAL/FLAT) — also estimated from
+# unmasked seeds only — anchors every sign node.
 TYPE_MULT = {"BOND": 1.0, "PARA": 0.9, "NEXT": 0.4, "FORMULA": 0.4, "CO-TEXT": 0.2,
              "AT-SITE": 0.1, "ON-OBJECT": 0.1, "IN-CLASS": 0.1, "IN-GROUP": 0.1, "IN-BLOCK": 0.1}
 maxw = {t: max(e["weight"] for e in edges if e["type"] == t) for t in etype_counts}
+EPS = 1e-9
+CATS = ["INITIAL", "MEDIAL", "FINAL", "FLAT"]
+SYNTAG = {"NEXT", "FORMULA"}          # directed, transition kernel T
+COUPLED = {"BOND", "PARA", "CO-TEXT"}  # symmetric, learned coupling kernels
+FW_GAIN, CP_GAIN, CX_GAIN = 4.0, 1.0, 1.0  # message gains on top of TYPE_MULT
 
-W = np.zeros((N, N))
-for e in edges:
-    i, j = NID[e["source"]], NID[e["target"]]
-    w = TYPE_MULT[e["type"]] * e["weight"] / maxw[e["type"]]
-    W[i, j] += w
-    W[j, i] += w  # propagate symmetrically
+def _wnorm(e):
+    return TYPE_MULT[e["type"]] * e["weight"] / maxw[e["type"]]
 
-def row_norm(M):
-    d = M.sum(axis=1, keepdims=True)
-    d[d == 0] = 1.0
-    return M / d
+fw_edges = [(NID[e["source"]], NID[e["target"]], _wnorm(e), e) for e in edges
+            if e["type"] in SYNTAG]
+cp_edges = [(NID[e["source"]], NID[e["target"]], _wnorm(e), e) for e in edges
+            if e["type"] in COUPLED]
+cx_edges = [(NID[e["source"]], NID[e["target"]], _wnorm(e), e) for e in edges
+            if e["type"] not in SYNTAG | COUPLED]
+A_cx = np.zeros((N, N))
+for i, j, w, _ in cx_edges:
+    A_cx[i, j] += w
+    A_cx[j, i] += w
 
-def propagate(Wm, seed_role, seed_w, masked=None, eval_set=None, max_iter=300, tol=1e-5):
-    """Soft-clamped label propagation. Returns (F, curve) where curve is
-    per-iteration accuracy on eval_set (masked seeds)."""
-    S = row_norm(Wm)
-    Y = np.zeros((N, len(ROLES)))
+def _norm_rows(C):
+    return C / C.sum(axis=1, keepdims=True)
+
+def estimate_T(seed_role, masked, fw):
+    """Role-transition kernel from raw corpus bigrams between unmasked seeds
+    (Laplace 0.5). In null runs the graph is rewired, not the corpus, so T
+    stays fixed — the null isolates the contribution of graph TOPOLOGY."""
+    C = np.full((R_N, R_N), 0.5)
+    for (a, b), cnt in big.items():
+        if a in seed_role and b in seed_role and not (masked and (a in masked or b in masked)):
+            C[R_IX[seed_role[a]], R_IX[seed_role[b]]] += cnt
+    return _norm_rows(C)
+
+def estimate_K(seed_role, masked, cp):
+    """Per-type symmetric role-coupling kernels from seed pairs on those edges."""
+    K = {}
+    for t in COUPLED:
+        C = np.full((R_N, R_N), 0.5)
+        for i, j, w, e in cp:
+            if e["type"] != t:
+                continue
+            a, b = e["source"], e["target"]
+            if a in seed_role and b in seed_role and not (masked and (a in masked or b in masked)):
+                cnt = e.get("count", 1)
+                C[R_IX[seed_role[a]], R_IX[seed_role[b]]] += cnt
+                C[R_IX[seed_role[b]], R_IX[seed_role[a]]] += cnt
+        K[t] = _norm_rows(C)
+    return K
+
+def estimate_prior(seed_role, masked):
+    """P(role | positional profile category) from unmasked seeds (Laplace 0.5)."""
+    C = np.full((len(CATS), R_N), 0.5)
+    for s, r in seed_role.items():
+        if masked and s in masked:
+            continue
+        C[CATS.index(POSPROF[s]["profile"]), R_IX[r]] += 1
+    C = _norm_rows(C)
+    P0 = np.full((N, R_N), 1.0 / R_N)
+    for s in SIGNS:
+        P0[NID[s]] = C[CATS.index(POSPROF[s]["profile"])]
+    return P0
+
+R_N = len(ROLES)
+
+def propagate(seed_role, seed_w, masked=None, eval_set=None, fw=None, cp=None, Acx=None,
+              identity_kernels=False, use_prior=True, max_iter=60, tol=1e-4, damp=0.6):
+    """Log-domain excess-belief message passing; soft seed clamping.
+    Returns (F, per-iteration masked-recovery curve)."""
+    fw = fw_edges if fw is None else fw
+    cp = cp_edges if cp is None else cp
+    Acx = A_cx if Acx is None else Acx
+    if identity_kernels:  # ablation: the naive 'edges carry same-role' reading
+        T = np.eye(R_N) * 0.9 + np.full((R_N, R_N), 0.1 / R_N)
+        K = {t: T.copy() for t in COUPLED}
+    else:
+        T = estimate_T(seed_role, masked, fw)
+        K = estimate_K(seed_role, masked, cp)
+    P0 = estimate_prior(seed_role, masked) if use_prior else np.full((N, R_N), 1.0 / R_N)
+    Y = np.zeros((N, R_N))
     c = np.zeros((N, 1))
     for s, r in seed_role.items():
         if masked and s in masked:
             continue
         Y[NID[s], R_IX[r]] = 1.0
         c[NID[s], 0] = seed_w[s]
-    F = np.full((N, len(ROLES)), 1.0 / len(ROLES))
-    F = (1 - c) * F + c * Y
+    F = (1 - c) * P0 + c * Y
+    F = F / F.sum(1, keepdims=True)
+    logP0 = np.log(P0 + EPS)
     curve = []
     for _ in range(max_iter):
-        F_new = S @ F
-        F_new = (1 - c) * F_new + c * Y
-        rs = F_new.sum(axis=1, keepdims=True)
-        rs[rs == 0] = 1.0
-        F_new = F_new / rs
+        L = np.zeros((N, R_N))
+        L += CX_GAIN * (Acx @ (np.log(F + EPS) - logP0))  # context relay
+        for i, j, w, e in fw:  # directed syntagmatic messages through T
+            L[i] += FW_GAIN * w * (np.log(F[j] @ T.T + EPS) - np.log(P0[j] @ T.T + EPS))
+            L[j] += FW_GAIN * w * (np.log(F[i] @ T + EPS) - np.log(P0[i] @ T + EPS))
+        for i, j, w, e in cp:  # symmetric coupled messages through learned K
+            Kt = K[e["type"]]
+            L[i] += CP_GAIN * w * (np.log(F[j] @ Kt.T + EPS) - np.log(P0[j] @ Kt.T + EPS))
+            L[j] += CP_GAIN * w * (np.log(F[i] @ Kt + EPS) - np.log(P0[i] @ Kt + EPS))
+        L = L + logP0
+        L = L - L.max(1, keepdims=True)
+        M = np.exp(L)
+        M = M / M.sum(1, keepdims=True)
+        M = damp * M + (1 - damp) * F
+        F_new = (1 - c) * M + c * Y
         delta = np.abs(F_new - F).max()
         F = F_new
         if eval_set:
@@ -430,54 +512,79 @@ def propagate(Wm, seed_role, seed_w, masked=None, eval_set=None, max_iter=300, t
             break
     return F, curve
 
-# ---- 5-fold masked validation (mask 20% of seeds) ----
-seed_list = sorted(SEED_ROLE)
-random.shuffle(seed_list)
-folds = [seed_list[i::5] for i in range(5)]
+# ---- masked validation: 5 replicates x 5-fold (mask 20% of seeds) ----
+# NOTE: fold seeds (200+rep) differ from the ones used during model selection
+# in dev (100+rep) to limit selection bias on the reported number.
+def make_folds(rep):
+    sl = sorted(SEED_ROLE)
+    random.Random(200 + rep).shuffle(sl)
+    return [sl[i::5] for i in range(5)]
+
 fold_curves, fold_acc = [], []
-for k, masked in enumerate(folds):
-    _, curve = propagate(W, SEED_ROLE, SEED_W, masked=set(masked), eval_set=masked)
-    fold_curves.append(curve)
-    fold_acc.append(curve[-1])
+for rep in range(5):
+    for masked in make_folds(rep):
+        _, curve = propagate(SEED_ROLE, SEED_W, masked=set(masked), eval_set=masked)
+        fold_acc.append(curve[-1])
+        if rep == 0:
+            fold_curves.append(curve)
 masked_acc = float(np.mean(fold_acc))
+masked_std = float(np.std(fold_acc))
 maxlen = max(len(c) for c in fold_curves)
 mean_curve = [float(np.mean([c[min(i, len(c) - 1)] for c in fold_curves])) for i in range(maxlen)]
-print(f"masked-recovery accuracy (5-fold, 20% masked): {masked_acc:.3f}  folds={['%.2f' % a for a in fold_acc]}")
+print(f"masked-recovery accuracy (5x5-fold, 20% masked): {masked_acc:.3f} +- {masked_std:.3f}")
 
-# ---- degree-preserving null (double-edge swaps, weights ride along) ----
-def rewire(Wm, n_swap_mult=10):
-    iu = np.triu_indices(N, k=1)
-    ii, jj = iu[0][Wm[iu] > 0], iu[1][Wm[iu] > 0]
-    ww = Wm[ii, jj].copy()
-    E = len(ww)
-    ii, jj = ii.copy(), jj.copy()
-    existing = set(zip(ii.tolist(), jj.tolist()))
-    swaps = 0
-    for _ in range(n_swap_mult * E):
-        e1, e2 = random.randrange(E), random.randrange(E)
-        a, b = ii[e1], jj[e1]
-        cc, dd = ii[e2], jj[e2]
-        x1, y1 = (min(a, dd), max(a, dd))
-        x2, y2 = (min(cc, b), max(cc, b))
-        if x1 == y1 or x2 == y2 or (x1, y1) in existing or (x2, y2) in existing:
+# ---- baselines (same protocol) ----
+prior_accs, ident_accs = [], []
+for rep in range(5):
+    for masked in make_folds(rep):
+        P0 = estimate_prior(SEED_ROLE, set(masked))
+        prior_accs.append(np.mean([ROLES[int(P0[NID[s]].argmax())] == SEED_ROLE[s]
+                                   for s in masked]))
+        if rep < 2:
+            _, cv = propagate(SEED_ROLE, SEED_W, masked=set(masked), eval_set=masked,
+                              identity_kernels=True)
+            ident_accs.append(cv[-1])
+prior_only_acc = float(np.mean(prior_accs))
+identity_acc = float(np.mean(ident_accs))
+print(f"baselines: positional-prior-only {prior_only_acc:.3f}, "
+      f"identity-kernel ablation {identity_acc:.3f}")
+
+# ---- degree-preserving null: rewire each edge group, keep weights+kernels ----
+def rewire_null(rng):
+    """fw: swap targets of directed edge pairs (preserves out/in degrees);
+    cp/cx: double-edge swaps on symmetric edges."""
+    fw2 = [list(x) for x in fw_edges]
+    for _ in range(10 * len(fw2)):
+        e1, e2 = rng.randrange(len(fw2)), rng.randrange(len(fw2))
+        if e1 == e2:
             continue
-        existing.discard((min(a, b), max(a, b)))
-        existing.discard((min(cc, dd), max(cc, dd)))
-        existing.add((x1, y1)); existing.add((x2, y2))
-        ii[e1], jj[e1] = x1, y1
-        ii[e2], jj[e2] = x2, y2
-        swaps += 1
-    Wn = np.zeros_like(Wm)
-    Wn[ii, jj] = ww
-    Wn[jj, ii] = ww
-    return Wn, swaps
+        if fw2[e1][0] != fw2[e2][1] and fw2[e2][0] != fw2[e1][1]:
+            fw2[e1][1], fw2[e2][1] = fw2[e2][1], fw2[e1][1]
+    cp2 = [list(x) for x in cp_edges]
+    for _ in range(10 * len(cp2)):
+        e1, e2 = rng.randrange(len(cp2)), rng.randrange(len(cp2))
+        a, b = cp2[e1][0], cp2[e1][1]
+        cc, dd = cp2[e2][0], cp2[e2][1]
+        if len({a, b, cc, dd}) == 4:
+            cp2[e1][1], cp2[e2][1] = dd, b
+    cx2 = [list(x) for x in cx_edges]
+    sign_idx = [NID[s] for s in SIGNS]
+    for e in cx2:  # context edges: sign endpoint randomized among signs
+        e[0] = rng.choice(sign_idx)
+    A2 = np.zeros((N, N))
+    for i, j, w, _ in cx2:
+        A2[i, j] += w
+        A2[j, i] += w
+    return [tuple(x) for x in fw2], [tuple(x) for x in cp2], A2
 
 null_accs = []
 for rep in range(3):
-    Wn, nsw = rewire(W)
+    rng = random.Random(300 + rep)
+    fwN, cpN, AcxN = rewire_null(rng)
     accs = []
-    for masked in folds:
-        _, curve = propagate(Wn, SEED_ROLE, SEED_W, masked=set(masked), eval_set=masked)
+    for masked in make_folds(0):
+        _, curve = propagate(SEED_ROLE, SEED_W, masked=set(masked), eval_set=masked,
+                             fw=fwN, cp=cpN, Acx=AcxN)
         accs.append(curve[-1])
     null_accs.append(float(np.mean(accs)))
 null_acc = float(np.mean(null_accs))
@@ -488,7 +595,7 @@ cur_role, cur_w = dict(SEED_ROLE), dict(SEED_W)
 rounds_log = []
 F_final = None
 for rnd in range(1, 30):
-    F_final, _ = propagate(W, cur_role, cur_w)
+    F_final, _ = propagate(cur_role, cur_w)
     promos = []
     for s in SIGNS:
         if s in cur_role:
@@ -508,12 +615,15 @@ for rnd in range(1, 30):
 n_rounds = len(rounds_log)
 total_promotions = sum(r["promotions"] for r in rounds_log)
 
-# final role table
+# final role table (argmax below p=0.5 is the prior talking -> UNRESOLVED)
 final_role, final_prob = {}, {}
 for s in SIGNS:
     p = F_final[NID[s]]
     final_role[s] = ROLES[int(p.argmax())]
     final_prob[s] = float(p.max())
+
+def role_thresholded(s):
+    return final_role[s] if final_prob[s] >= 0.5 else "UNRESOLVED"
 
 prev_unlabeled = [s for s in SIGNS if s not in LEX and s not in SEED_ROLE]
 gained = [s for s in prev_unlabeled if final_prob[s] >= 0.85]
@@ -522,26 +632,42 @@ print(f"previously-unlabeled signs: {len(prev_unlabeled)}; "
       f"(masked-recovery {masked_acc:.1%} vs null {null_acc:.1%})")
 
 # ---------------------------------------------------------------- outputs
-# neighbor evidence (top contributors to inferred role)
+# neighbor evidence (top contributors to inferred role, kernel-aware)
+T_FIN = estimate_T(cur_role, None, fw_edges)
+K_FIN = estimate_K(cur_role, None, cp_edges)
 nbrs = defaultdict(list)
 for e in edges:
     i, j = e["source"], e["target"]
     w = TYPE_MULT[e["type"]] * e["weight"] / maxw[e["type"]]
-    nbrs[i].append((j, e["type"], w))
-    nbrs[j].append((i, e["type"], w))
+    nbrs[i].append((j, e["type"], w, "fwd"))
+    if i != j:
+        nbrs[j].append((i, e["type"], w, "rev"))
 
 def top_evidence(s, k=3):
-    r = final_role[s]
-    contrib = []
-    for j, t, w in nbrs.get(s, []):
-        pj = F_final[NID[j], R_IX[r]]
-        contrib.append((w * pj, j, t))
+    """Message value each neighbor sends for s's inferred role, through the
+    edge type's kernel (T for NEXT/FORMULA, learned K for BOND/PARA/CO-TEXT,
+    identity for context edges)."""
+    ri = R_IX[final_role[s]]
+    contrib, seen = [], set()
+    for j, t, w, d in nbrs.get(s, []):
+        if (j, t) in seen:
+            continue
+        seen.add((j, t))
+        Fj = F_final[NID[j]]
+        if t in SYNTAG:
+            msg = (Fj @ T_FIN.T)[ri] if d == "fwd" else (Fj @ T_FIN)[ri]
+        elif t in COUPLED:
+            msg = (Fj @ K_FIN[t].T)[ri]
+        else:
+            msg = Fj[ri]
+        contrib.append((w * msg, j, t))
     contrib.sort(reverse=True)
     return "|".join(f"{j}({t},{c:.2f})" for c, j, t in contrib[:k])
 
 lab_rows = []
 for s in SIGNS:
-    lab_rows.append({"sign": s, "inferred_role": final_role[s], "prob": round(final_prob[s], 3),
+    lab_rows.append({"sign": s, "inferred_role": role_thresholded(s),
+                     "argmax_role": final_role[s], "prob": round(final_prob[s], 3),
                      "seed": s in SEED_ROLE,
                      "previously_unlabeled": s in prev_unlabeled,
                      "evidence": top_evidence(s)})
@@ -630,7 +756,7 @@ for nd in nodes:
     on = {"id": nid, "label": nd["label"], "type": nd["type"], "grade": nd.get("grade", "I"),
           "freq": nd.get("freq", 0), "community": nd.get("community", -1), "x": x, "y": y}
     if nd["type"] == "sign":
-        on["role"] = final_role[nid]
+        on["role"] = role_thresholded(nid)
         on["prob"] = round(final_prob[nid], 3)
         on["seed"] = nid in SEED_ROLE
         on["graph_inferred"] = nid in prev_unlabeled and final_prob[nid] >= 0.85
@@ -651,7 +777,9 @@ kg = {
         "roles": ROLES,
         "honesty": (f"{len(gained)} previously-unlabeled signs carry GRAPH-INFERRED ROLES "
                     f"at p>=0.85 (NOT decipherments); masked-recovery accuracy "
-                    f"{masked_acc:.3f} vs degree-preserving null {null_acc:.3f}"),
+                    f"{masked_acc:.3f}+-{masked_std:.3f} vs degree-preserving null "
+                    f"{null_acc:.3f} (positional-prior-only baseline {prior_only_acc:.3f}; "
+                    f"chance {1/len(ROLES):.3f})"),
         "approved_relations_implemented": [r["type"] for r in APPROVED["approved_relations"]],
         "tab_phonography_watch": "TAB subgraph flagged (dAlt +0.90, underpowered); annotation only",
         "twin_frames": sorted(TWIN_FRAME_IDS),
@@ -666,13 +794,31 @@ json.dump(kg, open(os.path.join(WEB, "knowledge_graph.json"), "w", encoding="utf
 
 curves = {
     "masked_validation": {
-        "design": "5-fold, 20% of seeds masked per fold; accuracy = argmax-role recovery",
+        "design": ("5 replicates x 5-fold, 20% of seeds masked per fold; accuracy = "
+                   "argmax-role recovery; fold seeds differ from dev-time model selection"),
+        "model": ("log-domain excess-belief message passing; per-edge-type role-coupling "
+                  "kernels estimated from unmasked seed pairs; positional-profile prior; "
+                  "gains: syntagmatic x4.0, coupled x1.0, context x1.0 on TYPE_MULT weights"),
         "per_fold_final": [round(a, 4) for a in fold_acc],
         "mean_final_accuracy": round(masked_acc, 4),
+        "std_final_accuracy": round(masked_std, 4),
         "mean_curve_per_iteration": [round(a, 4) for a in mean_curve],
-        "fold_curves": [[round(a, 4) for a in c] for c in fold_curves],
+        "fold_curves_rep0": [[round(a, 4) for a in c] for c in fold_curves],
     },
-    "null": {"model": "degree-preserving double-edge swap (weights ride along), 3 reps x 5 folds",
+    "baselines": {
+        "chance": round(1 / len(ROLES), 4),
+        "majority_class": round(max(Counter(SEED_ROLE.values()).values()) / len(SEED_ROLE), 4),
+        "positional_prior_only": round(prior_only_acc, 4),
+        "identity_kernel_ablation": round(identity_acc, 4),
+        "note": ("identity-kernel ablation = the naive 'neighbors share roles' reading; "
+                 "it lands at the null because NEXT/BOND/CO-TEXT edges are syntagmatic "
+                 "(they connect DIFFERENT roles), which is why edge types carry learned "
+                 "coupling kernels instead"),
+    },
+    "null": {"model": ("degree-preserving rewiring per edge group (directed target swaps for "
+                       "NEXT/FORMULA, double-edge swaps for BOND/PARA/CO-TEXT, sign-endpoint "
+                       "permutation for context edges); kernels and prior kept — null isolates "
+                       "graph topology"),
              "per_rep": [round(a, 4) for a in null_accs], "mean_accuracy": round(null_acc, 4)},
     "auto_loop": {"rounds": rounds_log, "n_rounds": n_rounds,
                   "total_promotions": total_promotions},
@@ -696,7 +842,7 @@ for e in edges:
 
 for s in top100:
     nd = nodes[NID[s]]
-    role, prob = final_role[s], final_prob[s]
+    role, prob = role_thresholded(s), final_prob[s]
     status = "seed" if s in SEED_ROLE else ("graph-inferred" if prob >= 0.85 else "tentative")
     lines = [f"# {s}" + (f" — {nd['gloss']}" if nd["gloss"] else ""), ""]
     lines.append(f"- **Functional role**: {role} (p={prob:.2f}, {status}) — graph-inferred "
@@ -740,7 +886,7 @@ idx = ["# Round-9 sign wiki (top 100 by frequency)", "",
        "| sign | gloss | role (p) | grade | freq |", "|---|---|---|---|---|"]
 for s in top100:
     nd = nodes[NID[s]]
-    idx.append(f"| [[{s}]] | {nd['gloss'] or '—'} | {final_role[s]} ({final_prob[s]:.2f}) "
+    idx.append(f"| [[{s}]] | {nd['gloss'] or '—'} | {role_thresholded(s)} ({final_prob[s]:.2f}) "
                f"| {nd['grade']} | {freq[s]} |")
 with open(os.path.join(WIKI, "INDEX.md"), "w", encoding="utf-8") as fh:
     fh.write("\n".join(idx) + "\n")
@@ -761,7 +907,10 @@ print("banned-token scan: clean across", len(outputs), "output files")
 
 print(json.dumps({
     "masked_recovery_accuracy": round(masked_acc, 4),
+    "masked_recovery_std": round(masked_std, 4),
     "null_accuracy": round(null_acc, 4),
+    "prior_only_baseline": round(prior_only_acc, 4),
+    "identity_kernel_ablation": round(identity_acc, 4),
     "auto_loop_rounds": n_rounds,
     "total_promotions": total_promotions,
     "graph_inferred_roles_p85_prev_unlabeled": len(gained),
